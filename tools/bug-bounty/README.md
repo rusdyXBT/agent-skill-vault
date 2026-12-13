@@ -1,3 +1,119 @@
 # tools/bug-bounty
 
-Coming soon.
+> **Scope warning:** use only on in-scope, authorized targets and your own lab.
+
+## Catalog entries (link-only, content stays upstream)
+
+- [AgentsAllTheThings](https://github.com/nullthrix/AgentsAllTheThings) — environment bug bounty AI, setup satu prompt — in-scope/authorized targets only
+- [ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures) — deteksi traffic agent pentest: signature Sigma/Suricata/Splunk/Elastic — in-scope/authorized targets only
+- [AIRecon](https://github.com/pikpikcu/airecon) — sandbox Kali + chat AI di terminal — in-scope/authorized targets only
+- [alterx](https://github.com/projectdiscovery/alterx) — tahap 02. Subdomains: smart subdomain permutations from known names — in-scope/authorized targets only
+- [Amass](https://github.com/owasp-amass/amass) — tahap 02. Subdomains: OWASP attack-surface mapper: passive sources, DNS, graph storage — in-scope/authorized targets only
+- [anew](https://github.com/tomnomnom/anew) — tahap 14. Automation: append only new lines; glue for diffing recon runs — in-scope/authorized targets only
+- [Arjun](https://github.com/s0md3v/Arjun) — tahap 08. Parameters: discover hidden HTTP parameters in few requests — in-scope/authorized targets only
+- [ARTEX](https://github.com/RuoJi6/ARTEX) — AI pentest otonom (fork komunitas) — in-scope/authorized targets only
+- [asnmap](https://github.com/projectdiscovery/asnmap) — tahap 01. Scope & assets: map org/domain/IP to ASN and CIDR ranges — in-scope/authorized targets only
+- [assetfinder](https://github.com/tomnomnom/assetfinder) — tahap 02. Subdomains: tiny fast related-domain finder by tomnomnom — in-scope/authorized targets only
+- [Assetnote Wordlists](https://wordlists.assetnote.io/) — tahap 15. Wordlists & payloads: wordlists from real internet data, refreshed regularly — in-scope/authorized targets only
+- [Axiom](https://github.com/pry0cc/axiom) — tahap 14. Automation: fleet of cloud boxes spreading scans across them — in-scope/authorized targets only
+- [BBOT](https://github.com/blacklanternsecurity/bbot) — tahap 14. Automation: recursive OSINT and recon engine with presets — in-scope/authorized targets only
+- [bgp.he.net](https://bgp.he.net/) — tahap 01. Scope & assets: Hurricane Electric BGP toolkit: org name to ASNs, prefixes, peers — in-scope/authorized targets only
+- [bounty-targets-data](https://github.com/arkadiyt/bounty-targets-data) — tahap 01. Scope & assets: hourly dump of in-scope assets from public HackerOne/Bugcrowd/Intigriti/YesWeHack programs — in-scope/authorized targets only
+- [Burp Suite](https://portswigger.net/burp) — tahap 09. Content & fuzzing: intercepting proxy: repeater, intruder, extension store — in-scope/authorized targets only
+- [Caido](https://www.caido.io/) — tahap 09. Content & fuzzing: lightweight modern web security proxy in Rust — in-scope/authorized targets only
+- [cdncheck](https://github.com/projectdiscovery/cdncheck) — tahap 01. Scope & assets: tell which IPs sit behind CDN/cloud/WAF — in-scope/authorized targets only
+- [Censys](https://censys.com/) — tahap 13. Search engines: internet-wide scan data on hosts and certificates — in-scope/authorized targets only
+- [Chaos](https://chaos.projectdiscovery.io/) — tahap 02. Subdomains: ProjectDiscovery public subdomain dataset for bounty programs — in-scope/authorized targets only
+- [cloud_enum](https://github.com/initstring/cloud_enum) — tahap 11. Cloud & buckets: enumerate public AWS/Azure/GCP resources from a keyword — in-scope/authorized targets only
+- [crt.sh](https://crt.sh/) — tahap 02. Subdomains: Certificate Transparency search — in-scope/authorized targets only
+- [CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) — dashboard web pentest AI — in-scope/authorized targets only
+- [Dalfox](https://github.com/hahwul/dalfox) — tahap 10. Vuln scanning: parameter analysis and XSS scanner, blind XSS — in-scope/authorized targets only
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) — simulasi red team multi-agent — in-scope/authorized targets only
+- [dirsearch](https://github.com/maurosoria/dirsearch) — tahap 09. Content & fuzzing: path brute-forcer with built-in wordlist — in-scope/authorized targets only
+- [dnsvalidator](https://github.com/vortexau/dnsvalidator) — tahap 03. DNS resolve & brute: build your own trusted resolver list — in-scope/authorized targets only
+- [dnsx](https://github.com/projectdiscovery/dnsx) — tahap 03. DNS resolve & brute: DNS toolkit: resolve, records, wildcards, brute-force — in-scope/authorized targets only
+- [EyeWitness](https://github.com/RedSiege/EyeWitness) — tahap 04. HTTP probing: screenshots, headers, default-credential flags — in-scope/authorized targets only
+- [feroxbuster](https://github.com/epi052/feroxbuster) — tahap 09. Content & fuzzing: Rust content discovery, recurses automatically — in-scope/authorized targets only
+- [ffuf](https://github.com/ffuf/ffuf) — tahap 09. Content & fuzzing: fast web fuzzer for anything marked FUZZ — in-scope/authorized targets only
+- [Findomain](https://github.com/Findomain/Findomain) — tahap 02. Subdomains: Rust subdomain finder from cert logs and APIs, built-in resolving — in-scope/authorized targets only
+- [FOFA](https://en.fofa.info/) — tahap 13. Search engines: cyberspace mapping engine, strong Asian infrastructure coverage — in-scope/authorized targets only
+- [gau](https://github.com/lc/gau) — tahap 06. Crawling & URLs: known URLs from Wayback, Common Crawl, OTX, URLScan — in-scope/authorized targets only
+- [gf](https://github.com/tomnomnom/gf) — tahap 06. Crawling & URLs: grep patterns for likely XSS/SSRF/redirect params — in-scope/authorized targets only
+- [git-hound](https://github.com/tillson/git-hound) — tahap 12. GitHub & code leaks: search GitHub for exposed API keys by domain/pattern — in-scope/authorized targets only
+- [GitHub code search](https://github.com/search?type=code) — tahap 12. GitHub & code leaks: search public repos: domain + password/token/internal — in-scope/authorized targets only
+- [github-subdomains](https://github.com/gwen001/github-subdomains) — tahap 02. Subdomains: subdomains mentioned in public GitHub code — in-scope/authorized targets only
+- [Gitleaks](https://github.com/gitleaks/gitleaks) — tahap 12. GitHub & code leaks: fast secret scanner for repos and directories — in-scope/authorized targets only
+- [gobuster](https://github.com/OJ/gobuster) — tahap 09. Content & fuzzing: brute-force directories, DNS, vhosts, cloud buckets — in-scope/authorized targets only
+- [GoSpider](https://github.com/jaeles-project/gospider) — tahap 06. Crawling & URLs: spider parsing sitemap, robots.txt, JS — in-scope/authorized targets only
+- [gowitness](https://github.com/sensepost/gowitness) — tahap 04. HTTP probing: screenshot every live site, browsable report — in-scope/authorized targets only
+- [GrayHatWarfare](https://buckets.grayhatwarfare.com/) — tahap 11. Cloud & buckets: searchable index of open cloud buckets and their files — in-scope/authorized targets only
+- [HackerOne-AI-Automated-Bug-Bounty-Hunter](https://github.com/emadshanab/HackerOne-AI-Automated-Bug-Bounty-Hunter) — hunter otomatis HackerOne — in-scope/authorized targets only
+- [hakrawler](https://github.com/hakluke/hakrawler) — tahap 06. Crawling & URLs: simple fast crawler for URLs and JS files — in-scope/authorized targets only
+- [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) — kendalikan 150+ tool keamanan via AI — in-scope/authorized targets only
+- [httpx](https://github.com/projectdiscovery/httpx) — tahap 04. HTTP probing: probe live web servers: status, title, tech — in-scope/authorized targets only
+- [HunterX](https://github.com/ReconHive/hunterx) — recon all-in-one, pip install hunterx-reconhive — in-scope/authorized targets only
+- [IISniper](https://github.com/ynsmroztas/iisniper) — scanner IIS/ASP.NET CVE-2026-142748, bulk + bypass — in-scope/authorized targets only
+- [interactsh](https://github.com/projectdiscovery/interactsh) — tahap 10. Vuln scanning: out-of-band server for blind SSRF/XXE/RCE callbacks — in-scope/authorized targets only
+- [INTIGRITI-AI-Automated-Bug-Bounty-Hunter](https://github.com/emadshanab/INTIGRITI-AI-Automated-Bug-Bounty-Hunter) — hunter otomatis Intigriti — in-scope/authorized targets only
+- [jsluice](https://github.com/BishopFox/jsluice) — tahap 07. JS & secrets: extract URLs, paths, secrets from JS via syntax tree — in-scope/authorized targets only
+- [katana](https://github.com/projectdiscovery/katana) — tahap 06. Crawling & URLs: next-gen crawler, headless mode, JS endpoint parsing — in-scope/authorized targets only
+- [Kiterunner](https://github.com/assetnote/kiterunner) — tahap 09. Content & fuzzing: Assetnote API route discovery with real API requests — in-scope/authorized targets only
+- [LeakIX](https://leakix.net/) — tahap 13. Search engines: indexes exposed services and the leaks found on them — in-scope/authorized targets only
+- [LinkFinder](https://github.com/GerbenJavado/LinkFinder) — tahap 07. JS & secrets: endpoints and parameters inside JS files — in-scope/authorized targets only
+- [LuaN1aoAgent](https://github.com/SanMuzZzZz/LuaN1aoAgent) — visualisasi pikiran AI sebagai graf — in-scope/authorized targets only
+- [mapcidr](https://github.com/projectdiscovery/mapcidr) — tahap 01. Scope & assets: expand, split, aggregate CIDR ranges — in-scope/authorized targets only
+- [masscan](https://github.com/robertdavidgraham/masscan) — tahap 05. Port scanning: async scanner for huge IP ranges; sane  on bounty targets — in-scope/authorized targets only
+- [massdns](https://github.com/blechschmidt/massdns) — tahap 03. DNS resolve & brute: high-performance stub resolver under puredns/shuffledns — in-scope/authorized targets only
+- [Metabigor](https://github.com/j3ssie/metabigor) — tahap 01. Scope & assets: org IP ranges and ASN info without API key — in-scope/authorized targets only
+- [METATRON](https://github.com/sooryathejas/METATRON) — pentest lokal Ollama, data tidak keluar — in-scope/authorized targets only
+- [n0kovo_subdomains](https://github.com/n0kovo/n0kovo_subdomains) — tahap 15. Wordlists & payloads: subdomain wordlist built from TLS certificates — in-scope/authorized targets only
+- [naabu](https://github.com/projectdiscovery/naabu) — tahap 05. Port scanning: fast SYN/CONNECT port scanner, pipes into httpx/nuclei — in-scope/authorized targets only
+- [Netlas](https://netlas.io/) — tahap 13. Search engines: searchable scans of hosts, DNS, WHOIS, certificates — in-scope/authorized targets only
+- [Nmap](https://nmap.org/) — tahap 05. Port scanning: reference port scanner: services, versions, NSE — in-scope/authorized targets only
+- [notify](https://github.com/projectdiscovery/notify) — tahap 14. Automation: send tool output to Slack/Discord/Telegram — in-scope/authorized targets only
+- [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) — tahap 10. Vuln scanning: community template library nuclei runs — in-scope/authorized targets only
+- [nuclei](https://github.com/projectdiscovery/nuclei) — tahap 10. Vuln scanning: template-based scanner for CVEs, misconfigs, exposures — in-scope/authorized targets only
+- [OneListForAll](https://github.com/six2dez/OneListForAll) — tahap 15. Wordlists & payloads: one combined deduplicated web-fuzzing wordlist — in-scope/authorized targets only
+- [Osmedeus](https://github.com/j3ssie/osmedeus) — tahap 14. Automation: workflow engine for recon/scanning pipelines at scale — in-scope/authorized targets only
+- [Param Miner](https://github.com/PortSwigger/param-miner) — tahap 08. Parameters: Burp extension guessing unlinked params/headers; cache poisoning — in-scope/authorized targets only
+- [ParamSpider](https://github.com/devanshbatham/ParamSpider) — tahap 08. Parameters: mine archived URLs that take parameters — in-scope/authorized targets only
+- [pdtm](https://github.com/projectdiscovery/pdtm) — tahap 14. Automation: install/update every ProjectDiscovery tool with one command — in-scope/authorized targets only
+- [PentAGI](https://github.com/vxcontrol/pentagi) — konsol web + nmap/sqlmap dll — in-scope/authorized targets only
+- [Pentest Copilot](https://github.com/bugbasesecurity/pentest-copilot) — kontrol dari browser, integrasi Burp — in-scope/authorized targets only
+- [pentest-ai](https://github.com/0xSteph/pentest-ai) — temuan wajib reproduksi mesin — in-scope/authorized targets only
+- [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) — swarm agent recon/validasi — in-scope/authorized targets only
+- [PentestAgent](https://github.com/GH05TCREW/PentestAgent) — solo/tim, sambung MCP eksternal — in-scope/authorized targets only
+- [pentestcode](https://github.com/s0ld13rr/pentestcode) — scanner AI gratis program bug bounty — in-scope/authorized targets only
+- [PentestGPT](https://github.com/GreyDGL/PentestGPT) — asisten pentest klasik, latihan CTF — in-scope/authorized targets only
+- [puredns](https://github.com/d3mondev/puredns) — tahap 03. DNS resolve & brute: accurate mass resolver/bruteforcer, filters wildcards — in-scope/authorized targets only
+- [reconFTW](https://github.com/six2dez/reconftw) — tahap 14. Automation: one script running the whole recon chain — in-scope/authorized targets only
+- [RedAmon](https://github.com/samugit83/redamon) — graf aset + vuln visual — in-scope/authorized targets only
+- [RustScan](https://github.com/RustScan/RustScan) — tahap 05. Port scanning: find open ports fast, hand to Nmap — in-scope/authorized targets only
+- [S3Scanner](https://github.com/sa7mon/S3Scanner) — tahap 11. Cloud & buckets: find open S3-compatible buckets, dump readable content — in-scope/authorized targets only
+- [SecLists](https://github.com/danielmiessler/SecLists) — tahap 15. Wordlists & payloads: standard collection: paths, DNS names, params, payloads — in-scope/authorized targets only
+- [SecretFinder](https://github.com/m4ll0k/SecretFinder) — tahap 07. JS & secrets: hunt API keys and tokens in JS — in-scope/authorized targets only
+- [Shannon](https://github.com/KeygraphHQ/shannon) — white-box: baca source lalu cari bug — in-scope/authorized targets only
+- [Shodan](https://www.shodan.io/) — tahap 13. Search engines: internet-connected devices and services — in-scope/authorized targets only
+- [shuffledns](https://github.com/projectdiscovery/shuffledns) — tahap 03. DNS resolve & brute: massdns wrapper for bruteforce/resolving — in-scope/authorized targets only
+- [smap](https://github.com/s0md3v/smap) — tahap 05. Port scanning: Nmap-style output from Shodan InternetDB, zero packets to target — in-scope/authorized targets only
+- [sourcemapper](https://github.com/denandz/sourcemapper) — tahap 07. JS & secrets: rebuild source from exposed JS source maps — in-scope/authorized targets only
+- [sqlmap](https://github.com/sqlmapproject/sqlmap) — tahap 10. Vuln scanning: automatic SQL injection detection; mind program rules — in-scope/authorized targets only
+- [Strix](https://github.com/usestrix/strix) — AI pentest web/API, validasi temuan — in-scope/authorized targets only
+- [subfinder](https://github.com/projectdiscovery/subfinder) — tahap 02. Subdomains: fast passive subdomain enumeration, default first step — in-scope/authorized targets only
+- [subjs](https://github.com/lc/subjs) — tahap 07. JS & secrets: fetch JS file URLs from live hosts — in-scope/authorized targets only
+- [subzy](https://github.com/PentestPad/subzy) — tahap 10. Vuln scanning: subdomain takeover fingerprint checks — in-scope/authorized targets only
+- [tlsx](https://github.com/projectdiscovery/tlsx) — tahap 01. Scope & assets: grab TLS certs at scale; SAN/CN reveal hostnames — in-scope/authorized targets only
+- [trickest/resolvers](https://github.com/trickest/resolvers) — tahap 03. DNS resolve & brute: refreshed list of working public DNS resolvers — in-scope/authorized targets only
+- [TruffleHog](https://github.com/trufflesecurity/trufflehog) — tahap 12. GitHub & code leaks: find and verify leaked credentials in git/GitHub/S3 — in-scope/authorized targets only
+- [uncover](https://github.com/projectdiscovery/uncover) — tahap 13. Search engines: query Shodan/Censys/FOFA from one CLI with your keys — in-scope/authorized targets only
+- [unfurl](https://github.com/tomnomnom/unfurl) — tahap 06. Crawling & URLs: pull domains, paths, parameter keys/values from URLs — in-scope/authorized targets only
+- [urlfinder](https://github.com/projectdiscovery/urlfinder) — tahap 06. Crawling & URLs: passive URL collection from many sources — in-scope/authorized targets only
+- [urlscan.io](https://urlscan.io/) — tahap 13. Search engines: scans and archives how websites load — in-scope/authorized targets only
+- [uro](https://github.com/s0md3v/uro) — tahap 06. Crawling & URLs: declutter URL lists: duplicates and static files out — in-scope/authorized targets only
+- [wafw00f](https://github.com/EnableSecurity/wafw00f) — tahap 04. HTTP probing: fingerprint the WAF in front of a site — in-scope/authorized targets only
+- [waybackurls](https://github.com/tomnomnom/waybackurls) — tahap 06. Crawling & URLs: every Wayback Machine URL for a domain — in-scope/authorized targets only
+- [waymore](https://github.com/xnl-h4ck3r/waymore) — tahap 06. Crawling & URLs: more archive sources, can download archived responses — in-scope/authorized targets only
+- [x8](https://github.com/Sh1Yo/x8) — tahap 08. Parameters: fast Rust hidden-parameter discovery — in-scope/authorized targets only
+- [xnLinkFinder](https://github.com/xnl-h4ck3r/xnLinkFinder) — tahap 07. JS & secrets: links/params in JS, HTML, Burp exports + wordlist — in-scope/authorized targets only
+- [ZAP](https://github.com/zaproxy/zaproxy) — tahap 09. Content & fuzzing: open-source intercepting proxy and active scanner (OWASP) — in-scope/authorized targets only
+- [ZoomEye](https://www.zoomeye.ai/) — tahap 13. Search engines: cyberspace search for hosts, services, web components — in-scope/authorized targets only

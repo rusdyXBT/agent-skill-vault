@@ -9,3 +9,7 @@ nobody mixes them up.
 - [scraping/](scraping/) — web scraping / research access
 - [video/](video/) — video processing
 - [audio/](audio/) — audio / voice processing
+- [bug-bounty/](bug-bounty/) — recon / hunting tools (in-scope, authorized targets only)
+- [agent-infra/](agent-infra/) — agent infrastructure
+- [ai-models/](ai-models/) — local / free AI models and APIs
+- [trading/](trading/) — trading tools (wallet risk: dry-run first)
