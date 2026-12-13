@@ -1,61 +1,102 @@
 # Agent Skill Vault
 
-A curated collection of agent skills, copied in full into this repo —
-sorted by job under [`skills/`](skills/) — `core/`, `memory/`, `bug-bounty/`, `naskah/`, `analyst/`, `editor/`, `tiktok/`, `coder/`, each with a source and
-license attribution header. No link-only entries: if it is listed here,
-its actual `SKILL.md` content is in this repo.
+A public, curated collection of agent skills — copied in full into this
+repo, sorted by job. No link-only entries: if a skill is listed here,
+its actual `SKILL.md` content is in this repo, with a source and
+license attribution header.
 
-## For agents
+**Agents:** read [FOR-AGENTS.md](FOR-AGENTS.md) first. It maps each
+job to the exact skill folder to take, so you never guess.
 
-Agents: read [FOR-AGENTS.md](FOR-AGENTS.md) first — it maps each job
-to the exact skill folder to take, so you never guess.
+## Structure
+
+```
+agent-skill-vault/
+├── README.md              <- this file
+├── FOR-AGENTS.md          <- which skill for which role
+├── learn-from-mistakes.md <- index: learning + discipline
+├── tiktok-trend-skills.md <- index: TikTok only
+└── skills/                <- sorted by job, take your job folder
+    ├── core/              <- every agent
+    ├── memory/            <- memory hygiene
+    ├── bug-bounty/        <- bug bounty hunter + dossier verifier
+    ├── naskah/            <- script writer
+    ├── analyst/           <- analyst / researcher
+    ├── editor/            <- content editor / animator
+    │   ├── 2d/            <- flat 2D
+    │   ├── 3d/            <- full 3D
+    │   ├── 2d-semi-3d/    <- 2D with depth/parallax
+    │   ├── audio/         <- voice / narration
+    │   └── motion/        <- motion graphics / explanation
+    ├── tiktok/            <- TikTok / social content
+    └── coder/             <- coder / builder
+```
+
+## Skills by job
+
+### Core — every agent
+- [evoskill](skills/core/evoskill/SKILL.md) — turn repeated failures into improved skills
+- [muse-active-learning](skills/core/muse-active-learning/SKILL.md) — when stuck: check memory, find a new method, get approval, record what works
+- [verification-before-completion](skills/core/verification-before-completion/SKILL.md) — evidence before claiming done
+- [verify-fix](skills/core/verify-fix/SKILL.md) — prove a fix works and breaks nothing else
+- [debugging_and_error_recovery](skills/core/debugging_and_error_recovery/SKILL.md) — root cause, never patch symptoms
+- [find-skills](skills/core/find-skills/SKILL.md) — discover and vet skills before installing
+- [engagement-handoff](skills/core/engagement-handoff/SKILL.md) — clean handoff: done / not done / evidence / next step
+
+### Memory
+- [memory-curator](skills/memory/memory-curator/SKILL.md) — keep memory and rules free of duplicates, conflicts, and stale entries
+
+### Bug bounty
+- Coming soon — curated bug-bounty skills will land in [`skills/bug-bounty/`](skills/bug-bounty/).
+
+### Naskah (script writer)
+- Coming soon — curated script-writing skills will land in [`skills/naskah/`](skills/naskah/).
+
+### Analyst / researcher
+- [agent-reach](skills/analyst/agent-reach/SKILL.md) — read-only research access across platforms
+
+### Editor / animator
+- [`skills/editor/2d/`](skills/editor/2d/) — flat 2D animation
+- [`skills/editor/3d/`](skills/editor/3d/) — full 3D
+- [`skills/editor/2d-semi-3d/`](skills/editor/2d-semi-3d/) — 2D with depth/parallax
+- [`skills/editor/audio/`](skills/editor/audio/) — voice / narration
+- [`skills/editor/motion/`](skills/editor/motion/) — motion graphics / explanation
+
+### TikTok / social content
+- [tiktok-marketing](skills/tiktok/tiktok-marketing/SKILL.md) — trend and viral strategy
+- [tiktok-growth](skills/tiktok/tiktok-growth/SKILL.md) — grow from your own account numbers
+- [tiktok-captions](skills/tiktok/tiktok-captions/SKILL.md) — scripts, SEO captions, hooks, safe zones
+- [tiktok-script](skills/tiktok/tiktok-script/SKILL.md) — first-3-seconds hook, short-video structure
+- [content-repurposer-sms](skills/tiktok/content-repurposer-sms/SKILL.md) — one video into several formats
+- [social-content](skills/tiktok/social-content/SKILL.md) — organic social content strategy
+
+### Coder / builder
+- [code_review_and_quality](skills/coder/code_review_and_quality/SKILL.md) — senior-level code review
+- [test_driven_development](skills/coder/test_driven_development/SKILL.md) — failing test first, then code
+- [spec-to-code-compliance](skills/coder/spec-to-code-compliance/SKILL.md) — check results against the spec, item by item
+- [security-and-hardening](skills/coder/security-and-hardening/SKILL.md) — secure by default: input, accounts, files, network
 
 ## Indexes
 
 - [Learn From Mistakes](learn-from-mistakes.md) — learning-from-failure
-  skills plus general smart-work / discipline skills.
+  skills plus general smart-work / discipline skills, with install and
+  usage instructions per skill.
 - [TikTok Trend Skills](tiktok-trend-skills.md) — TikTok-only trend,
-  statistics, and content skills (free sources first).
-
-## Skills
-
-### Learn from mistakes / discipline
-
-1. [evoskill](skills/core/evoskill/SKILL.md) — turn repeated failures into improved skills via mutation + held-out evaluation.
-2. [muse-active-learning](skills/core/muse-active-learning/SKILL.md) — when stuck, check memory, find a new method, get approval, record what works.
-3. [verification-before-completion](skills/core/verification-before-completion/SKILL.md) — evidence before claiming done.
-4. [verify-fix](skills/core/verify-fix/SKILL.md) — prove a fix actually works and breaks nothing else.
-5. [debugging_and_error_recovery](skills/core/debugging_and_error_recovery/SKILL.md) — find the root cause, never patch symptoms.
-6. [memory-curator](skills/memory/memory-curator/SKILL.md) — keep memory and rules conflict-free (upstream content in Chinese).
-7. [find-skills](skills/core/find-skills/SKILL.md) — discover and vet skills before installing.
-8. [agent-reach](skills/analyst/agent-reach/SKILL.md) — read-only research access across platforms.
-9. [code_review_and_quality](skills/coder/code_review_and_quality/SKILL.md) — senior-level code review.
-10. [test_driven_development](skills/coder/test_driven_development/SKILL.md) — failing test first, then code.
-11. [spec-to-code-compliance](skills/coder/spec-to-code-compliance/SKILL.md) — check results against the written spec, item by item.
-12. [security-and-hardening](skills/coder/security-and-hardening/SKILL.md) — secure by default: input, accounts, files, network.
-13. [engagement-handoff](skills/core/engagement-handoff/SKILL.md) — clean handoff: done, not done, evidence, next step.
-
-### TikTok
-
-14. [tiktok-marketing](skills/tiktok/tiktok-marketing/SKILL.md) — TikTok trend and viral strategy.
-15. [tiktok-growth](skills/tiktok/tiktok-growth/SKILL.md) — grow an account from its own numbers.
-16. [tiktok-captions](skills/tiktok/tiktok-captions/SKILL.md) — scripts, SEO captions, safe-zone layouts, hooks.
-17. [tiktok-script](skills/tiktok/tiktok-script/SKILL.md) — first-3-seconds hook and short-video structure.
-18. [content-repurposer-sms](skills/tiktok/content-repurposer-sms/SKILL.md) — turn one video into several formats.
-19. [social-content](skills/tiktok/social-content/SKILL.md) — organic social content strategy (upstream name: `social`).
+  statistics, and content skills, free sources first.
 
 ## How to use
 
-- Read the index for the theme you need.
-- Copy the skill folder into your agent's skills directory, or send the
-  `SKILL.md` to your agent and ask it to install and prove it is readable.
-- A skill that is installed must actually be applied when its trigger
-  happens — not decoration.
+1. Find your job folder under `skills/`.
+2. Copy the skill folder into your agent's skills directory, or send
+   the `SKILL.md` to your agent and ask it to install and prove it is
+   readable.
+3. A skill that is installed must actually be applied when its trigger
+   happens — not decoration.
 
 ## Licensing
 
 Each copied file carries its source URL and license in a header comment.
 Most are MIT; `spec-to-code-compliance` is CC-BY-SA-4.0; `evoskill` is a
 team adaptation of an Apache-2.0 method. Two upstreams state no clear
-license (`verify-fix`, `tiktok-marketing`) — see their headers and the
-indexes before redistributing further.
+license (`verify-fix`, `tiktok-marketing`) — see their headers before
+redistributing further.
