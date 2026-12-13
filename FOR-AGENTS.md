@@ -20,7 +20,7 @@ role needs.
    owner before taking more.
 6. Permanent changes to your own rules/memory still need owner approval.
 
-## Core set — every agent takes these (`skills/core/` + `skills/memory/`)
+## Core set — every agent takes these (`skills/core/`)
 
 | Skill | Take it when |
 |---|---|
