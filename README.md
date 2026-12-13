@@ -1,142 +1,112 @@
 # Agent Skill Vault
 
-A public, curated collection of agent skills — copied in full into this
-repo, sorted by job. No link-only entries: if a skill is listed here,
-its actual `SKILL.md` content is in this repo, with a source and
-license attribution header.
+A public, curated collection of agent skills and tools, sorted by job.
+Skills with local content are copied in full into this repo with a
+source and license attribution header. Items that live upstream are
+listed as catalog entries (name, link, what it is for) in the README
+of their job folder — no invented content.
 
 **Agents:** read [FOR-AGENTS.md](FOR-AGENTS.md) first. It maps each
-job to the exact skill folder to take, so you never guess.
+job to the exact folder to take, so you never guess.
+
+## What is inside
+
+- **463 skills** copied in full (`SKILL.md` in this repo)
+- **351 catalog entries** linking upstream (tools and
+  link-only skills)
+- Sorted by job: skill vs tool never mixed, editor split by craft
+  (2d / 3d / 2d-semi-3d / audio / motion), social media split per
+  platform, designer split ui-ux / visual / brand.
+- `skills/agent-learn/` is the "make the agent smarter" set every
+  agent takes first (learning from mistakes, memory hygiene,
+  verification, debugging, finding skills).
+
+## Folders
+
+| Folder | Skills copied | Catalog entries |
+|---|---:|---:|
+| [`skills/agent-learn/`](skills/agent-learn/) | 12 | 14 |
+| [`skills/analyst/`](skills/analyst/) | 34 | 2 |
+| [`skills/bug-bounty/`](skills/bug-bounty/) | 242 | 14 |
+| [`skills/coder/`](skills/coder/) | 44 | 20 |
+| [`skills/collections/`](skills/collections/) | 2 | 21 |
+| [`skills/designer/brand/`](skills/designer/brand/) | 4 | 2 |
+| [`skills/designer/ui-ux/`](skills/designer/ui-ux/) | 7 | 15 |
+| [`skills/designer/visual/`](skills/designer/visual/) | 1 | 10 |
+| [`skills/editor/2d/`](skills/editor/2d/) | 0 | 5 |
+| [`skills/editor/2d-semi-3d/`](skills/editor/2d-semi-3d/) | 0 | 2 |
+| [`skills/editor/3d/`](skills/editor/3d/) | 0 | 2 |
+| [`skills/editor/audio/`](skills/editor/audio/) | 2 | 10 |
+| [`skills/editor/motion/`](skills/editor/motion/) | 23 | 19 |
+| [`skills/marketing/`](skills/marketing/) | 9 | 7 |
+| [`skills/naskah/`](skills/naskah/) | 43 | 2 |
+| [`skills/office/`](skills/office/) | 8 | 14 |
+| [`skills/social-media/`](skills/social-media/) | 9 | 1 |
+| [`skills/social-media/facebook/`](skills/social-media/facebook/) | 1 | 0 |
+| [`skills/social-media/instagram/`](skills/social-media/instagram/) | 1 | 0 |
+| [`skills/social-media/tiktok/`](skills/social-media/tiktok/) | 7 | 0 |
+| [`skills/social-media/x/`](skills/social-media/x/) | 2 | 0 |
+| [`skills/social-media/youtube/`](skills/social-media/youtube/) | 10 | 0 |
+| [`tools/agent-infra/`](tools/agent-infra/) | 1 | 14 |
+| [`tools/ai-models/`](tools/ai-models/) | 0 | 3 |
+| [`tools/audio/`](tools/audio/) | 0 | 9 |
+| [`tools/bot/`](tools/bot/) | 0 | 1 |
+| [`tools/browser/`](tools/browser/) | 0 | 4 |
+| [`tools/bug-bounty/`](tools/bug-bounty/) | 0 | 113 |
+| [`tools/scraping/`](tools/scraping/) | 0 | 10 |
+| [`tools/trading/`](tools/trading/) | 1 | 12 |
+| [`tools/video/`](tools/video/) | 0 | 25 |
 
 ## Structure
 
 ```
 agent-skill-vault/
 ├── README.md              <- this file
-├── FOR-AGENTS.md          <- which skill for which role
+├── FOR-AGENTS.md          <- which folder for which role
 ├── tools/                 <- real programs, not skills
-│   ├── browser/           <- browsers / browser automation
-│   ├── bot/               <- chat bot frameworks (LangBot)
-│   ├── scraping/          <- web scraping / research
-│   ├── video/             <- video processing
-│   ├── audio/             <- audio / voice processing
-│   ├── bug-bounty/        <- recon / hunting tools (in-scope only)
-│   ├── agent-infra/       <- agent infrastructure
-│   ├── ai-models/         <- local / free AI models
-│   └── trading/           <- trading tools (wallet risk: read warnings)
+│   ├── browser/  bot/  scraping/  video/  audio/
+│   └── bug-bounty/  agent-infra/  ai-models/  trading/
 └── skills/                <- sorted by job, take your job folder
-    ├── core/              <- every agent
+    ├── agent-learn/       <- every agent: learn, verify, remember
     ├── bug-bounty/        <- bug bounty hunter + dossier verifier
     ├── naskah/            <- script writer
     ├── analyst/           <- analyst / researcher
-    ├── editor/            <- content editor / animator
-    │   ├── 2d/            <- flat 2D
-    │   ├── 3d/            <- full 3D
-    │   ├── 2d-semi-3d/    <- 2D with depth/parallax
-    │   ├── audio/         <- voice / narration
-    │   └── motion/        <- motion graphics / explanation
-    ├── designer/          <- designer
-    │   ├── ui-ux/         <- UI / UX design
-    │   ├── visual/        <- visual / poster / generative art
-    │   └── brand/         <- logo / identity / brand
-    ├── social-media/      <- social media, split per platform
-    │   ├── x/             <- X
-    │   ├── tiktok/        <- TikTok
-    │   ├── youtube/       <- YouTube
-    │   ├── facebook/      <- Facebook
-    │   └── instagram/     <- Instagram
-    ├── marketing/         <- marketing / copywriting
-    ├── office/            <- office / documents / slides
-    ├── collections/       <- curated skill collections / indexes
+    ├── editor/            <- 2d/ 3d/ 2d-semi-3d/ audio/ motion/
+    ├── designer/          <- ui-ux/ visual/ brand/
+    ├── social-media/      <- x/ tiktok/ youtube/ facebook/ instagram/
+    ├── marketing/  office/  collections/
     └── coder/             <- coder / builder
 ```
 
-## Skills by job
-
-### Core — every agent
-- [evoskill](skills/core/evoskill/SKILL.md) — turn repeated failures into improved skills
-- [muse-active-learning](skills/core/muse-active-learning/SKILL.md) — when stuck: check memory, find a new method, get approval, record what works
-- [verification-before-completion](skills/core/verification-before-completion/SKILL.md) — evidence before claiming done
-- [verify-fix](skills/core/verify-fix/SKILL.md) — prove a fix works and breaks nothing else
-- [debugging_and_error_recovery](skills/core/debugging_and_error_recovery/SKILL.md) — root cause, never patch symptoms
-- [find-skills](skills/core/find-skills/SKILL.md) — discover and vet skills before installing
-- [engagement-handoff](skills/core/engagement-handoff/SKILL.md) — clean handoff: done / not done / evidence / next step
-
-- [memory-curator](skills/core/memory-curator/SKILL.md) — keep memory and rules free of duplicates, conflicts, and stale entries
-
-### Bug bounty
-- Coming soon — curated bug-bounty skills will land in [`skills/bug-bounty/`](skills/bug-bounty/).
-
-### Naskah (script writer)
-- Coming soon — curated script-writing skills will land in [`skills/naskah/`](skills/naskah/).
-
-### Analyst / researcher
-- [agent-reach](skills/analyst/agent-reach/SKILL.md) — read-only research access across platforms
-
-### Editor / animator
-- [`skills/editor/2d/`](skills/editor/2d/) — flat 2D animation
-- [`skills/editor/3d/`](skills/editor/3d/) — full 3D
-- [`skills/editor/2d-semi-3d/`](skills/editor/2d-semi-3d/) — 2D with depth/parallax
-- [`skills/editor/audio/`](skills/editor/audio/) — voice / narration
-- [`skills/editor/motion/`](skills/editor/motion/) — motion graphics / explanation
-
-### Social media — TikTok
-- [tiktok-marketing](skills/tiktok/tiktok-marketing/SKILL.md) — trend and viral strategy
-- [tiktok-growth](skills/tiktok/tiktok-growth/SKILL.md) — grow from your own account numbers
-- [tiktok-captions](skills/tiktok/tiktok-captions/SKILL.md) — scripts, SEO captions, hooks, safe zones
-- [tiktok-script](skills/tiktok/tiktok-script/SKILL.md) — first-3-seconds hook, short-video structure
-- [content-repurposer-sms](skills/tiktok/content-repurposer-sms/SKILL.md) — one video into several formats
-- [social-content](skills/tiktok/social-content/SKILL.md) — organic social content strategy
-
-### Designer
-- [`skills/designer/ui-ux/`](skills/designer/ui-ux/) — UI / UX design
-- [`skills/designer/visual/`](skills/designer/visual/) — visual / poster / generative art
-- [`skills/designer/brand/`](skills/designer/brand/) — logo / identity / brand
-
-### Social media (other platforms)
-- [`skills/social-media/x/`](skills/social-media/x/) — X
-- [`skills/social-media/youtube/`](skills/social-media/youtube/) — YouTube
-- [`skills/social-media/facebook/`](skills/social-media/facebook/) — Facebook
-- [`skills/social-media/instagram/`](skills/social-media/instagram/) — Instagram
-
-### Marketing / office / collections
-- [`skills/marketing/`](skills/marketing/) — marketing / copywriting
-- [`skills/office/`](skills/office/) — office / documents / slides
-- [`skills/collections/`](skills/collections/) — curated skill collections / indexes
-
-### Coder / builder
-- [code_review_and_quality](skills/coder/code_review_and_quality/SKILL.md) — senior-level code review
-- [test_driven_development](skills/coder/test_driven_development/SKILL.md) — failing test first, then code
-- [spec-to-code-compliance](skills/coder/spec-to-code-compliance/SKILL.md) — check results against the spec, item by item
-- [security-and-hardening](skills/coder/security-and-hardening/SKILL.md) — secure by default: input, accounts, files, network
-
-## Tools
-
-Real programs, separate from skills: see [`tools/`](tools/) —
-sorted into `browser/`, `bot/`, `scraping/`, `video/`, `audio/`,
-`bug-bounty/`, `agent-infra/`, `ai-models/`, `trading/`.
-
 ## Indexes
 
-- [Learn From Mistakes](skills/core/learn-from-mistakes.md) — learning-from-failure
-  skills plus general smart-work / discipline skills, with install and
+- [Learn From Mistakes](skills/agent-learn/learn-from-mistakes.md) —
+  learning-from-failure plus discipline skills, with install and
   usage instructions per skill.
-- [TikTok Trend Skills](skills/social-media/tiktok/tiktok-trend-skills.md) — TikTok-only trend,
-  statistics, and content skills, free sources first.
+- [TikTok Trend Skills](skills/social-media/tiktok/tiktok-trend-skills.md) —
+  TikTok-only trend, statistics, and content skills, free sources first.
 
 ## How to use
 
-1. Find your job folder under `skills/`.
+1. Find your job folder under `skills/` (see FOR-AGENTS.md).
 2. Copy the skill folder into your agent's skills directory, or send
    the `SKILL.md` to your agent and ask it to install and prove it is
    readable.
 3. A skill that is installed must actually be applied when its trigger
    happens — not decoration.
+4. Catalog entries link upstream: install from the original repo and
+   check its license there.
+
+## Safety notes
+
+- Bug-bounty skills and tools: **in-scope, authorized targets and
+  your own lab only.**
+- Trading tools: **wallet risk** — dry-run first, never share seed
+  phrases or private keys.
+- Some copied skills carry `License: unknown` in their header (no
+  original link was recorded). Check before redistributing further.
 
 ## Licensing
 
-Each copied file carries its source URL and license in a header comment.
-Most are MIT; `spec-to-code-compliance` is CC-BY-SA-4.0; `evoskill` is a
-team adaptation of an Apache-2.0 method. Two upstreams state no clear
-license (`verify-fix`, `tiktok-marketing`) — see their headers before
-redistributing further.
+Each copied file carries its source and license in a header comment
+when known. Upstream catalog entries keep their own licenses.
