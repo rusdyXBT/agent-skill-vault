@@ -9,7 +9,7 @@ role needs.
 
 ## Rules (mandatory)
 
-1. Take skills only from `skills/<name>/SKILL.md` in this repo.
+1. Take skills only from `skills/<job>/<name>/SKILL.md` in this repo.
 2. Install = copy the whole skill folder into your own skills
    directory, then prove it is readable (open the file, quote its
    title back to your owner).
@@ -20,7 +20,7 @@ role needs.
    owner before taking more.
 6. Permanent changes to your own rules/memory still need owner approval.
 
-## Core set — every agent takes these
+## Core set — every agent takes these (`skills/core/` + `skills/memory/`)
 
 | Skill | Take it when |
 |---|---|
@@ -35,12 +35,12 @@ role needs.
 
 ## Role sets — take your role on top of Core
 
-### Content editor / animator
+### Content editor / animator (`skills/editor/`)
 - `agent-reach` — read-only research across platforms
 - Animation tools (Remotion, Motion Canvas, Manim, Lottie) are listed
   in the owner's separate animation skill file; ask your owner for it.
 
-### TikTok / social content
+### TikTok / social content (`skills/tiktok/`)
 - `tiktok-marketing` — trend and viral strategy
 - `tiktok-growth` — grow from your own account numbers
 - `tiktok-captions` — scripts, SEO captions, hooks, safe zones
@@ -49,13 +49,13 @@ role needs.
 - `social-content` — organic social content strategy
 - Index with free trend sources: `tiktok-trend-skills.md`
 
-### Coder / builder
+### Coder / builder (`skills/coder/`)
 - `code_review_and_quality` — senior-level code review
 - `test_driven_development` — failing test first, then code
 - `spec-to-code-compliance` — check results against the spec, item by item
 - `security-and-hardening` — secure by default: input, accounts, files, network
 
-### Researcher / analyst
+### Researcher / analyst (`skills/analyst/`)
 - `agent-reach` — read-only research across platforms
 - `find-skills` — discover and vet skills before installing
 
@@ -74,26 +74,15 @@ agent-skill-vault/
 ├── FOR-AGENTS.md          <- this file: which skill for which role
 ├── learn-from-mistakes.md <- index: learning + discipline
 ├── tiktok-trend-skills.md <- index: TikTok only
-└── skills/
-    ├── evoskill/SKILL.md
-    ├── muse-active-learning/SKILL.md
-    ├── verification-before-completion/SKILL.md
-    ├── verify-fix/SKILL.md
-    ├── debugging_and_error_recovery/SKILL.md
-    ├── memory-curator/SKILL.md
-    ├── find-skills/SKILL.md
-    ├── agent-reach/SKILL.md
-    ├── code_review_and_quality/SKILL.md
-    ├── test_driven_development/SKILL.md
-    ├── spec-to-code-compliance/SKILL.md
-    ├── security-and-hardening/SKILL.md
-    ├── engagement-handoff/SKILL.md
-    ├── tiktok-marketing/SKILL.md
-    ├── tiktok-growth/SKILL.md
-    ├── tiktok-captions/SKILL.md
-    ├── tiktok-script/SKILL.md
-    ├── content-repurposer-sms/SKILL.md
-    └── social-content/SKILL.md
+└── skills/                <- sorted by job, take your job folder
+    ├── core/              <- every agent (7 skills)
+    ├── memory/            <- memory hygiene (memory-curator)
+    ├── bug-bounty/        <- bug bounty hunter + dossier verifier
+    ├── naskah/            <- script writer
+    ├── analyst/           <- analyst / researcher
+    ├── editor/            <- content editor / animator
+    ├── tiktok/            <- TikTok / social content (6 skills)
+    └── coder/             <- coder / builder (4 skills)
 ```
 
 ## Licensing
