@@ -16,6 +16,7 @@ agent-skill-vault/
 ├── FOR-AGENTS.md          <- which skill for which role
 ├── learn-from-mistakes.md <- index: learning + discipline
 ├── tiktok-trend-skills.md <- index: TikTok only
+├── tools/                 <- real programs, not skills (e.g. LangBot)
 └── skills/                <- sorted by job, take your job folder
     ├── core/              <- every agent
     ├── memory/            <- memory hygiene
@@ -75,6 +76,11 @@ agent-skill-vault/
 - [test_driven_development](skills/coder/test_driven_development/SKILL.md) — failing test first, then code
 - [spec-to-code-compliance](skills/coder/spec-to-code-compliance/SKILL.md) — check results against the spec, item by item
 - [security-and-hardening](skills/coder/security-and-hardening/SKILL.md) — secure by default: input, accounts, files, network
+
+## Tools
+
+Real programs, separate from skills: see [`tools/`](tools/) —
+currently LangBot (AI chat bot framework).
 
 ## Indexes
 
