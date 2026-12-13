@@ -35,7 +35,7 @@ role needs.
 
 ## Role sets — take your role on top of Core
 
-### Content editor / animator (`skills/editor/`)
+### Content editor / animator (`skills/editor/` — take only your craft subfolder: `2d/`, `3d/`, `2d-semi-3d/`, `audio/`, or `motion/`; do not mix them)
 - `agent-reach` — read-only research across platforms
 - Animation tools (Remotion, Motion Canvas, Manim, Lottie) are listed
   in the owner's separate animation skill file; ask your owner for it.
@@ -81,6 +81,11 @@ agent-skill-vault/
     ├── naskah/            <- script writer
     ├── analyst/           <- analyst / researcher
     ├── editor/            <- content editor / animator
+    │   ├── 2d/            <- flat 2D
+    │   ├── 3d/            <- full 3D
+    │   ├── 2d-semi-3d/    <- 2D with depth/parallax
+    │   ├── audio/         <- voice / narration
+    │   └── motion/        <- motion graphics / explanation
     ├── tiktok/            <- TikTok / social content (6 skills)
     └── coder/             <- coder / builder (4 skills)
 ```
