@@ -21,7 +21,11 @@ agent-skill-vault/
 │   ├── bot/               <- chat bot frameworks (LangBot)
 │   ├── scraping/          <- web scraping / research
 │   ├── video/             <- video processing
-│   └── audio/             <- audio / voice processing
+│   ├── audio/             <- audio / voice processing
+│   ├── bug-bounty/        <- recon / hunting tools (in-scope only)
+│   ├── agent-infra/       <- agent infrastructure
+│   ├── ai-models/         <- local / free AI models
+│   └── trading/           <- trading tools (wallet risk: read warnings)
 └── skills/                <- sorted by job, take your job folder
     ├── core/              <- every agent
     ├── memory/            <- memory hygiene
@@ -34,7 +38,19 @@ agent-skill-vault/
     │   ├── 2d-semi-3d/    <- 2D with depth/parallax
     │   ├── audio/         <- voice / narration
     │   └── motion/        <- motion graphics / explanation
-    ├── tiktok/            <- TikTok / social content
+    ├── designer/          <- designer
+    │   ├── ui-ux/         <- UI / UX design
+    │   ├── visual/        <- visual / poster / generative art
+    │   └── brand/         <- logo / identity / brand
+    ├── social-media/      <- social media, split per platform
+    │   ├── x/             <- X
+    │   ├── tiktok/        <- TikTok
+    │   ├── youtube/       <- YouTube
+    │   ├── facebook/      <- Facebook
+    │   └── instagram/     <- Instagram
+    ├── marketing/         <- marketing / copywriting
+    ├── office/            <- office / documents / slides
+    ├── collections/       <- curated skill collections / indexes
     └── coder/             <- coder / builder
 ```
 
@@ -68,13 +84,29 @@ agent-skill-vault/
 - [`skills/editor/audio/`](skills/editor/audio/) — voice / narration
 - [`skills/editor/motion/`](skills/editor/motion/) — motion graphics / explanation
 
-### TikTok / social content
+### Social media — TikTok
 - [tiktok-marketing](skills/tiktok/tiktok-marketing/SKILL.md) — trend and viral strategy
 - [tiktok-growth](skills/tiktok/tiktok-growth/SKILL.md) — grow from your own account numbers
 - [tiktok-captions](skills/tiktok/tiktok-captions/SKILL.md) — scripts, SEO captions, hooks, safe zones
 - [tiktok-script](skills/tiktok/tiktok-script/SKILL.md) — first-3-seconds hook, short-video structure
 - [content-repurposer-sms](skills/tiktok/content-repurposer-sms/SKILL.md) — one video into several formats
 - [social-content](skills/tiktok/social-content/SKILL.md) — organic social content strategy
+
+### Designer
+- [`skills/designer/ui-ux/`](skills/designer/ui-ux/) — UI / UX design
+- [`skills/designer/visual/`](skills/designer/visual/) — visual / poster / generative art
+- [`skills/designer/brand/`](skills/designer/brand/) — logo / identity / brand
+
+### Social media (other platforms)
+- [`skills/social-media/x/`](skills/social-media/x/) — X
+- [`skills/social-media/youtube/`](skills/social-media/youtube/) — YouTube
+- [`skills/social-media/facebook/`](skills/social-media/facebook/) — Facebook
+- [`skills/social-media/instagram/`](skills/social-media/instagram/) — Instagram
+
+### Marketing / office / collections
+- [`skills/marketing/`](skills/marketing/) — marketing / copywriting
+- [`skills/office/`](skills/office/) — office / documents / slides
+- [`skills/collections/`](skills/collections/) — curated skill collections / indexes
 
 ### Coder / builder
 - [code_review_and_quality](skills/coder/code_review_and_quality/SKILL.md) — senior-level code review
@@ -85,7 +117,8 @@ agent-skill-vault/
 ## Tools
 
 Real programs, separate from skills: see [`tools/`](tools/) —
-sorted into `browser/`, `bot/`, `scraping/`, `video/`, `audio/`.
+sorted into `browser/`, `bot/`, `scraping/`, `video/`, `audio/`,
+`bug-bounty/`, `agent-infra/`, `ai-models/`, `trading/`.
 
 ## Indexes
 
