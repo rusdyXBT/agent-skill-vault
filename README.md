@@ -1,4 +1,4 @@
-# Skill Collection
+# Agent Skill Vault
 
 Kumpulan skill agent yang dikurasi rusdyXBT. Tiap file satu tema,
 isinya link asli skill + tutor cara install + cara pakai.
