@@ -16,7 +16,12 @@ agent-skill-vault/
 ├── FOR-AGENTS.md          <- which skill for which role
 ├── learn-from-mistakes.md <- index: learning + discipline
 ├── tiktok-trend-skills.md <- index: TikTok only
-├── tools/                 <- real programs, not skills (e.g. LangBot)
+├── tools/                 <- real programs, not skills
+│   ├── browser/           <- browsers / browser automation
+│   ├── bot/               <- chat bot frameworks (LangBot)
+│   ├── scraping/          <- web scraping / research
+│   ├── video/             <- video processing
+│   └── audio/             <- audio / voice processing
 └── skills/                <- sorted by job, take your job folder
     ├── core/              <- every agent
     ├── memory/            <- memory hygiene
@@ -80,7 +85,7 @@ agent-skill-vault/
 ## Tools
 
 Real programs, separate from skills: see [`tools/`](tools/) —
-currently LangBot (AI chat bot framework).
+sorted into `browser/`, `bot/`, `scraping/`, `video/`, `audio/`.
 
 ## Indexes
 
