@@ -14,8 +14,6 @@ job to the exact skill folder to take, so you never guess.
 agent-skill-vault/
 ├── README.md              <- this file
 ├── FOR-AGENTS.md          <- which skill for which role
-├── learn-from-mistakes.md <- index: learning + discipline
-├── tiktok-trend-skills.md <- index: TikTok only
 ├── tools/                 <- real programs, not skills
 │   ├── browser/           <- browsers / browser automation
 │   ├── bot/               <- chat bot frameworks (LangBot)
@@ -122,10 +120,10 @@ sorted into `browser/`, `bot/`, `scraping/`, `video/`, `audio/`,
 
 ## Indexes
 
-- [Learn From Mistakes](learn-from-mistakes.md) — learning-from-failure
+- [Learn From Mistakes](skills/core/learn-from-mistakes.md) — learning-from-failure
   skills plus general smart-work / discipline skills, with install and
   usage instructions per skill.
-- [TikTok Trend Skills](tiktok-trend-skills.md) — TikTok-only trend,
+- [TikTok Trend Skills](skills/social-media/tiktok/tiktok-trend-skills.md) — TikTok-only trend,
   statistics, and content skills, free sources first.
 
 ## How to use

@@ -47,7 +47,7 @@ role needs.
 - `tiktok-script` — first-3-seconds hook, short-video structure
 - `content-repurposer-sms` — one video into several formats
 - `social-content` — organic social content strategy
-- Index with free trend sources: `tiktok-trend-skills.md`
+- Index with free trend sources: `skills/social-media/tiktok/tiktok-trend-skills.md`
 
 ### Coder / builder (`skills/coder/`)
 - `code_review_and_quality` — senior-level code review
@@ -61,9 +61,9 @@ role needs.
 
 ## Indexes in this repo
 
-- `learn-from-mistakes.md` — learning-from-failure + discipline skills,
+- `skills/core/learn-from-mistakes.md` — learning-from-failure + discipline skills,
   with install and usage instructions per skill.
-- `tiktok-trend-skills.md` — TikTok-only trend/statistics/content skills,
+- `skills/social-media/tiktok/tiktok-trend-skills.md` — TikTok-only trend/statistics/content skills,
   free sources first.
 
 ## Repo structure
@@ -72,8 +72,6 @@ role needs.
 agent-skill-vault/
 ├── README.md              <- human overview + full skill list
 ├── FOR-AGENTS.md          <- this file: which skill for which role
-├── learn-from-mistakes.md <- index: learning + discipline
-├── tiktok-trend-skills.md <- index: TikTok only
 ├── tools/                 <- real programs, not skills
 │   ├── browser/           <- browsers / browser automation
 │   ├── bot/               <- chat bot frameworks (LangBot)
