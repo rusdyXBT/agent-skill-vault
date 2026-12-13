@@ -1,0 +1,5 @@
+name: "theme-craft"
+title: "Theme Craft — Tema & Hikmah Naskah (script agent)"
+description: "Merencanakan dan mengaudit lapisan tema naskah: controlling idea, lie/truth, tipe arc, desain antagonis, motif, dan audit tema — dipetakan ke hikmah/punchline organik per lane (LS/KH hikmah Islami bersumber, TC/TK sikap baik ringan, SH tema ketakutan/konsekuensi, FU kesimpulan singkat). Tanpa story CLI; cek tema manual dengan ledger/bible."
+category: "Work and knowledge"
+include_in_prompt: false

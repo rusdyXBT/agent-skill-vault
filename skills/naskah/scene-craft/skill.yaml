@@ -1,0 +1,5 @@
+name: "scene-craft"
+title: "Scene Craft — SCENE Naskah (script agent)"
+description: "Perencanaan dan pemeriksaan SCENE naskah video pendek Indonesia: scene/sequel, try/fail, scene cards, dialog subtext, deep POV, eksposisi, flashback dan time skip, serta opening/hook. Dipetakan ke format SCENE INTI (Visual 9:16 + Narator/dialog + SFX/musik + estimasi durasi). Tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

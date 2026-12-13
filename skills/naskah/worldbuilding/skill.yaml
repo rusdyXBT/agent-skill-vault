@@ -1,0 +1,5 @@
+name: "worldbuilding"
+title: "Worldbuilding — Lokasi, Sistem, Faksi, Artefak, Glosarium (script agent)"
+description: "Bangun dan jaga elemen dunia per lane untuk naskah video pendek Indonesia: lokasi, sistem (politik, teknologi, ekonomi, sosial, dll.), faksi, artefak, peta/rute perjalanan, kalender, bahasa penamaan, dan glosarium — dicatat di character bible lane (~/workspace/agent-naskah/bible-<lane>.md) dan dirujuk silang antar-naskah. Tanpa story CLI; semua cek dilakukan manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

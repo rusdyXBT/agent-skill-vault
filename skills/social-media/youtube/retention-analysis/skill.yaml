@@ -1,0 +1,5 @@
+name: "retention-analysis"
+title: "Retention Analysis — Analisis Retensi Pasca-Tayang (script agent)"
+description: "Baca sinyal retensi YouTube pasca-tayang — cliff drop-off, keluhan komentar, dan gap kompetitor — lalu ubah jadi satu perbaikan teruji untuk naskah berikutnya di 6 lane script agent (LS, TC, TK, KH, SH, FU). Referensi metode; angka retensi dibaca via yt-retention, kalibrasi WPM/durasi per lane dari durasi aktual [JADI] editor."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "hook-machine"
+title: "Hook Machine"
+description: "Build a data-backed hook rubric from winning videos, then write and grade 3-second hooks against it."
+category: "Work and knowledge"
+include_in_prompt: false

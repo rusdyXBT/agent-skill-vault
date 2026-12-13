@@ -1,0 +1,5 @@
+name: "writing-beats"
+title: "Writing Beats — Beat & Grounding Naskah (script agent)"
+description: "Merakit riset menjadi naskah beat demi beat dengan grounding konsep: satu beat satu gerakan/scene, setiap konsep di-grounding sebelum dipakai beat berikutnya, naskah selesai saat perjalanan lengkap bukan saat pile habis. Untuk 6 lane (LS, TC, TK, KH, SH, FU). Workflow interaktif hulu tidak dijalankan harfiah; tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "discovery-drafting"
+title: "Discovery Drafting — Draf Cepat Anti Writer's Block (script agent)"
+description: "Draf cepat tanpa outline dulu (pantsing) untuk naskah video pendek Indonesia: kernel satu paragraf, tulis maju, lalu reconcile ke bible lane. Tanpa story CLI; cek manual via ledger dan bible lane; draf tetap wajib QC + preflight sebelum kirim."
+category: "Work and knowledge"
+include_in_prompt: false

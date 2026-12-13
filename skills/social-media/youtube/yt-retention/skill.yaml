@@ -1,0 +1,5 @@
+name: "yt-retention"
+title: "YouTube Retention"
+description: "Read a YouTube Studio audience-retention export to find the hook leak, cliffs, and slide, then name the single biggest fix for the next script."
+category: "Work and knowledge"
+include_in_prompt: false

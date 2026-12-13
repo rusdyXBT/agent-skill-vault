@@ -1,0 +1,5 @@
+name: "narrative-fallacy-guard"
+title: "Narrative Fallacy Guard — Audit Narasi (script agent)"
+description: "Mencegah fakta-fakta benar dirangkai jadi cerita yang salah: QC tahap akhir draf KH (true story) dan FU, serta LS bila kisah dirangkai dari beberapa sumber; SH/TC/TK hanya bila mengklaim 'berdasarkan kisah nyata'. Cek wajib: retrospective slot audit, flip test + separation test, inevitability audit + overshoot check, survivorship graveyard pass, counterfactual admissibility gate, proportion & omission audits. Disclosure audit masuk catatan QC, bukan narasi naskah. INTI v2 menang bila bertentangan: klaim C / hadits dhaif tetap tidak dipakai, disclosure tidak menghidupkannya. Gunakan saat user menyebut hindsight bias, narrative fallacy, survivorship bias, inevitability, halo effect, outcome bias, just-so story, teleologi, atau Whig history."
+category: "Work and knowledge"
+include_in_prompt: false

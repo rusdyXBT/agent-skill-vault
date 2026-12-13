@@ -1,0 +1,5 @@
+name: "cc-motion-design"
+title: "Motion Design for Visual Prompts"
+description: "Specify timing, staging, anticipation, and choreography for motion in a visual scene prompt, without editing or rendering video."
+category: "Work and knowledge"
+include_in_prompt: false

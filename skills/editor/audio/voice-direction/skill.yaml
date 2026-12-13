@@ -1,0 +1,5 @@
+name: "voice-direction"
+title: "Voice Direction — Arahan Suara TTS per Scene (script agent)"
+description: "Referensi metode mengarahkan suara TTS seperti sutradara suara: arahkan niat bukan bunyi, sedikit cue dan tepat letaknya, tulis untuk telinga model, eja-ulang (respell) nama/istilah yang salah baca, generate per chunk, satu variabel per retake, aturan tiga-strike. Dipakai script agent hanya untuk menulis naskah TTS-ready dan nada baca per scene; generasi dan penilaian audio adalah tugas editor. Suara motion sudah dikunci (KH Charon, SH Enceladus, FU Puck, mesin Gemini) — skill ini tidak membuat profil suara baru."
+category: "Work and knowledge"
+include_in_prompt: false

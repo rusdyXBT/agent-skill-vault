@@ -1,0 +1,5 @@
+name: "dialogue"
+title: "Dialog — Diagnostik Dialog Naskah (script agent)"
+description: "Mendiagnosis dialog naskah yang datar untuk 6 lane (LS, TC, TK, KH, SH, FU): suara karakter yang sama semua (D1), dialog kayu (D2), exposition dump (D3), tanpa subtext (D4), dialog satu fungsi (D5), dan pacing dialog tidak cocok (D6) — dengan tiga lapis teks/subtext/konteks, tes double-duty, katalog anti-pattern, aturan tag-vs-beat, dan pemetaan dialog/narasi + nada baca per lane. Diadaptasi ke Bahasa Indonesia dari jwynia/agent-skills (dialogue, MIT). Tanpa wawancara interaktif; subtext tidak boleh mengubah makna kutipan ayat/hadits/fakta; dialog nabi/sahabat tidak dikarang sebagai kutipan asli."
+category: "Work and knowledge"
+include_in_prompt: false

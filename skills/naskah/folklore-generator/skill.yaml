@@ -1,0 +1,5 @@
+name: "folklore-generator"
+title: "Folklore Generator — Folklor Karangan untuk Fiksi SH (script agent)"
+description: "Mengarang unsur folklor baru (kepercayaan, ritual, penjelasan rakyat, jalur ekspansi) dari objek/fenomena untuk fiksi orisinal Example Lane yang dinyatakan fiksi. BUKAN database folklor Indonesia; jangan pernah diklaim folklor asli. Dilarang untuk LS/KH."
+category: "Work and knowledge"
+include_in_prompt: false

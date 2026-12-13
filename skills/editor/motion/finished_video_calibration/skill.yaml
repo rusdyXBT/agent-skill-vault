@@ -1,0 +1,26 @@
+name: finished_video_calibration
+title: Finished Video Calibration
+description: Apply lessons from a finished video to every later script draft before delivery, using same voice measured tempo as a provisional check and content led structure instead of default formulas.
+category: Writing
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:05c4c2ed-d917-4427-8551-4ec340c9bfea
+  - message:assistant-msg-01a2654d-0eab-7d87-b349-185e486c3576
+  - 0b87cde1
+  - 3b6861d6
+  - 01e03b89
+  - 0283ee89
+  - /home/hatch/workspace/custom-skills/retention-analysis/SKILL.md
+  - /home/hatch/workspace/custom-skills/line-editing/SKILL.md
+  measurement:
+    proxy_metric_id: owner_calibration_and_formula_corrections_per_draft
+    success_criterion: Over the window, drafts delivered after install draw zero owner corrections about habitual counts of three, same voice and lane tempo estimates that ignore a provisional finished video check, missing first frame selling point, missing on screen source, double recap, flat emotion beats, or desynced progress indicators, and each delivery summary states its tempo basis as provisional single video or recalibrated per lane plus its structure reason.
+    window_days: 14
+  needs_review: false
+  rationale: The first finished video showed real voice tempo slower than the paper rate, a double recap, no on screen source, a first frame that missed the selling point, flat emotion, and a desynced progress indicator, and the owner corrected the assistant to apply those structural lessons to all lanes rather than one (handles 0b87cde1 and 3b6861d6). The owner then questioned why scenes and lists keep coming in threes (message:05c4c2ed-d917-4427-8551-4ec340c9bfea), and the assistant conceded opening lists are habitually three items (message:assistant-msg-01a2654d-0eab-7d87-b349-185e486c3576). Earlier, all six first drafts passed technical checks yet the owner called them bad and unnatural (01e03b89, 0283ee89). Existing unmanaged skills cover read aloud editing, voice style, and short form structure, and retention-analysis already governs per lane words per minute recalibration from finished durations with no rate change from a single video, so this skill scopes tempo to a provisional same voice and lane check that feeds that recalibration without overriding it. It also exempts verbatim Qur'an, hadith, and doa quotes and sourced facts from the naturalness rewrite, matching line-editing. None of the existing skills encodes applying finished video structural calibration across all later drafts or an anti default count audit, so this adds that distinct pre delivery gate without duplicating them.
+  review_after: 2026-12-25T14:32:39.633454+00:00
+  reviewed_at: 2026-12-11T14:32:39.633454+00:00
+  run_id: sirun_88992b66d9314102a02a1a1f438969b2

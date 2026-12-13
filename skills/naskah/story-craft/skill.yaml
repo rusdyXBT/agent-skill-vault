@@ -1,0 +1,5 @@
+name: "story-craft"
+title: "Story Craft — Beat Sheet Naskah (script agent)"
+description: "Membangun cerita di balik naskah sebagai beat sheet: tiap beat harus berubah (from → to), beat tersambung 'tapi / oleh karena itu' bukan 'lalu', five-second moment, dan pemilihan struktur per format/durasi lane untuk 6 lane (LS, TC, TK, KH, SH, FU). Output beat sheet, bukan prosa; pasangan alami script-writing (satu repo, belum terpasang). Overlap dengan plot-structure (arc/timeline) dan writing-beats (grounding/rakitan) — lihat Adaptasi script agent di SKILL.md untuk pembagian kerja. INTI v2 menang bila bertentangan."
+category: "Work and knowledge"
+include_in_prompt: false

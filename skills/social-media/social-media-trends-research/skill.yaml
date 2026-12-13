@@ -1,0 +1,5 @@
+name: "social-media-trends-research"
+title: "Riset Tren Media Sosial — Google Trends + Reddit (script agent)"
+description: "Riset tren media sosial tanpa key untuk bahan topik/premis naskah Indonesia: pytrends Google Trends (geo ID, hl id-ID, tz 420 WIB) + Reddit JSON publik + browser.search / wide-research sebagai pengganti Perplexity MCP yang tidak tersedia di Muse. Tren hanya sinyal topik, bukan bukti kebenaran dan bukan untuk posting."
+category: "Work and knowledge"
+include_in_prompt: false

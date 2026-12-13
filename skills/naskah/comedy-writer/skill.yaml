@@ -1,0 +1,5 @@
+name: "comedy-writer"
+title: "Comedy Writer — Observasi, Spesifisitas & Punchline untuk TC & TK (script agent)"
+description: "Penulis komedi umum (stand-up bit, monolog, one-liner, observational story, roast, esai komik) dari l8ntlabs/agent-skills (MIT): observasi benar + spesifisitas + surprise-yang-tak-terhindarkan, punchline di kata terakhir, jangan jelaskan lelucon. Untuk naskah komedi video pendek Indonesia Example Lane & Example Lane — family-safe, TTS-ready, 150 WPM, 2-3 menit; format naskah mengikuti INTI v2. Roast hanya ke karakter fiksi/situasi, tidak pernah ke orang nyata/tokoh suci; materi suci, fakta, dan korban bukan bahan lelucon."
+category: "Work and knowledge"
+include_in_prompt: false

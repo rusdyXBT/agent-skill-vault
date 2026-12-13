@@ -1,0 +1,5 @@
+name: "film-script-supervisor"
+title: "Film Script Supervisor — Log Kontinuitas per Scene (script agent)"
+description: "Log kontinuitas per scene saat menulis dan QC naskah: props, status karakter, lokasi, dan perubahan dialog per scene, dipetakan ke ledger, character bible, dan CATATAN KONTINUITAS. Tanpa kru film dan tanpa CLI; syuting/take dipetakan ke draf vs naskah final."
+category: "Work and knowledge"
+include_in_prompt: false

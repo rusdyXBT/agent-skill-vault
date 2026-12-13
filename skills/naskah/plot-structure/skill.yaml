@@ -1,0 +1,5 @@
+name: "plot-structure"
+title: "Plot Structure — Struktur Alur Naskah (script agent)"
+description: "Merencanakan dan mengelola arc cerita, plot point, setup/payoff, dan timeline naratif untuk naskah video pendek Indonesia 6 lane (LS, TC, TK, KH, SH, FU): model struktur (three-act, hero's journey, save the cat, kishotenketsu, Fichtean, story circle), beat sheet per part, dan Snowflake Method. Tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

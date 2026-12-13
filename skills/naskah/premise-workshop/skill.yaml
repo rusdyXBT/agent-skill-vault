@@ -1,0 +1,5 @@
+name: "premise-workshop"
+title: "Premise Workshop — Uji Ide Jadi Premis (script agent)"
+description: "Menguji percikan ide menjadi premis yang layak sebelum naskah video pendek ditulis: what-if, logline, premis dan counter-premis, taruhan, bentuk/durasi, judul, dan cek komparasi — dipetakan ke tahap pilih topik + cek ledger anti-dobel script agent (kunci-topik, angle, jendela 90 hari, LS vs KH 14 hari) dengan gerbang kelayakan sumber. Tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

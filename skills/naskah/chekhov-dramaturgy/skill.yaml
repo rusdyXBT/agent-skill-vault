@@ -1,0 +1,5 @@
+name: "chekhov-dramaturgy"
+title: "Dramaturgi Chekhov — Struktur Mood 4 Babak (script agent)"
+description: "Menulis naskah dengan cara Chekhov (契诃夫戏剧法) untuk 6 lane (LS, TC, TK, KH, SH, FU): struktur mood empat babak tanpa klimaks sentral, peristiwa besar di luar layar, jawaban benar di babak 1 lalu ditolak, peristiwa yang diumumkan tapi tidak terjadi, penutup tiga lapis (monolog harapan + kalimat nihilis + aksi rumah tangga), konflik manusia vs lingkungan tanpa penjahat, benda bawaan + ungkapan khas tiap tokoh, rantai cinta satu arah, dan dialog meleset setengah langkah. Utama untuk Example Lane dan episode reflektif Example Lane; Example Lane jangan pakai. Diterjemahkan dari Mandarin dan diadaptasi ke Bahasa Indonesia dari jtydhr88/screenwriting-skills (chekhov-dramaturgy). Subtext detail milik sw-dialogue/scene-craft; INTI v2 menang bila bertentangan."
+category: "Work and knowledge"
+include_in_prompt: false

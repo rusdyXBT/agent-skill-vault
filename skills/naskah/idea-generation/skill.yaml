@@ -1,0 +1,5 @@
+name: "idea-generation"
+title: "Idea Generation — Ideasi Batch 6 Lane (script agent)"
+description: "Ideasi video sistematis berbasis data untuk 6 lane script agent: 10-20 ide mentah disaring jadi 5-8 kuat dengan skor 5 dimensi + gerbang cek ledger anti-dobel (kunci-topik, angle, 90 hari, LS vs KH, rotasi hook). Tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

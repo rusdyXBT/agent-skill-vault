@@ -1,0 +1,28 @@
+name: x_link_summary_routing
+title: Summarize X Links Through the Working Reader
+description: Use before Agent Reach login handling whenever an X or Twitter link needs reading or summarizing, to read posts through the working box reader, deduplicate outbound links, and present them under category headers in a numbered name and link list.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:e0a7fc49-60ca-48b5-bf7b-4c9a1ab9ae2a
+  - message:assistant-msg-01a25a48-c051-721d-beaf-fec4b2367de2
+  - message:6d79e322-e15b-40f5-9a6c-b2a60a90b9ff
+  - message:assistant-msg-d1a56d38-6ff9-55d0-0b82-984037e8b1f0
+  - message:1789365a-6598-4a19-9d16-f3f9bec611b7
+  - message:d83b0007-1315-46d5-bb94-9f68aab3c917
+  - message:c9b13d33-a7fc-45a2-b674-12866478d52f
+  - message:45af5f17-5e9c-474e-9afe-0b0166a5f773
+  - ~/workspace/custom-connectors/custom.simularbox/CONNECTOR.md Verified 2026-12-09 section
+  - ~/workspace/custom-skills/agent-reach/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install X link tasks, zero tasks retry an Agent Reach or local browser X login before the box route, zero link lists need a user format correction, and every bulk summary reconciles incoming, read, failed and unique link counts.
+    window_days: 30
+  needs_review: false
+  rationale: 'X reading failed through Agent Reach login and the local browser, prompting the user correction e0a7fc49, then the Simular box read an X post in full without an X login (01a25a48) and later read 61 of 61 posts with 77 unique GitHub links deduplicated (d1a56d38). The working route lives only in an unmanaged connector doc whose body is still mostly template with a verified appendix, and skill search for X link summarization returned no covering skill, while agent_reach still presents X as one of its channels. The same episode needed four user corrections to reach the category header plus numbered name and link list shape (1789365a, d83b0007, c9b13d33, 45af5f17). Consolidation was reviewed first because 15 learned skills are active: the make.fun gates, mint fee and race checks, publish gate, package audit and status verification are distinct triggers, several are inside their measurement windows, and none covers X link routing or list presentation, so no mergeable overlap remains and one narrow skill is added instead of merging unlike gates. Other candidates were rejected because FB approve trigger discipline belongs to publish_part_gate inside its window to 2027-01-05, catalog completeness belongs to team_package_merge_audit inside its window to 2027-01-07, and the remaining failures carry no root cause detail. Conflict repair: the Simularbox connector doc and the agent-reach skill are both unmanaged custom files this loop cannot replace, so no reciprocal Related skills link or agent-reach boundary note can be published from here. The skill therefore carries no direct link to the Simularbox doc and routes through muse.connector_search instead, and its description, which is what skill selection sees, states the precedence over Agent Reach login handling for X links, with an explicit switch rule for an Agent Reach NEED_LOGIN result on X.'
+  review_after: 2027-01-08T12:31:16.530980+00:00
+  reviewed_at: 2026-12-09T12:31:16.530980+00:00
+  run_id: sirun_51f1a70a78724770a753197fe289bffb

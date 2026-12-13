@@ -1,0 +1,20 @@
+name: publish_part_gate
+title: Gate a Scheduled Part Publish and Reconcile the Board
+description: Run a per-post checklist and a nightly three source reconciliation before you publish a scheduled part.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - chunk_handoff a partner agent SOP analysis 2026-12-06 11:36:10
+  - chunk_handoff Isekai zero posts 2026-12-06 07:06:12
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install scheduled publishing work, zero posts fire while any per-post checklist line fails, and zero delivered files sit unposted for a day while the board calls them ready.
+    window_days: 30
+  rationale: 'The a partner agent SOP analysis on 2026-12-06 named three mechanisms this system lacks: a hash manifest, a five rule anti-skip checklist, and a three source nightly reconciliation. The board plus habit approach failed the same way in the same window: Donghua jumped from Ep 5 to Ep 11, Isekai Ep 1 sat in Drive a day while the board called it ready, and four a partner agent deliveries were labelled duplicates from matching duration and size although the files were newly uploaded. Consolidation was reviewed by reading all 13 active learned skills and no mergeable overlap remains.'
+  review_after: 2027-01-05T12:04:19.603893+00:00
+  needs_review: false
+  reviewed_at: 2026-12-06T12:04:19.603893+00:00
+  run_id: sirun_da82c8c82b9d472686bc75c6a60e57c7

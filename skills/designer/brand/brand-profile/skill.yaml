@@ -1,0 +1,5 @@
+name: "brand-profile"
+title: "Brand Profile"
+description: "Load or create a durable brand profile of voice, audience, positioning, proof, and guardrails before any content work begins."
+category: "Work and knowledge"
+include_in_prompt: false

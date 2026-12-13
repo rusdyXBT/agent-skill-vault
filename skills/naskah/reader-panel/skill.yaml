@@ -1,0 +1,5 @@
+name: "reader-panel"
+title: "Reader Panel — Uji Baca Simulasi Naskah (script agent)"
+description: "Panel pembaca simulasi untuk uji baca naskah sebelum kirim: lima persona (genre, line editor/TTS, sensitivitas, kontinuitas, first-page/hook 3 detik) membaca draf dan mencatat temuan per scene. Simulasi internal saja — bukan QC manusia/preflight, bukan pembaca nyata; tanpa story CLI dan tanpa git."
+category: "Work and knowledge"
+include_in_prompt: false

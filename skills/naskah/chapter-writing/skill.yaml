@@ -1,0 +1,5 @@
+name: "chapter-writing"
+title: "Chapter Writing — Menulis Part/Episode Naskah (script agent)"
+description: "Menulis satu part/episode naskah video pendek Indonesia outline-first: kumpulkan konteks dari ledger dan bible lane, susun outline beat-by-beat, tulis naskah penuh, lalu perbarui kontinuitas, setup/payoff, dan cliffhanger akhir part. Tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

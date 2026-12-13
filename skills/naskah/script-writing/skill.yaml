@@ -1,0 +1,5 @@
+name: "script-writing"
+title: "Script Writing — Naskah Suara+Gambar, TTS-Ready (script agent)"
+description: "Menulis naskah sebagai rencana suara+gambar, bukan esai: tulis untuk telinga, satu napas per baris, kata terkuat terakhir, hitung kata menjadi durasi, satu loop terbuka setiap saat, jangan narasikan yang terlihat. Untuk voiceover, narasi, talking-head, skit, dialog, dan naskah animasi. Dipetakan ke format naskah INTI script agent (SCENE Visual 9:16, caption draft maks 400 karakter, hashtag maks 5, WPM per lane LS 120, KH 125, SH 110, TC/TK/FU 150). Overlap ~50% dengan short-form-video-script: skill ini untuk pengetatan baris-per-baris lintas format, short-form-video-script untuk kerangka WATCH video vertikal."
+category: "Work and knowledge"
+include_in_prompt: false

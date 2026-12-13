@@ -1,0 +1,5 @@
+name: "genre-craft"
+title: "Genre Craft — Horor, Komedi, Serial (script agent)"
+description: "Paket genre horor, komedi, dan serial/episodik untuk naskah video pendek Indonesia: horor Example Lane, komedi Example Lane dan Example Lane, dan seri multi-part. Tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

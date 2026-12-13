@@ -1,0 +1,5 @@
+name: "cc-stop-slop"
+title: "Stop Slop"
+description: "Remove predictable AI writing patterns from prose by cutting filler, breaking formulas, and using active voice."
+category: "Work and knowledge"
+include_in_prompt: false

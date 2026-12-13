@@ -1,0 +1,5 @@
+name: "humanize-audio"
+title: "Humanize Audio Scripts for TTS"
+description: "Make narration scripts sound natural when read by text to speech, using pauses, short sentences, and tone marks."
+category: "Work and knowledge"
+include_in_prompt: false

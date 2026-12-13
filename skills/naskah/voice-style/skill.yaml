@@ -1,0 +1,5 @@
+name: "voice-style"
+title: "Voice Style — Gaya Suara & Lembar Gaya per Lane (script agent)"
+description: "Menjaga konsistensi gaya suara dan gaya bahasa naskah video pendek Indonesia: lembar gaya (style sheet) per lane, register dan nada baca per lane, suara karakter, ejaan EYD, dialog TTS-ready, dan cek prosa manual. Dipakai saat membuat atau mengunci lembar gaya, saat suara narasi/dialog mulai drift antar naskah, atau saat cek prosa sebelum naskah dikirim."
+category: "Work and knowledge"
+include_in_prompt: false

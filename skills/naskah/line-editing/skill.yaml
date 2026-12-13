@@ -1,0 +1,5 @@
+name: "line-editing"
+title: "Line Editing — Revisi Kalimat Naskah (script agent)"
+description: "Revisi kalimat naskah tingkat baris: kejelasan, ketepatan, ekonomi kata, ritme, pembedaan suara karakter, copyedit EYD, read-aloud pass TTS-ready, dan proof pass — tanpa mengubah fakta, sumber, atau makna kutipan. Untuk naskah video pendek Indonesia enam lane script agent. Tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

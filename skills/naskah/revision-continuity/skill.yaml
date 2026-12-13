@@ -1,0 +1,5 @@
+name: "revision-continuity"
+title: "Revision Continuity — Revisi Naskah & Kontinuitas (script agent)"
+description: "Revisi naskah yang sudah ada tanpa kehilangan kontinuitas antar-part: tangga pass bernama (structure, character, theme, continuity, pacing, line, copyedit, proof), audit kontinuitas, reverse outline, reveal economy, length pass per durasi lane, dan snapshot via file versi baru V2+ dengan SHA baru. Tanpa story CLI; cek manual via ledger dan bible lane."
+category: "Work and knowledge"
+include_in_prompt: false

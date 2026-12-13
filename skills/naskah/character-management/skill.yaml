@@ -1,0 +1,5 @@
+name: "character-management"
+title: "Character Management — Profil & Relasi Karakter (script agent)"
+description: "Mengelola profil, relasi, arc, dan kontinuitas karakter untuk naskah video pendek Indonesia: maskot dan tokoh per lane script agent (Example Lane, Example Lane, Example Lane, Example Lane, Example Lane, Example Lane). Tanpa story CLI; cek manual via ledger dan bible lane. Sifat, gaya bicara, dan profil suara karakter merujuk bible lane — yang BELUM DIKUNCI tidak dikarang."
+category: "Work and knowledge"
+include_in_prompt: false

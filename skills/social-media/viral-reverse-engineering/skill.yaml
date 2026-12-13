@@ -1,0 +1,5 @@
+name: "viral-reverse-engineering"
+title: "Viral Reverse-Engineering"
+description: "Reverse-engineer why a piece of content went viral by isolating its load-bearing mechanism and share trigger, then apply that mechanism to the creator's own niche without copying the original."
+category: "Work and knowledge"
+include_in_prompt: false

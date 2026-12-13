@@ -1,0 +1,5 @@
+name: "youtube-thumbnail"
+title: "YouTube Thumbnail"
+description: "Generate a branded YouTube thumbnail brief and image prompt from a video title, using high-CTR principles. Use whenever the user says 'thumbnail', 'youtube thumbnail', 'build me a thumbnail', or wants a video cover image. Adapted for script agent lanes: no prophet or sacred faces for Example Lane and Example Lane."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "editorial-review"
+title: "Editorial Review — Sensitivity, Orang Nyata, Izin Kutipan (script agent)"
+description: "QC editorial sebelum preflight untuk naskah video pendek Indonesia: sensitivity/authenticity reader (penggambaran nabi, sahabat, tokoh suci LS/KH), defamation-risk untuk orang nyata di true story, dan izin kutipan (lirik, puisi, epigraf, ayat Qur'an, hadits). Tanpa story CLI, tanpa git, tanpa DOCX; semua lewat ledger dan file .md."
+category: "Work and knowledge"
+include_in_prompt: false

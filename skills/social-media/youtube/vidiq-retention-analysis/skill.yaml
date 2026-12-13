@@ -1,0 +1,5 @@
+name: "vidiq-retention-analysis"
+title: "vidIQ Retention Analysis (script agent)"
+description: "Find where and why viewers leave an authorized YouTube video using vidIQ audience-retention analytics, the transcript, watched scenes when available, and comments. Use when asked about 'audience retention', 'watch time', 'where people drop off', 'my intro or hook loses viewers', or 'average view duration is low', or for pacing and structure advice on one video. script agent: reads the private retention curve without a CSV export; full mode needs the owner's vidIQ account + MCP connection (not yet set up, never create or buy without owner approval); own YouTube channels only, no Facebook data."
+category: "Work and knowledge"
+include_in_prompt: false

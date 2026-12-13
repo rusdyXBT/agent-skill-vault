@@ -1,0 +1,5 @@
+name: "sw-series-engine-bible"
+title: "Series Engine & Bible — Engine Seri Naskah Berseri (script agent)"
+description: "Merancang dan menguji seri naskah berseri 6 lane (LS, TC, TK, KH, SH, FU): engine/franchise (concept + conflict + theme + story pattern), tes 100 part vs tes kehilangan-tekanan engine, jaringan karakter yang terus menghasilkan konflik (ranjau, vektor relasi, want/need), tipe part pertama (premise/midstream/hybrid), dan dokumen logline → proposal → treatment → bible yang dipetakan ke bible lane + ledger. Diterjemahkan dari Mandarin dan diadaptasi ke Bahasa Indonesia dari jtydhr88/screenwriting-skills (sw-series-engine-bible, Rabkin/Landau/Oberg). Tanpa story CLI; cek kanon manual; INTI menang atas skill bila bertentangan."
+category: "Work and knowledge"
+include_in_prompt: false

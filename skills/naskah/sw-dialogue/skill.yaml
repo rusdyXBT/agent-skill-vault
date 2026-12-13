@@ -1,0 +1,5 @@
+name: "sw-dialogue"
+title: "Dialog — Subtext & Dialog Naskah (script agent)"
+description: "Menulis dan merevisi dialog naskah video pendek Indonesia 6 lane (LS, TC, TK, KH, SH, FU): dialog sebagai tindakan, subtext (yang terucap / tak terucap / tak terucapkan), eksposisi sebagai amunisi, beat aksi-reaksi, cacat kredibilitas/bahasa/isi/desain, dialog khas karakter, tes tutup-nama, dan analisis beat per scene. Diterjemahkan dari Mandarin dan diadaptasi ke Bahasa Indonesia dari jtydhr88/screenwriting-skills (sw-dialogue, McKee). Tanpa wawancara interaktif; subtext tidak boleh mengubah makna kutipan ayat/hadits/fakta; dialog nabi/sahabat tidak dikarang sebagai kutipan asli."
+category: "Work and knowledge"
+include_in_prompt: false

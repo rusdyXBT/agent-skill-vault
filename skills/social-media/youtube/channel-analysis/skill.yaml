@@ -1,0 +1,5 @@
+name: "channel-analysis"
+title: "Channel Analysis"
+description: "Deep-analyze a YouTube channel over a date range to find the topics, hooks, formats, and patterns that separate winners from average videos, working in partial mode without an API key."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "series-continuity"
+title: "Series Continuity — Kanon Seri Naskah (script agent)"
+description: "Menjaga kanon tetap konsisten antar-part naskah berseri per lane (sekuel, prekuel, spin-off) memakai ledger dan character bible. Tanpa story CLI; cek kanon manual."
+category: "Work and knowledge"
+include_in_prompt: false

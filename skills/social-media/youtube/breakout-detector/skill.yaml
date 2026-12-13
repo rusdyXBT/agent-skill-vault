@@ -1,0 +1,5 @@
+name: "breakout-detector"
+title: "Breakout Detector"
+description: "Find the exact video where a small channel broke out and reverse-engineer what changed in topic, hook, format, or packaging."
+category: "Work and knowledge"
+include_in_prompt: false

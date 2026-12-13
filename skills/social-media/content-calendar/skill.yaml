@@ -1,0 +1,5 @@
+name: "content-calendar"
+title: "Content Calendar — Kalender Tayang Mingguan 6 Lane (script agent)"
+description: "Perencanaan kalender tayang mingguan 6 lane script agent (Example Lane, Example Lane, Example Lane, Example Lane, Example Lane, Example Lane): pilar = 6 lane, ritme 3 naskah/hari per lane (18/hari, plafon bukan target), batch = satu sesi satu lane (3 naskah sampai QC selesai). Kalender TAYANG (urusan poster), bukan antrean editor: ledger + WIP cap (maks 6/lane, 12/bot) + stok SIAP-KIRIM maks 3 hari/lane dari INTI v2 tetap berlaku. Slot diisi ide idea-generation skor 20+ yang lolos gerbang cek ledger."
+category: "Work and knowledge"
+include_in_prompt: false

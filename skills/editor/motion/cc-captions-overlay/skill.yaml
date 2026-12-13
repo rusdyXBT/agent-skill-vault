@@ -1,0 +1,5 @@
+name: "cc-captions-overlay"
+title: "Captions Overlay Doctrine"
+description: "Decide drop, rail, or embed for each spoken phrase and lay out captions as an overlay, never a reserved band."
+category: "Work and knowledge"
+include_in_prompt: false

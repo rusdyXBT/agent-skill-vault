@@ -1,0 +1,5 @@
+name: "yt-audience-insights"
+title: "YouTube Audience Insights"
+description: "Read a YouTube audience from the comments: recurring questions (3+ times = next-script candidate per lane), superfans, sentiment, and which comments to reply to or pin. Complements yt-retention: retention shows where viewers drop off, this shows why. Works without a key from pasted comments or CSV; YouTube Data API key needs owner decision."
+category: "Work and knowledge"
+include_in_prompt: false
