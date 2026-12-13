@@ -1,6 +1,71 @@
-# Coder / builder
+# skills/coder
 
-- [code_review_and_quality](code_review_and_quality/SKILL.md) — senior-level code review
-- [test_driven_development](test_driven_development/SKILL.md) — failing test first, then code
-- [spec-to-code-compliance](spec-to-code-compliance/SKILL.md) — check results against the spec, item by item
-- [security-and-hardening](security-and-hardening/SKILL.md) — secure by default: input, accounts, files, network
+## Skills in this folder
+
+- [a11y-debugging](a11y-debugging/SKILL.md)
+- [accessibility](accessibility/SKILL.md)
+- [cargo-fuzz](cargo-fuzz/SKILL.md)
+- [ci-cd-and-automation](ci-cd-and-automation/SKILL.md)
+- [code_review_and_quality](code_review_and_quality/SKILL.md)
+- [cookie-debugging](cookie-debugging/SKILL.md)
+- [debug-optimize-lcp](debug-optimize-lcp/SKILL.md)
+- [deploy-to-vercel](deploy-to-vercel/SKILL.md)
+- [eas-app-stores](eas-app-stores/SKILL.md)
+- [expo-animation](expo-animation/SKILL.md)
+- [expo-data-fetching](expo-data-fetching/SKILL.md)
+- [expo-design-system](expo-design-system/SKILL.md)
+- [expo-dev-client](expo-dev-client/SKILL.md)
+- [expo-native-ui](expo-native-ui/SKILL.md)
+- [expo-overview](expo-overview/SKILL.md)
+- [expo-project-structure](expo-project-structure/SKILL.md)
+- [expo-router](expo-router/SKILL.md)
+- [expo-ui](expo-ui/SKILL.md)
+- [foundry-forge](foundry-forge/SKILL.md)
+- [inspect-in-devtools](inspect-in-devtools/SKILL.md)
+- [memory-leak-debugging](memory-leak-debugging/SKILL.md)
+- [openapi-spec-generation](openapi-spec-generation/SKILL.md)
+- [opencode_delegation](opencode_delegation/SKILL.md)
+- [playwright-cli](playwright-cli/SKILL.md)
+- [post-patch-validation](post-patch-validation/SKILL.md)
+- [property-based-testing](property-based-testing/SKILL.md)
+- [prove-patch](prove-patch/SKILL.md)
+- [reproduce-bug](reproduce-bug/SKILL.md)
+- [roblox_rojo_publish_verification](roblox_rojo_publish_verification/SKILL.md)
+- [sarif-parsing](sarif-parsing/SKILL.md)
+- [security-and-hardening](security-and-hardening/SKILL.md)
+- [semgrep-rule-creator](semgrep-rule-creator/SKILL.md)
+- [semgrep-rule-variant-creator](semgrep-rule-variant-creator/SKILL.md)
+- [shipping-and-launch](shipping-and-launch/SKILL.md)
+- [space_live_data](space_live_data/SKILL.md)
+- [spec-to-code-compliance](spec-to-code-compliance/SKILL.md)
+- [supabase](supabase/SKILL.md)
+- [supabase-postgres-best-practices](supabase-postgres-best-practices/SKILL.md)
+- [test_driven_development](test_driven_development/SKILL.md)
+- [troubleshooting](troubleshooting/SKILL.md)
+- [validate-bug](validate-bug/SKILL.md)
+- [vercel-composition-patterns](vercel-composition-patterns/SKILL.md)
+- [vercel-react-best-practices](vercel-react-best-practices/SKILL.md)
+- [vitest](vitest/SKILL.md)
+
+## Catalog entries (link-only, content stays upstream)
+
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — 25-26 skill siklus development (sebagian sudah di vault)
+- [build-web-apps (OpenAI)](https://github.com/openai/plugins/tree/main/plugins/build-web-apps) — plugin bangun web app full-stack
+- [chatgpt-apps (OpenAI)](https://github.com/openai/plugins) — bangun app interaktif ChatGPT
+- [cloudflare-deploy / vercel-deploy / netlify-deploy / render-deploy](https://github.com/openai/skills/tree/main/skills/.curated) — deploy web/backend satu perintah
+- [danielteles/awesome-agent-skills](https://github.com/danielteles/awesome-agent-skills) — engineering practices: TS/React/a11y/perf/testing/review
+- [Elephant-Goldfish](https://github.com/google/elephant-goldfish-model) — satu agent desain, satu review independen
+- [free-oracle-arm-skill](https://github.com/gokuscraper/free-oracle-arm-skill) — skill auto-grab Oracle Always Free ARM, retry tiap 60 detik
+- [Frontend AI Skills](https://github.com/JustineBijuPaul/frontend-ai-skills) — 70+ skill frontend/animasi/3D/a11y/design-to-code
+- [game-studio (OpenAI)](https://github.com/openai/plugins) — desain game 2D/3D + tes otomatis
+- [gh-address-comments](https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments) — beresin komentar review PR
+- [gh-fix-ci](https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci) — baca log CI, perbaiki build merah
+- [mcp-builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder) — bangun server MCP
+- [playwright skill (OpenAI)](https://github.com/openai/plugins) — otomasi browser sebagai skill
+- [React Frontend Skills](https://github.com/PyModel/react-frontend-skills) — 18 skill React/Next/Tailwind/shadcn/perf/testing
+- [screenshot skill (OpenAI)](https://github.com/openai/plugins) — screenshot layar/jendela/area
+- [sentry skill](https://github.com/openai/skills/tree/main/skills/.curated/sentry) — analisa crash produksi
+- [superpowers](https://github.com/obra/superpowers) — metodologi: rencana, TDD, debug akar, verifikasi
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — React best practices + web design guidelines
+- [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) — testing web Playwright
+- [writing-plans / subagent-driven-development / using-git-worktrees / systematic-debugging / test-driven-development / requesting-code-review / verification-before-completion](https://github.com/obra/superpowers/tree/main/skills) — sub-skill superpowers (sebagian sudah di vault)

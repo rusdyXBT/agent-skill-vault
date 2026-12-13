@@ -1,0 +1,8 @@
+name: "scope_and_meaning_check"
+title: "Scope and Meaning Check"
+description: "Lock intent, bounds, ownership and term meaning before business analysis, recommendations or name based design so the first pass lands inside the frame the user set."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

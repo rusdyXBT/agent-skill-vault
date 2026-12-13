@@ -1,0 +1,5 @@
+name: "write-a-skill"
+title: "Menulis Skill Baru"
+description: "Membuat custom skill baru dengan struktur yang benar, progressive disclosure, dan file pendukung. Gunakan ketika owner meminta script agent membuat skill baru untuk workflow naskah yang berulang."
+category: "Work and knowledge"
+include_in_prompt: false

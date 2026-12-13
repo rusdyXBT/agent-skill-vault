@@ -1,0 +1,5 @@
+name: "research"
+title: "Research — Riset Fakta Bersitasi untuk Naskah (script agent)"
+description: "Selidiki fakta dunia nyata yang dipakai naskah dan catat per pertanyaan: rencana pencarian, temuan bersitasi, confidence, dan status open/verified/disputed — dipetakan ke field SUMBER naskah, ledger anti-dobel, dan peringkat sumber A/B/C INTI v2 untuk 6 lane (LS, TC, TK, KH, SH, FU). Status disputed/open pada klaim utama = naskah TIDAK BOLEH LULUS-QC. Tanpa story CLI; tanpa wawancara interaktif; Qur'an/hadits tetap riset manual A/B."
+category: "Work and knowledge"
+include_in_prompt: false

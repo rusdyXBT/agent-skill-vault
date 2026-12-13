@@ -1,0 +1,5 @@
+name: "bullshit-detector"
+title: "Bullshit Detector — Triase Klaim Viral (script agent)"
+description: "Fact-check and hype-audit content: extracts discrete claims from a video, article, tweet, or PDF, verifies each against independent sources via web search, and produces a report card with per-claim verdicts and a 0-10 BS score. Adaptasi script agent: triase awal klaim viral untuk naskah 6 lane (cek kebenaran, verifikasi fakta, hoaks) — BUKAN vonis; verdict dipetakan ke peringkat sumber A/B/C INTI v2. Bundel fetch-content (transkrip YouTube via yt-dlp, artikel, PDF, tweet) tanpa API key. Keterbatasan terukur penulis: recall 70%, konfirmasi klaim benar 69%, separuh klaim berubah verdict antar run — klaim load-bearing wajib cek ulang manual ke sumber A/B."
+category: "Work and knowledge"
+include_in_prompt: false

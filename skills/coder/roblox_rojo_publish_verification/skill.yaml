@@ -1,0 +1,21 @@
+name: roblox_rojo_publish_verification
+title: Verify a Roblox Rojo Publish Before You Call It Done
+description: Prove a Rojo built Roblox place renders live on the phone before you call a publish done.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-1c452451
+  - message:0808ac61
+  - assistant-msg-b72e0640
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install Roblox Rojo publishes, zero publishes fire without a 3D denah sent before the build and a render looked at before publish, zero builder asset use claims are reported without a disk check, and zero layouts are placed before a read subset is measured with full support and zero floating parts and zero collisions.
+    window_days: 30
+  rationale: The skill already requires a denah before the build, audited repo assets, a Lune census, a render and a phone check, but it gives no pre-placement step. On 2026-11-25 the agent admitted subsets were placed from bounding-box only and the layout was measured only after publish, with support moving from 0 of 25 to 25 of 25 and collisions from 12 to 0 in v10 after the user asked about layout reading. Adding a read-subset-before-placing step with support, floating and collision measured before publish closes the gap that let a wrong layout reach publish.
+  review_after: 2026-12-26T12:02:54.691750+00:00
+  reviewed_at: 2026-11-26T12:02:54.691750+00:00
+  needs_review: false
+  run_id: sirun_6b13bc973a5c4627a9413561eb3afa1b

@@ -1,0 +1,20 @@
+name: verify_status_claims
+title: Verify Status Claims Before Stating Them
+description: Check a badge, eligibility, referral, rank, reroll, monitor, fix, pool-open, image-read, submit-record, or builder-claim status against its live source before stating it as fact.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 2026-11-24 submit-log failures x4 totals 70 74 78 80
+  - skill_inventory verify_status_claims rev 2da7eb4017cf73e021a5376f2840eeae5c5436456145a8b777d8689247034ae0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install work, zero submit reports state an entry as recorded or give a submit total without a re-read of the log file confirming the entry by submission id, and every submit-record error is corrected in the same thread with the re-read total restated.
+    window_days: 30
+  rationale: 'The submit log failed to record entries four times in one morning (2026-11-24 04:16, 05:04, 05:46, 06:20 WIB; totals restated 70, 74, 78, 80), each time reported as recorded before the file was re-read, and the same re-read promise was repeated after occurrences 2, 3 and 4 without changing the step. Neither makefun_submit_gate (pre-submit gates only) nor makefun_autofix_quota_discipline (banner, quota, kit, authorship) covers post-submit record read-back, so one new section in the existing managed skill closes the gap. Other candidates were rejected: execution-risk flags forcing gas asks are a platform gate; the muse.ai link slip is a single incident already held in MEMORY.md; the Thinkers ping is a single incident already covered by this skill eligibility wording; the RGBStone bridge episode is a single incident with a successful user-side workaround; chunk-3 tool failures carry no root-cause detail. Consolidation was reviewed: 11 active learned skills show no mergeable overlap, so no merge is proposed and no new skill is added.'
+  review_after: 2026-12-24T13:56:39.570853+00:00
+  needs_review: false
+  reviewed_at: 2026-11-24T13:56:39.570853+00:00
+  run_id: sirun_ab80c27344e14e02a0f578591391281d

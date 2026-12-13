@@ -1,0 +1,5 @@
+name: "source-verification"
+title: "Source Verification — SIFT + C2PA + Deteksi AI (script agent)"
+description: "Verifikasi sumber, klaim, gambar, video, dokumen, dan media sintetik dengan SIFT + jejak verifikasi + C2PA + deteksi AI (tool web manual gratis). Dipetakan ke peringkat A/B/C INTI v2; Example Lane wajib 2 sumber independen + tanggal akses; tidak untuk menentukan derajat hadits."
+category: "Work and knowledge"
+include_in_prompt: false

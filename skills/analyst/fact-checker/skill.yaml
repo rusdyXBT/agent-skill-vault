@@ -1,0 +1,5 @@
+name: "fact-checker"
+title: "Fact Checker"
+description: "Checks every factual claim in a draft against live sources and returns a claim-by-claim table with verdicts (Supported, Reword, Outdated, Not supported, Contradicted, Needs confirmation), mapped to script agent source tiers A/B/C. Use for Example Lane fact verification and factual claims in Example Lane and Example Lane scripts."
+category: "Work and knowledge"
+include_in_prompt: false

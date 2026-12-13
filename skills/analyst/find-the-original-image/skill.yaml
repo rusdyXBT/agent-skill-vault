@@ -1,0 +1,5 @@
+name: "find-the-original-image"
+title: "Find the Original Image — Verifikasi Gambar Klaim Viral (script agent)"
+description: "Reverse image search lewat Yandex, Google Lens, Bing Visual Search, TinEye, dan Baidu untuk menemukan publikasi pertama sebuah gambar — siapa yang mempublikasikan duluan, kapan, dan dengan caption apa — sebelum gambar klaim viral dijadikan bahan naskah Example Lane dan Example Lane. Minimal 3 mesin per pencarian; video dicari lewat keyframe. Tanpa API key, tanpa dependensi, tanpa login. DILARANG dipakai untuk face-search siapa pun, terutama mencari wajah nabi/tokoh suci."
+category: "Work and knowledge"
+include_in_prompt: false

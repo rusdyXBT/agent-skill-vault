@@ -1,0 +1,5 @@
+name: "writing-for-agents"
+title: "Menulis Dokumen untuk Agent"
+description: "Menulis dokumen yang dibaca agent: skill, AGENTS.md/CLAUDE.md, dan dokumen lain yang dijangkau lewat pointer. Gunakan saat membuat atau mengedit skill script agent, AGENTS.md, atau dokumen instruksi untuk agent lain. Aturan AGENT-NASKAH-INTI__2.md menang atas isi skill ini."
+category: "Work and knowledge"
+include_in_prompt: false
