@@ -1,0 +1,23 @@
+name: onchain_amount_verification
+title: Verify On-Chain Amounts Before Quoting Them
+description: Convert raw on-chain balances and marketplace floors to verified human units before quoting any token amount, price, or sell estimate, and derive gas fees from live gas price times gas used.
+category: Finance
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-0b86024b-301e-45a7-73ce-084328c88dcb
+  - assistant-msg-84ef2e60-2909-4c06-9503-c9825e741966
+  - assistant-msg-18d8d299-98c9-4098-8df1-dbddd80e1938
+  - assistant-msg-e391715c-3400-4927-94bc-98029d122c1f
+  - assistant-msg-bc22267c-d11e-494f-a9c9-6c0e6b83e829
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In post-install work, zero quoted gas fees are derived without live gas price times gas used plus any layer one fee shown, and zero fee quotes are later corrected by the user by more than a factor of two.
+    window_days: 30
+  needs_review: false
+  rationale: Ink mint fee quoted near 0.0002 ETH per transaction was modelled, never multiplied gas price by gas used, and was off by 1000 times from the correct 0.0000002 ETH, with repeated new single numbers until a live 217k gas explorer transaction settled it near Rp22 per mint and the user challenged the quotes. Existing onchain_amount_verification covers decimals, currency, and pool depth but not gas fee derivation, and a fee-cap check covers a live fee against a cap but not the arithmetic. Adding one gas fee section to the managed skill addresses the exact mechanism without creating a duplicate skill.
+  review_after: 2026-12-12T19:59:20.025353+00:00
+  reviewed_at: 2026-11-12T19:59:20.025353+00:00
+  run_id: sirun_8d410036ca684bccaa7238defb730a7a
