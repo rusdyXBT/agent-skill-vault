@@ -26,7 +26,6 @@ agent-skill-vault/
 │   └── trading/           <- trading tools (wallet risk: read warnings)
 └── skills/                <- sorted by job, take your job folder
     ├── core/              <- every agent
-    ├── memory/            <- memory hygiene
     ├── bug-bounty/        <- bug bounty hunter + dossier verifier
     ├── naskah/            <- script writer
     ├── analyst/           <- analyst / researcher
@@ -63,8 +62,7 @@ agent-skill-vault/
 - [find-skills](skills/core/find-skills/SKILL.md) — discover and vet skills before installing
 - [engagement-handoff](skills/core/engagement-handoff/SKILL.md) — clean handoff: done / not done / evidence / next step
 
-### Memory
-- [memory-curator](skills/memory/memory-curator/SKILL.md) — keep memory and rules free of duplicates, conflicts, and stale entries
+- [memory-curator](skills/core/memory-curator/SKILL.md) — keep memory and rules free of duplicates, conflicts, and stale entries
 
 ### Bug bounty
 - Coming soon — curated bug-bounty skills will land in [`skills/bug-bounty/`](skills/bug-bounty/).
