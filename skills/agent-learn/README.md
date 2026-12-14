@@ -31,3 +31,7 @@
 - [ponytail](https://github.com/DietrichGebert/ponytail) — mode senior malas: perbaikan minimal, jangan nambah kode tak perlu
 - [skill-creator (OpenAI/Anthropic)](https://github.com/anthropics/skills/tree/main/skills/skill-creator) — bikin + paket skill sendiri
 - [SkillClaw](https://github.com/AMAP-ML/SkillClaw) — self-improving agent skills
+- [where-were-we](https://github.com/niclydon/muse-skills/tree/main/skills/where-were-we) — rapikan chat lama: yang terbuka, pemiliknya, satu langkah berikutnya
+- [baton-pass](https://github.com/niclydon/muse-skills/tree/main/skills/baton-pass) — pindahkan chat panjang ke chat baru tanpa kehilangan konteks
+- [adversarial-review](https://github.com/niclydon/muse-skills/tree/main/skills/adversarial-review) — peninjau yang berusaha mematahkan hasil kerja sebelum dikirim
+- [ship](https://github.com/niclydon/muse-skills/tree/main/skills/ship) — selesaikan kerja sampai tuntas dan terverifikasi
