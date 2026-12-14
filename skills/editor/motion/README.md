@@ -35,7 +35,7 @@
 - [finn-x-blender-mcp](https://github.com/picazo-star/finn-x-blender-mcp) — 9 skill workflow video: infografis, Kurzgesagt, peta, Minecraft 3D
 - [givemotion](https://github.com/givemotion/givemotion) — Claude bikin video animasi, open-source
 - [huashu-motion](https://github.com/alchaincyf/huashu-motion) — film peluncuran produk + musik
-- [HyperFrames](https://github.com/heygen-com) — teks/artikel jadi video motion — link truncated in source post
+- [HyperFrames](https://github.com/heygen-com/hyperframes) — HTML jadi video motion graphics MP4
 - [linusscales video formats](http://linusscales.com) — 3 format video + prompt, klaim $26.052 tak terverifikasi
 - [motion-design-skill](https://github.com/lottiefiles/motion-design-skill) — 12 prinsip Disney + easing
 - [motion-muse](https://github.com/peichh/motion-muse) — 12 transisi beat, potong filler, horizontal→vertikal, checklist anti murahan
@@ -46,4 +46,7 @@
 - [sora skill (OpenAI)](https://github.com/openai/skills/tree/main/skills/.curated/sora) — generate video AI
 - [Veo 3.1 prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1) — panduan resmi generate video
 - app-demo-agent — link post terpotong (michaelboeding…) — link truncated in source post
-- ffmpeg-skill — link post terpotong (kajisho5/…) — link truncated in source post
+- [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — 41 tool FFmpeg + MCP server
+- [Better-Muse-Video-Generate-Skill](https://github.com/realyoking/Better-Muse-Video-Generate-Skill) — video panjang: setujui naskah/kamera dulu, three-view kunci karakter, tail-frame sambung segmen, cek frame sebelum kirim
+- [muse-video-skill](https://github.com/LuoJiangYong/muse-video-skill) — brief jadi naskah, storyboard, panggilan model video
+- [vibe-motion skills](https://github.com/vibe-motion/skills) — efek motion siap pakai

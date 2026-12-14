@@ -27,3 +27,21 @@
 - agent-caption — link post terpotong (ahkamboh/…) — link truncated in source post
 - video-subtitle-translator — link post terpotong (alwaysmavs/…) — link truncated in source post
 - video-use — link post terpotong (browser-use/…) — link truncated in source post
+- [Manim](https://github.com/ManimCommunity/manim) — animasi diagram/rumus pakai kode
+- [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — animasi 2D pakai kode
+- [anime.js](https://github.com/juliangarnier/anime) — engine animasi web halus
+- [react-spring](https://github.com/pmndrs/react-spring) — gerakan UI fisika pegas
+- [PixiJS](https://github.com/pixijs/pixijs) — render 2D + partikel 60fps
+- [p5.js](https://github.com/processing/p5.js) — generative art
+- [matter-js](https://github.com/liabru/matter-js) — fisika 2D jatuh/mantul/tabrak
+- [D3](https://github.com/d3/d3) — grafik + visualisasi data bergerak
+- [RIFE](https://github.com/hzwer/ECCV2022-RIFE) — frame interpolation, slowmo halus
+- [FunClip](https://github.com/modelscope/FunClip) — potong highlight dari video panjang
+- [auto-editor](https://github.com/WyattBlue/auto-editor) — potong diam/ruang kosong otomatis
+- [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) — deteksi potongan scene
+- [VideoLingo](https://github.com/Huanshere/VideoLingo) — terjemah + dubbing subtitle
+- [openshorts](https://github.com/mutonby/openshorts) — video panjang jadi klip 9:16
+- [pyCapCut](https://github.com/GuanYixuan/pyCapCut) — bikin draft CapCut pakai kode
+- [video2x](https://github.com/k4yt3x/video2x) — upscale + haluskan motion
+- [SAM2](https://github.com/facebookresearch/sam2) — potong orang/objek dari video
+- [oil-cover](https://github.com/oil-oil/oil-cover) — thumbnail dari frame video

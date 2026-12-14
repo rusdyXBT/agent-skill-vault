@@ -11,3 +11,8 @@
 - [VoxCPM](https://github.com/OpenBMB/VoxCPM) — model suara gratis, jalan di Colab
 - [whisperX](https://github.com/m-bain/whisperX) — subtitle otomatis timing presisi
 - video-dubbing — link post terpotong (renky1025/…) — link truncated in source post
+- [index-tts](https://github.com/index-tts/index-tts) — clone suara baca naskah
+- [MuseTalk](https://github.com/TMElyralab/MuseTalk) — lip-sync dubbing ke wajah
+- [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) — bersihkan noise suara
+- [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) — generate musik lokal
+- [Tone.js](https://github.com/Tonejs/Tone.js) — synth/beat/SFX di browser
