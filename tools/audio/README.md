@@ -16,3 +16,4 @@
 - [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) — bersihkan noise suara
 - [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) — generate musik lokal
 - [Tone.js](https://github.com/Tonejs/Tone.js) — synth/beat/SFX di browser
+- [sfx-kit](https://github.com/wyzowl/sfx-kit) — 320 efek suara orisinal CC0 (WAV 48 kHz/24-bit, total 67 MB) buat video/animasi/interface, bebas pakai komersial tanpa kredit. Cara pakai: clone repo-nya, baca `GUIDE.md` + `catalogue.md` buat milih suara per momen di layar, atau muat `sounds.json` dari kode; taruh suara supaya titik sinkronnya (`sync.at`) ketemu momennya, level di bawah narasi ikut `under_voiceover_db`. Wajib dipakai editor buat SFX transisi/impact/pop sebelum cari stok lain.
