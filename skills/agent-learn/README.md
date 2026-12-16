@@ -25,8 +25,9 @@
 - [grill-me-skill](https://github.com/RobMitt/grill-me-skill) — interogasi kebutuhan dulu sebelum ngoding
 - [LearnMuse](https://github.com/reblox01/LearnMuse) — review latar + memori + endapkan skill otomatis
 - [muse-agent-operations-kit](https://github.com/Chisiki1/muse-agent-operations-kit) — evaluasi kerja, catat kesalahan, perbaiki workflow
+- [muse-self-guide](https://github.com/erick-hj010/muse-self-guide) — Muse jadi tim: inventaris, konfirmasi, struktur mandor/pembagian/memori/acceptance, upgrade harian nunggu review (sudah terpasang 17 Des 2026)
 - [muse-skill-fusion](https://github.com/Jonnyhlkw/muse-skill-fusion) — gabung skill sejenis jadi satu, tes isolasi + rollback, anti skill bentrok
-- [muse-skill-scout](https://github.com/HUANG-J-J/muse-skill-scout) — cari skill di X, verifikasi like/save asli, scan kode berbahaya (cookie/key/injeksi) sebelum install
+- [muse-skill-scout](https://github.com/HUANG-J-J/muse-skill-scout) — cari skill di X, verifikasi like/save asli, scan kode berbahaya (cookie/key/injeksi) sebelum install (sudah terpasang 17 Des 2026)
 - [nuwa-skill](https://github.com/alchaincyf/nuwa-skill) — distilasi kerangka berpikir tokoh jadi skill konsultasi
 - [ponytail](https://github.com/DietrichGebert/ponytail) — mode senior malas: perbaikan minimal, jangan nambah kode tak perlu
 - [skill-creator (OpenAI/Anthropic)](https://github.com/anthropics/skills/tree/main/skills/skill-creator) — bikin + paket skill sendiri
