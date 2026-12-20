@@ -5,6 +5,7 @@
 - [addictive-writing](addictive-writing/SKILL.md)
 - [cc-stop-slop](cc-stop-slop/SKILL.md)
 - [chapter-writing](chapter-writing/SKILL.md)
+- [chinese-novelist-skill](chinese-novelist-skill/SKILL.md) — novel 10-50 bab, ingatan cerita, hook suspense (file di vault, sumber https://github.com/PenglongHuang/chinese-novelist-skill)
 - [character-management](character-management/SKILL.md)
 - [chekhov-dramaturgy](chekhov-dramaturgy/SKILL.md)
 - [comedy-writer](comedy-writer/SKILL.md)

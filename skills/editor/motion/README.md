@@ -40,6 +40,7 @@
 - [motion-design-skill](https://github.com/lottiefiles/motion-design-skill) — 12 prinsip Disney + easing
 - [motion-muse](https://github.com/peichh/motion-muse) — 12 transisi beat, potong filler, horizontal→vertikal, checklist anti murahan
 - [muse-ai-universal-video-director](https://github.com/kashikhan1122-rgb/muse-ai-universal-video-director) — ide → naskah + storyboard, generate per segmen, sambung tail-frame
+- [drama-skills](https://github.com/zenstory-ai/drama-skills) — drama pendek/komik gerak AI: novel jadi naskah, visual, storyboard, prompt gambar/video, edit (file di vault di drama-skills/)
 - [muse-ugc-skills](https://github.com/Frio99/muse-ugc-skills) — video UGC produk/App/SaaS dari naskah ke jadi
 - [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) — prompt timeline 6 segmen, cek frame, video 30 detik+
 - [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) — workflow video lengkap: VO, musik, SFX, subtitle, transisi
