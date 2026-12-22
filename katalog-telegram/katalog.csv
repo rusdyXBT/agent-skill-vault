@@ -730,9 +730,3 @@ UGC,silent-ugc,"Clone viral TikTok UGC app-ad hooks with your own AI actor and a
 UGC,ugc (pynk-ugc),"PYNK AI UGC Studio — a guided pipeline that turns any product into a realistic 15-second UGC selfie-review ad. The skill writes the prompts, assembles the asset",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/pynk-ugc
 UGC,muse-ugc-video (muse-ugc-video),一步步带用户用 Muse 做真人感 AI UGC 视频：台词脚本、参考角色反推、定妆母图、分镜视频脚本、首帧、Muse 生成视频、剪辑成片。带货广告、社媒起号、推广 App、品牌内容都适用，每一步都可以手动在网页上做，也可以配好 API 自动做。用户说「做一条 UGC 视频」「AI UGC」「用 Muse 做视频」「真,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/muse-ugc-skills/skills/muse-ugc-video
 UGC,photo-reverse-prompt (photo-reverse-prompt),把一张参考照片反推成一段能还原照片的英文生图提示词，适合拿真人手机自拍生成真实感的 AI 人物。用户发来一张照片并说「反推」「出提示词」「照着这张图写提示词」，或者在做 AI UGC 视频时需要从参考照片生成人物时使用。,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/muse-ugc-skills/skills/photo-reverse-prompt
-Tools,Instagram Collection Media,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/instagram_collection_media
-Tools,Ios Pdf Reading,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/ios_pdf_reading
-Tools,Opencode Delegation,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation
-Tools,Space Live Data,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/space_live_data
-Tools,X Post Fetch,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/x_post_fetch
-Trading & Kripto,binance-agentic-wallet,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/trading/binance-agentic-wallet

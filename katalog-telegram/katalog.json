@@ -4384,41 +4384,5 @@
     "nama": "photo-reverse-prompt (photo-reverse-prompt)",
     "kegunaan": "把一张参考照片反推成一段能还原照片的英文生图提示词，适合拿真人手机自拍生成真实感的 AI 人物。用户发来一张照片并说「反推」「出提示词」「照着这张图写提示词」，或者在做 AI UGC 视频时需要从参考照片生成人物时使用。",
     "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/muse-ugc-skills/skills/photo-reverse-prompt"
-  },
-  {
-    "kategori": "Tools",
-    "nama": "Instagram Collection Media",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/instagram_collection_media"
-  },
-  {
-    "kategori": "Tools",
-    "nama": "Ios Pdf Reading",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/ios_pdf_reading"
-  },
-  {
-    "kategori": "Tools",
-    "nama": "Opencode Delegation",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation"
-  },
-  {
-    "kategori": "Tools",
-    "nama": "Space Live Data",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/space_live_data"
-  },
-  {
-    "kategori": "Tools",
-    "nama": "X Post Fetch",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/x_post_fetch"
-  },
-  {
-    "kategori": "Trading & Kripto",
-    "nama": "binance-agentic-wallet",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/trading/binance-agentic-wallet"
   }
 ]
