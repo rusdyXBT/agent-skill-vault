@@ -1,12 +1,12 @@
 # Sumber Asli Katalog Telegram — Buat Bot Nanti
 
-Sumber: menu Jelajahi @Aiskill_on_bot, diambil 21 Des 2026, 232/232 skill terkumpul.
+Sumber: menu Jelajahi AllinOneSkillBot, diambil 21 Des 2026, 232/232 skill terkumpul.
 Rencana owner: bikin bot katalog sendiri nanti, folder ini sumber datanya. Jangan dihapus/diubah formatnya tanpa update bot-nya.
 
 ## File
 - `katalog.csv` — data terstruktur, kolom: kategori,nama,kegunaan,github. Ini seed database bot.
 - `katalog.json` — isi sama persis dengan CSV, format JSON buat bot.
-- `rangkuman-skill-aiskill-232.md` — rangkuman manusia per kategori.
+- `rangkuman-skill-239.md` — rangkuman manusia per kategori.
 
 ## Kategori dan jumlah
 - Video & Animasi — 104

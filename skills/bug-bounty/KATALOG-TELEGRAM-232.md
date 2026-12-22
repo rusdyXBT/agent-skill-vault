@@ -1,4 +1,4 @@
-# Katalog Telegram @Aiskill_on_bot — skills/bug-bounty
+# Katalog Skill AllinOneSkillBot — skills/bug-bounty
 
 Sumber rangkuman 232 skill, 21 Des 2026. Isi folder ini 33 skill yang relevan. Link GitHub tiap skill di bawah, file skill tidak di-clone ke vault.
 

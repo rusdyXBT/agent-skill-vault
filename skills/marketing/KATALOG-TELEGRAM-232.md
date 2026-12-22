@@ -1,4 +1,4 @@
-# Katalog Telegram @Aiskill_on_bot — skills/marketing
+# Katalog Skill AllinOneSkillBot — skills/marketing
 
 Sumber rangkuman 232 skill, 21 Des 2026. Isi folder ini 2 skill yang relevan. Link GitHub tiap skill di bawah, file skill tidak di-clone ke vault.
 

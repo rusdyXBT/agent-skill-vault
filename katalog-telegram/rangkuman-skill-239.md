@@ -1,6 +1,6 @@
-# Rangkuman Skill @Aiskill_on_bot — 232 Skill, 6 Kategori
+# Rangkuman Skill AllinOneSkillBot — 232 Skill, 6 Kategori
 
-Sumber: menu Jelajahi @Aiskill_on_bot, diambil 21 Des 2026. Semua 232/232 terkumpul, tiap skill ada link GitHub-nya.
+Sumber: menu Jelajahi AllinOneSkillBot, diambil 21 Des 2026. Semua 232/232 terkumpul, tiap skill ada link GitHub-nya.
 
 ## Video & Animasi (104)
 1. AI Video Generation — membuat video AI lewat RunComfy dengan router model video — https://github.com/prime-skills/runcomfy-agent-skills
