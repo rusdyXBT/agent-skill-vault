@@ -4399,12 +4399,6 @@
   },
   {
     "kategori": "Tools",
-    "nama": "Muse Mail Watcher",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/muse_mail_watcher"
-  },
-  {
-    "kategori": "Tools",
     "nama": "Opencode Delegation",
     "kegunaan": "skill dari vault sendiri",
     "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation"
@@ -4420,12 +4414,6 @@
     "nama": "X Post Fetch",
     "kegunaan": "skill dari vault sendiri",
     "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/x_post_fetch"
-  },
-  {
-    "kategori": "Tools",
-    "nama": "Muse Mail Watcher",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/agent-infra/muse_mail_watcher"
   },
   {
     "kategori": "Trading & Kripto",

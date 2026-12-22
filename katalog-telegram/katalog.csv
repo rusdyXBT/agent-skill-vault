@@ -732,9 +732,7 @@ UGC,muse-ugc-video (muse-ugc-video),一步步带用户用 Muse 做真人感 AI U
 UGC,photo-reverse-prompt (photo-reverse-prompt),把一张参考照片反推成一段能还原照片的英文生图提示词，适合拿真人手机自拍生成真实感的 AI 人物。用户发来一张照片并说「反推」「出提示词」「照着这张图写提示词」，或者在做 AI UGC 视频时需要从参考照片生成人物时使用。,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/muse-ugc-skills/skills/photo-reverse-prompt
 Tools,Instagram Collection Media,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/instagram_collection_media
 Tools,Ios Pdf Reading,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/ios_pdf_reading
-Tools,Muse Mail Watcher,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/muse_mail_watcher
 Tools,Opencode Delegation,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation
 Tools,Space Live Data,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/space_live_data
 Tools,X Post Fetch,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/x_post_fetch
-Tools,Muse Mail Watcher,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/agent-infra/muse_mail_watcher
 Trading & Kripto,binance-agentic-wallet,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/trading/binance-agentic-wallet
