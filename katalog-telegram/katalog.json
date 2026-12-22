@@ -1390,5 +1390,47 @@
     "nama": "Token Integration Analyzer",
     "kegunaan": "analisis integrasi token Trail of Bits",
     "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "UGC Ad Production",
+    "kegunaan": "workflow UGC lengkap hook demo proof CTA disclosure QA",
+    "github": "https://github.com/calesthio/generative-media-skills"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "Muse UGC Skills",
+    "kegunaan": "skill UGC Muse buat naskah dan prompt video produk",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/muse-ugc-skills"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "UGC fal",
+    "kegunaan": "UGC creator-style fal Seedance, berbayar API fal",
+    "github": "https://github.com/fal-ai-community/skills"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "ReelClaw",
+    "kegunaan": "klip reaksi kreator asli, berbayar kredit DansUGC",
+    "github": "https://github.com/dansugc/reelclaw"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "Silent UGC",
+    "kegunaan": "clone hook TikTok, wajib Arcads MCP berbayar",
+    "github": "https://github.com/jasonlee-breadcrumb/silent-ugc"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "PYNK UGC",
+    "kegunaan": "selfie-review 15 detik generate Higgsfield berbayar",
+    "github": "https://github.com/biswajitbehera3-ops/Adds"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "three.quarks",
+    "kegunaan": "particle system dan VFX engine buat three.js",
+    "github": "https://github.com/Alchemist0823/three.quarks"
   }
 ]
