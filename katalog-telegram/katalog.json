@@ -1,0 +1,1394 @@
+[
+  {
+    "kategori": "Video & Animasi",
+    "nama": "AI Video Generation",
+    "kegunaan": "membuat video AI lewat RunComfy dengan router model video",
+    "github": "https://github.com/prime-skills/runcomfy-agent-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Animate",
+    "kegunaan": "membangun animasi dari nol dengan keputusan gerak yang tepat",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Animation Performance",
+    "kegunaan": "menjaga animasi web tetap ringan dan tidak drop frame",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Animation Vocabulary",
+    "kegunaan": "glosarium istilah animasi web dari deskripsi awam",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Antigravity Animation",
+    "kegunaan": "skill animasi Antigravity versi aman markdown",
+    "github": "https://github.com/omnieditxstudio-IT/antigravity-animation-skill"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Bang Motion",
+    "kegunaan": "motion graphic sinematik di browser dengan HTML/CSS/GSAP",
+    "github": "https://github.com/bangtutorial/bang-motion"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Addon Development",
+    "kegunaan": "membuat/debug add-on Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Animation",
+    "kegunaan": "animasi objek dan rig Blender dengan keyframe",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Asset Qa",
+    "kegunaan": "memeriksa mesh Blender dari cacat geometri/UV/tekstur",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Camera Framing",
+    "kegunaan": "mengatur kamera dan framing shot Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Character Rigging",
+    "kegunaan": "membuat armature/rig karakter Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Clothing",
+    "kegunaan": "pakaian Blender mengikuti pose karakter",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Compositing",
+    "kegunaan": "finishing render di compositor Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Core",
+    "kegunaan": "menjalankan bpy Blender via MCP/CLI headless",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Environment Kits",
+    "kegunaan": "terrain dan kit lingkungan modular Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Export Pipelines",
+    "kegunaan": "ekspor aset ke Unity/Unreal/Roblox/Godot/web",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Facial Shapekeys",
+    "kegunaan": "shape key dan rig wajah Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Game Optimization",
+    "kegunaan": "optimasi aset game Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Gaussian Splats",
+    "kegunaan": "impor scan 3D Gaussian splat di Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Geometry Nodes",
+    "kegunaan": "tool prosedural Geometry Nodes Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Hair Grooming",
+    "kegunaan": "grooming rambut/bulu/janggut Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Hardsurface Modeling",
+    "kegunaan": "modeling hard-surface di Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Lighting Lookdev",
+    "kegunaan": "lighting studio/HDRI dan lookdev Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Pbr Materials",
+    "kegunaan": "material PBR Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Pipeline Automation",
+    "kegunaan": "konversi batch file 3D di Blender headless",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Rendering",
+    "kegunaan": "render still/animasi Cycles/EEVEE/Workbench",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Retopology Uv",
+    "kegunaan": "retopologi dan unwrap UV Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Scene Setup",
+    "kegunaan": "menata scene Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Sculpting",
+    "kegunaan": "sculpting bentuk organik Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Simulation",
+    "kegunaan": "simulasi kain/rigid body/fluid/asap Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Stylized Npr",
+    "kegunaan": "shading anime/kartun/cel di Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Texture Baking",
+    "kegunaan": "baking normal/AO/PBR texture Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Video Editing",
+    "kegunaan": "edit video di VSE Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Blender Weather Fx",
+    "kegunaan": "langit dan suasana waktu Blender",
+    "github": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Captions",
+    "kegunaan": "klip caption green-screen sinkron kata buat After Effects, bukan karaoke nempel video",
+    "github": "https://github.com/fahniazz/claude-shorts-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Cartoon 3D Short",
+    "kegunaan": "video pendek kartun vertikal 2D di dunia 3D",
+    "github": "https://github.com/fahniazz/claude-shorts-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Choreograph",
+    "kegunaan": "mengoordinasikan elemen yang beranimasi bersama",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Claude Animated Short Film",
+    "kegunaan": "film animasi pendek dari nol sampai render",
+    "github": "https://github.com/sonlovinbot-team/Muse-animated-short-film"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Cliptalk Motion Graphics",
+    "kegunaan": "motion graphics video dengan kode",
+    "github": "https://github.com/Cliptalk/claude-motion-graphics"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Creative Aldi Stickman Animation",
+    "kegunaan": "animasi stickman 2D sinkron narasi",
+    "github": "https://github.com/aldisansss/creative-aldi-stickman-animation"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Directing Stickman Videos",
+    "kegunaan": "storyboard dan prompt video stickman",
+    "github": "https://github.com/kaomei/stickman-video-director"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Draw Stickman 2d3d",
+    "kegunaan": "short vertikal stickman 2D di dunia 3D",
+    "github": "https://github.com/ashtypa/Stickman-Draw-Skill-CLAUDE-"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Explainer Video",
+    "kegunaan": "meniru gaya visual channel explainer terkenal",
+    "github": "https://github.com/doorlessai/explainer-video"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Find Animation Opportunities",
+    "kegunaan": "mencari UI yang layak dianimasikan",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Fixing Motion Performance",
+    "kegunaan": "audit dan perbaiki performa animasi",
+    "github": "https://github.com/ibelick/ui-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Fruit Drama",
+    "kegunaan": "short 3D berkepala buah format 9:16",
+    "github": "https://github.com/flowith-ai/viral-shorts-kit"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Gestures",
+    "kegunaan": "interaksi drag/swipe/sheet mengikuti jari",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "GSAP Core",
+    "kegunaan": "API inti GSAP",
+    "github": "https://github.com/greensock/gsap-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "GSAP Frameworks",
+    "kegunaan": "GSAP untuk Vue/Svelte/framework non-React",
+    "github": "https://github.com/greensock/gsap-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "GSAP Performance",
+    "kegunaan": "performa animasi GSAP",
+    "github": "https://github.com/greensock/gsap-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "GSAP Plugins",
+    "kegunaan": "plugin-plugin GSAP",
+    "github": "https://github.com/greensock/gsap-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "GSAP React",
+    "kegunaan": "GSAP di React dengan useGSAP",
+    "github": "https://github.com/greensock/gsap-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "GSAP Scrolltrigger",
+    "kegunaan": "animasi berbasis scroll GSAP",
+    "github": "https://github.com/greensock/gsap-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "GSAP Timeline",
+    "kegunaan": "timeline animasi GSAP",
+    "github": "https://github.com/greensock/gsap-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "GSAP Utils",
+    "kegunaan": "utilitas gsap.utils",
+    "github": "https://github.com/greensock/gsap-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Hook Reel",
+    "kegunaan": "reel bedah hook dari video viral",
+    "github": "https://github.com/dovudhusan/viral-hook-reels-skill"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Hook Writer",
+    "kegunaan": "menulis hook pembuka konten sosial",
+    "github": "https://github.com/social-media-skills/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Hyperframes",
+    "kegunaan": "membuat/mengedit/render video HyperFrames",
+    "github": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Hyperframes CLI",
+    "kegunaan": "CLI HyperFrames untuk scaffold sampai render",
+    "github": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Hyperframes Registry",
+    "kegunaan": "blok/komponen HyperFrames siap pakai",
+    "github": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Image To Video",
+    "kegunaan": "menganimasikan gambar diam via RunComfy",
+    "github": "https://github.com/prime-skills/runcomfy-agent-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Improve Animations",
+    "kegunaan": "audit animasi dan rencana perbaikan",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Kling 3 0",
+    "kegunaan": "generasi video Kling 3.0 di RunComfy",
+    "github": "https://github.com/prime-skills/runcomfy-agent-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Map Facts",
+    "kegunaan": "short geografi vertikal bernarasi",
+    "github": "https://github.com/flowith-ai/viral-shorts-kit"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Media Use",
+    "kegunaan": "mengambil/membuat media untuk video HyperFrames",
+    "github": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Minecraft Shorts",
+    "kegunaan": "naskah short Minecraft 30–60 detik",
+    "github": "https://github.com/fahniazz/claude-shorts-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Minecraft Story",
+    "kegunaan": "video cerita Minecraft vertikal di Remotion",
+    "github": "https://github.com/fahniazz/claude-shorts-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Mirroring Reference Video",
+    "kegunaan": "meniru struktur/gaya video referensi",
+    "github": "https://github.com/adimaulanat/claude-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Motion Advanced",
+    "kegunaan": "pola motion lanjutan React/Next.js",
+    "github": "https://github.com/affaan-m/ECC"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Motion Design",
+    "kegunaan": "prinsip motion design untuk animasi/transisi",
+    "github": "https://github.com/LottieFiles/motion-design-skill"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Motion Foundations",
+    "kegunaan": "fondasi motion React/Next.js",
+    "github": "https://github.com/affaan-m/ECC"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Motion Patterns",
+    "kegunaan": "pola animasi siap produksi React/Next.js",
+    "github": "https://github.com/affaan-m/ECC"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Narrated Shorts",
+    "kegunaan": "short vertikal bernarasi HyperFrames",
+    "github": "https://github.com/adimaulanat/claude-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Papercraft",
+    "kegunaan": "scene/video gaya papercraft pop-up book",
+    "github": "https://github.com/xikhar/papercraft"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Pip 3D Story",
+    "kegunaan": "cerita Blender portrait 45–60 detik",
+    "github": "https://github.com/flowith-ai/viral-shorts-kit"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Pixelcore",
+    "kegunaan": "scene/game/film pixel-art WebGL2",
+    "github": "https://github.com/xikhar/pixelcore"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Reel Skills",
+    "kegunaan": "66 paket gaya video vertikal",
+    "github": "https://github.com/satyaxbt/reel-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Remotion Best Practices",
+    "kegunaan": "router skill Remotion",
+    "github": "https://github.com/remotion-dev/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Remotion Captions",
+    "kegunaan": "transkripsi dan animasi caption Remotion",
+    "github": "https://github.com/remotion-dev/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Remotion Ffmpeg Skill",
+    "kegunaan": "render/edit video lokal Remotion + ffmpeg",
+    "github": "https://github.com/kajisho5/remotion-ffmpeg-skill"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Remotion Render",
+    "kegunaan": "ekspor video Remotion jadi MP4",
+    "github": "https://github.com/remotion-dev/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Remove Animations",
+    "kegunaan": "menghapus animasi UI yang tidak perlu",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Reverse Any Video",
+    "kegunaan": "membangun ulang video jadi proyek HyperFrames",
+    "github": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Review Animations",
+    "kegunaan": "review kode animasi standar tinggi",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Seam Craft",
+    "kegunaan": "transisi antar-scene HyperFrames yang benar",
+    "github": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Slideshow",
+    "kegunaan": "slideshow HyperFrames untuk presentasi",
+    "github": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Sprite Stacking",
+    "kegunaan": "pixel-art pseudo-3D sprite stacking",
+    "github": "https://github.com/danielwh2/sprite-stacking"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "stickman",
+    "kegunaan": "video cerita stickman sinematik dari kode",
+    "github": "https://github.com/krishnagoswami52/stickman-skill"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Stickman Infographic Video",
+    "kegunaan": "video explainer stickman Remotion",
+    "github": "https://github.com/nispa/stickman-video"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Stickman Shorts",
+    "kegunaan": "membuat/men-clone video pendek Remotion 2D",
+    "github": "https://github.com/SyedBahjat/claude-stickman-shorts"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Storyboard To Video",
+    "kegunaan": "storyboard/prompt scene jadi video bernarasi",
+    "github": "https://github.com/adimaulanat/claude-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Threejs Animation",
+    "kegunaan": "animasi Three.js keyframe/skeletal/morph",
+    "github": "https://github.com/CloudAI-X/threejs-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Threejs Fundamentals",
+    "kegunaan": "dasar scene/kamera/renderer Three.js",
+    "github": "https://github.com/CloudAI-X/threejs-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Threejs Postprocessing",
+    "kegunaan": "post-processing Three.js",
+    "github": "https://github.com/CloudAI-X/threejs-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Thumbnail Design",
+    "kegunaan": "thumbnail YouTube yang mengundang klik",
+    "github": "https://github.com/social-media-skills/skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "VFX JS",
+    "kegunaan": "efek shader WebGL dan transisi halaman",
+    "github": "https://github.com/fand/vfx-js"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Video Edit",
+    "kegunaan": "edit video via RunComfy",
+    "github": "https://github.com/prime-skills/runcomfy-agent-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Video Prompt Director",
+    "kegunaan": "arahan scene jadi prompt video Seedance berbayar, bukan Muse",
+    "github": "https://github.com/Wanfeng1028/muse"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Video Use",
+    "kegunaan": "edit video lewat percakapan",
+    "github": "https://github.com/browser-use/video-use"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Viral Animated Video Generator",
+    "kegunaan": "short animasi vertikal parodi anime",
+    "github": "https://github.com/Dibakar49/viral-animated-video-generator"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Viral Hooks",
+    "kegunaan": "menulis/mengkritik hook video pendek",
+    "github": "https://github.com/vyralcontent/content-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Viral Instagram Reels",
+    "kegunaan": "merencanakan/menulis Reels viral",
+    "github": "https://github.com/vyralcontent/content-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Viral Tiktok Content",
+    "kegunaan": "naskah/hook/ide video TikTok",
+    "github": "https://github.com/vyralcontent/content-skills"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "Viral Youtube Shorts",
+    "kegunaan": "menulis/mendiagnosis YouTube Shorts",
+    "github": "https://github.com/vyralcontent/content-skills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Ad Creative",
+    "kegunaan": "menulis/menilai materi iklan berbagai platform",
+    "github": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Copywriting",
+    "kegunaan": "menulis ulang copy halaman web",
+    "github": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Dialectica",
+    "kegunaan": "basis pengetahuan terverifikasi untuk jawaban bersitasi",
+    "github": "https://github.com/dialectica-xyz/skills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "DOCX",
+    "kegunaan": "membuat/mengedit dokumen Word",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Humanizer",
+    "kegunaan": "membuat teks AI terdengar natural",
+    "github": "https://github.com/blader/humanizer"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "PDF",
+    "kegunaan": "mengelola file PDF",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "PPTX",
+    "kegunaan": "mengelola file presentasi PowerPoint",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Reddit Reading",
+    "kegunaan": "membaca/merangkum thread Reddit",
+    "github": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Research",
+    "kegunaan": "riset dari sumber primer tepercaya",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Rss Feeds",
+    "kegunaan": "memantau dan merangkum feed RSS",
+    "github": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Viral Reverse Engineering",
+    "kegunaan": "membedah alasan konten viral",
+    "github": "https://github.com/social-media-skills/skills"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "XLSX",
+    "kegunaan": "mengelola spreadsheet XLSX",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Algorithmic Art",
+    "kegunaan": "seni algoritmik p5.js",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Apple Design",
+    "kegunaan": "desain antarmuka ala Apple untuk web",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Ask Emil",
+    "kegunaan": "memilih skill/flow yang cocok",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Break UI",
+    "kegunaan": "menguji UI dengan data ekstrem",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Canvas Design",
+    "kegunaan": "karya visual PNG/PDF",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Codebase Design",
+    "kegunaan": "kosakata desain modul mendalam",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Diagram Design",
+    "kegunaan": "diagram arsitektur/flowchart/ER dan lainnya",
+    "github": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Emil Design Eng",
+    "kegunaan": "filosofi design engineering Emil Kowalski",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Frontend Design",
+    "kegunaan": "panduan desain visual UI",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Game Engine",
+    "kegunaan": "game engine web HTML5/Canvas/WebGL",
+    "github": "https://github.com/github/awesome-copilot"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Pick UI Library",
+    "kegunaan": "memilih library frontend",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Theme Factory",
+    "kegunaan": "styling artefak dengan tema",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "UI UX Pro Max",
+    "kegunaan": "kecerdasan desain UI web/mobile/desktop",
+    "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Unslop",
+    "kegunaan": "mengubah UI ala AI jadi berkarakter",
+    "github": "https://github.com/heydamir/unslop"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Web Design Guidelines",
+    "kegunaan": "pedoman desain web Vercel",
+    "github": "https://github.com/vercel-labs/agent-skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Agent Browser",
+    "kegunaan": "mengendalikan browser Chrome dari agent",
+    "github": "https://github.com/vercel-labs/agent-browser"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Agent Reach",
+    "kegunaan": "subset Agent Reach teraudit",
+    "github": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Agents SDK",
+    "kegunaan": "aplikasi Cloudflare Agents SDK",
+    "github": "https://github.com/cloudflare/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Brainstorming",
+    "kegunaan": "merencanakan fitur/komponen baru",
+    "github": "https://github.com/obra/superpowers"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Cloudflare",
+    "kegunaan": "memilih produk Cloudflare",
+    "github": "https://github.com/cloudflare/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Code Review",
+    "kegunaan": "review perubahan kode standar vs spec",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Differential Review",
+    "kegunaan": "review keamanan perubahan kode",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Domain Modeling",
+    "kegunaan": "membangun model domain proyek",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Durable Objects",
+    "kegunaan": "Cloudflare Durable Objects",
+    "github": "https://github.com/cloudflare/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Find Skills",
+    "kegunaan": "menemukan dan memasang agent skill",
+    "github": "https://github.com/vercel-labs/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Fizz",
+    "kegunaan": "fuzz suite Echidna Solidity",
+    "github": "https://github.com/pashov/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Gemini API Dev",
+    "kegunaan": "kode yang memanggil Gemini API",
+    "github": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Git Guardrails Claude Code",
+    "kegunaan": "hook pemblokir perintah git berbahaya",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Grill Me",
+    "kegunaan": "wawancara tajam mempertajam rencana/desain",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Grilling",
+    "kegunaan": "menggrill pengguna soal rencana/keputusan",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Handoff",
+    "kegunaan": "dokumen handoff untuk agent lain",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Implement",
+    "kegunaan": "mengimplementasikan spec/tiket",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Implement Spec",
+    "kegunaan": "mengimplementasikan hasil spec ke kode",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Improve Codebase Architecture",
+    "kegunaan": "mencari peluang pendalaman arsitektur",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Mobile Native",
+    "kegunaan": "web app terasa native di ponsel",
+    "github": "https://github.com/emilkowalski/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Fizz by Pashov",
+    "kegunaan": "fuzz suite Echidna Solidity",
+    "github": "https://github.com/pashov/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Pashov Solidity Auditor",
+    "kegunaan": "audit keamanan Solidity saat develop",
+    "github": "https://github.com/pashov/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Pr",
+    "kegunaan": "menulis body pull request",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Prototype",
+    "kegunaan": "prototipe sekali pakai menjawab pertanyaan desain",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Retro",
+    "kegunaan": "retrospektif sesi coding",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Rust Review",
+    "kegunaan": "review keamanan Rust",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Setup Pre Commit",
+    "kegunaan": "Husky pre-commit hooks",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Skill Creator",
+    "kegunaan": "membuat/memodifikasi skill",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Solidity Auditor",
+    "kegunaan": "audit keamanan Solidity",
+    "github": "https://github.com/pashov/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Sui Move Security Review",
+    "kegunaan": "audit kode Move di Sui",
+    "github": "https://github.com/MystenLabs/sui"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Systematic Debugging",
+    "kegunaan": "debugging sistematis bug/test gagal",
+    "github": "https://github.com/obra/superpowers"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Tdd",
+    "kegunaan": "test-driven development",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "To Spec",
+    "kegunaan": "percakapan jadi spec di issue tracker",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "To Tickets",
+    "kegunaan": "rencana/spec jadi tiket-tiket",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Variant Analysis",
+    "kegunaan": "mencari varian bug sejenis",
+    "github": "https://github.com/briiirussell/cybersecurity-skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Vercel React Best Practices",
+    "kegunaan": "optimasi performa React/Next.js",
+    "github": "https://github.com/vercel-labs/agent-skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Wayfinder",
+    "kegunaan": "peta tiket keputusan pekerjaan besar",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Webapp Testing",
+    "kegunaan": "testing web app lokal Playwright",
+    "github": "https://github.com/anthropics/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Wizard",
+    "kegunaan": "wizard bash interaktif",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Workers Best Practices",
+    "kegunaan": "best practice Cloudflare Workers",
+    "github": "https://github.com/cloudflare/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Workers Development",
+    "kegunaan": "menjalankan/debug Workers lokal",
+    "github": "https://github.com/cloudflare/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Wrangler",
+    "kegunaan": "perintah CLI Wrangler",
+    "github": "https://github.com/cloudflare/skills"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "Writing For Agents",
+    "kegunaan": "menulis dokumen untuk agent",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Agent Supply Chain Audit",
+    "kegunaan": "audit ekstensi yang dimuat agent coding",
+    "github": "https://github.com/briiirussell/cybersecurity-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Agent Wallet Security",
+    "kegunaan": "panduan keamanan wallet agent",
+    "github": "https://github.com/Sperax/sperax-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Agentic Actions Auditor",
+    "kegunaan": "audit workflow GitHub Actions integrasi AI",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Agentic Bug Hunter",
+    "kegunaan": "koleksi bug hunter agentik",
+    "github": "https://github.com/awarexone/Agentic-Bug-Hunter"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Anti Detect Browser",
+    "kegunaan": "browser anti-deteksi fingerprint asli",
+    "github": "https://github.com/antibrow/anti-detect-browser-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Attack Surface Mapping",
+    "kegunaan": "memetakan attack surface target sah",
+    "github": "https://github.com/yaklang/hack-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Audit Context Building",
+    "kegunaan": "memahami codebase sebelum cari bug",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Breach Patterns",
+    "kegunaan": "pelajaran dari disclosure breach publik",
+    "github": "https://github.com/briiirussell/cybersecurity-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Bug Reaper",
+    "kegunaan": "agent bug bounty web2 berbasis bukti",
+    "github": "https://github.com/shaniidev/bug-reaper"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Claude Bughunter",
+    "kegunaan": "koleksi hunt skill bug bounty web2",
+    "github": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Cosmos Vulnerability Scanner",
+    "kegunaan": "scan modul Cosmos SDK/CosmWasm",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Crypto Audit",
+    "kegunaan": "audit implementasi kriptografi",
+    "github": "https://github.com/briiirussell/cybersecurity-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Cvss Scoring",
+    "kegunaan": "vektor CVSS v4.0 dari deskripsi",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Diagnosing Bugs",
+    "kegunaan": "loop diagnosis bug sulit/regresi performa",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Entry Point Analyzer",
+    "kegunaan": "entry point smart contract",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Finding Triage",
+    "kegunaan": "triase temuan keamanan",
+    "github": "https://github.com/briiirussell/cybersecurity-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Fp Check",
+    "kegunaan": "verifikasi bug false positive",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Ghost Bits Cast Attack",
+    "kegunaan": "playbook serangan Java Ghost Bits",
+    "github": "https://github.com/yaklang/hack-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Hackenproof Triage Marketplace",
+    "kegunaan": "workflow triase HackenProof",
+    "github": "https://github.com/hackenproof-public/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Hunterkit Access Control",
+    "kegunaan": "hunt broken access control/IDOR",
+    "github": "https://github.com/fennih/hunterkit"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Hunterkit Business Logic",
+    "kegunaan": "hunt cacat business logic web",
+    "github": "https://github.com/fennih/hunterkit"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Hunterkit Report",
+    "kegunaan": "laporan temuan siap submit",
+    "github": "https://github.com/fennih/hunterkit"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Murrtada",
+    "kegunaan": "skill bug bounty agent web3",
+    "github": "https://github.com/murrtada/bug-bounty-agent-skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Nucleifuzzer Safe",
+    "kegunaan": "fuzzing endpoint Nuclei dalam scope",
+    "github": "https://github.com/0xKayala/NucleiFuzzer"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Pashov X Ray",
+    "kegunaan": "laporan pra-audit x-ray",
+    "github": "https://github.com/pashov/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Query Token Audit",
+    "kegunaan": "audit keamanan token sebelum trading",
+    "github": "https://github.com/binance/binance-skills-hub"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Security Audit",
+    "kegunaan": "review keamanan codebase/API",
+    "github": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Sharp Edges",
+    "kegunaan": "API/konfigurasi rawan kesalahan keamanan",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Supply Chain Risk Auditor",
+    "kegunaan": "audit risiko supply-chain dependensi",
+    "github": "https://github.com/trailofbits/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Triage",
+    "kegunaan": "triase issue/PR eksternal",
+    "github": "https://github.com/mattpocock/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Turnstile Spin",
+    "kegunaan": "setup Cloudflare Turnstile",
+    "github": "https://github.com/cloudflare/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "Web Perf",
+    "kegunaan": "audit performa loading/interaksi web",
+    "github": "https://github.com/cloudflare/skills"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "X Ray",
+    "kegunaan": "laporan pra-audit x-ray",
+    "github": "https://github.com/pashov/skills"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Airdrop Hunting Guide",
+    "kegunaan": "panduan berburu airdrop aman",
+    "github": "https://github.com/Sperax/sperax-skills"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Binance Agentic Wallet",
+    "kegunaan": "wallet Binance: saldo, kirim, swap, order",
+    "github": "https://github.com/binance/binance-skills-hub"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Binance Tokenized Securities Info",
+    "kegunaan": "data saham AS tokenisasi Ondo",
+    "github": "https://github.com/binance/binance-skills-hub"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Binance Wallet Tracker",
+    "kegunaan": "tracking wallet Binance Web3",
+    "github": "https://github.com/binance/binance-skills-hub"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Crypto Market Rank",
+    "kegunaan": "leaderboard pasar kripto",
+    "github": "https://github.com/binance/binance-skills-hub"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Dexscreener MCP Server",
+    "kegunaan": "MCP server API DexScreener",
+    "github": "https://github.com/opensvm/dexscreener-mcp-server"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Dexscreener Trending MCP",
+    "kegunaan": "pair trending DexScreener",
+    "github": "https://github.com/kukapay/dexscreener-trending-mcp"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Gang",
+    "kegunaan": "koordinasi komunitas trading",
+    "github": "https://github.com/gangfun/gang-launchpad"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Gmgn Readonly",
+    "kegunaan": "due diligence memecoin GMGN read-only",
+    "github": "https://github.com/GMGNAI/gmgn-skills"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Gmgn Token Buy",
+    "kegunaan": "token jadi order beli terverifikasi",
+    "github": "https://github.com/GMGNAI/gmgn-skills"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Hyperliquid",
+    "kegunaan": "data pasar/posisi/trading perpetual",
+    "github": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Liquidity Pools MCP",
+    "kegunaan": "pool likuiditas DEX per token",
+    "github": "https://github.com/kukapay/liquidity-pools-mcp"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Meme Rush",
+    "kegunaan": "feed launchpad dan topik meme token",
+    "github": "https://github.com/binance/binance-skills-hub"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Okx Dex Market",
+    "kegunaan": "data pasar DEX OKX",
+    "github": "https://github.com/okx/onchainos-skills"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Openpump",
+    "kegunaan": "referensi API trading Solana OpenPump",
+    "github": "https://github.com/openpumpio/openpump"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Pumpclaw",
+    "kegunaan": "trading token pump.fun/Raydium",
+    "github": "https://github.com/chainstacklabs/pumpfun-cli"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Pumpfun Bonkfun Bot",
+    "kegunaan": "referensi bot pump.fun + BonkFun",
+    "github": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Pumpfun CLI",
+    "kegunaan": "dokumentasi pumpfun-cli",
+    "github": "https://github.com/chainstacklabs/pumpfun-cli"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Query Address Info",
+    "kegunaan": "snapshot holdings wallet",
+    "github": "https://github.com/binance/binance-skills-hub"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Query Token Info",
+    "kegunaan": "detail token per kata kunci/simbol/kontrak",
+    "github": "https://github.com/binance/binance-skills-hub"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Rug Checker Bot Solana",
+    "kegunaan": "referensi rug checker Solana",
+    "github": "https://github.com/0xtan1319/rug-checker-bot-solana"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Solana",
+    "kegunaan": "wallet/token/transaksi Solana",
+    "github": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Solana Agent Kit",
+    "kegunaan": "referensi Solana Agent Kit",
+    "github": "https://github.com/sendaifun/solana-agent-kit"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Token Approval Safety",
+    "kegunaan": "panduan keamanan approval token",
+    "github": "https://github.com/Sperax/sperax-skills"
+  },
+  {
+    "kategori": "Trading & Kripto",
+    "nama": "Token Integration Analyzer",
+    "kegunaan": "analisis integrasi token Trail of Bits",
+    "github": "https://github.com/trailofbits/skills"
+  }
+]

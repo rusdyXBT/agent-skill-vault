@@ -1,0 +1,233 @@
+kategori,nama,kegunaan,github
+Video & Animasi,AI Video Generation,membuat video AI lewat RunComfy dengan router model video,https://github.com/prime-skills/runcomfy-agent-skills
+Video & Animasi,Animate,membangun animasi dari nol dengan keputusan gerak yang tepat,https://github.com/emilkowalski/skills
+Video & Animasi,Animation Performance,menjaga animasi web tetap ringan dan tidak drop frame,https://github.com/emilkowalski/skills
+Video & Animasi,Animation Vocabulary,glosarium istilah animasi web dari deskripsi awam,https://github.com/emilkowalski/skills
+Video & Animasi,Antigravity Animation,skill animasi Antigravity versi aman markdown,https://github.com/omnieditxstudio-IT/antigravity-animation-skill
+Video & Animasi,Bang Motion,motion graphic sinematik di browser dengan HTML/CSS/GSAP,https://github.com/bangtutorial/bang-motion
+Video & Animasi,Blender Addon Development,membuat/debug add-on Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Animation,animasi objek dan rig Blender dengan keyframe,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Asset Qa,memeriksa mesh Blender dari cacat geometri/UV/tekstur,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Camera Framing,mengatur kamera dan framing shot Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Character Rigging,membuat armature/rig karakter Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Clothing,pakaian Blender mengikuti pose karakter,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Compositing,finishing render di compositor Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Core,menjalankan bpy Blender via MCP/CLI headless,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Environment Kits,terrain dan kit lingkungan modular Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Export Pipelines,ekspor aset ke Unity/Unreal/Roblox/Godot/web,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Facial Shapekeys,shape key dan rig wajah Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Game Optimization,optimasi aset game Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Gaussian Splats,impor scan 3D Gaussian splat di Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Geometry Nodes,tool prosedural Geometry Nodes Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Hair Grooming,grooming rambut/bulu/janggut Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Hardsurface Modeling,modeling hard-surface di Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Lighting Lookdev,lighting studio/HDRI dan lookdev Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Pbr Materials,material PBR Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Pipeline Automation,konversi batch file 3D di Blender headless,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Rendering,render still/animasi Cycles/EEVEE/Workbench,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Retopology Uv,retopologi dan unwrap UV Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Scene Setup,menata scene Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Sculpting,sculpting bentuk organik Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Simulation,simulasi kain/rigid body/fluid/asap Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Stylized Npr,shading anime/kartun/cel di Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Texture Baking,baking normal/AO/PBR texture Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Video Editing,edit video di VSE Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Blender Weather Fx,langit dan suasana waktu Blender,https://github.com/EL4CTEO/blender-skills
+Video & Animasi,Captions,"klip caption green-screen sinkron kata buat After Effects, bukan karaoke nempel video",https://github.com/fahniazz/claude-shorts-skills
+Video & Animasi,Cartoon 3D Short,video pendek kartun vertikal 2D di dunia 3D,https://github.com/fahniazz/claude-shorts-skills
+Video & Animasi,Choreograph,mengoordinasikan elemen yang beranimasi bersama,https://github.com/emilkowalski/skills
+Video & Animasi,Claude Animated Short Film,film animasi pendek dari nol sampai render,https://github.com/sonlovinbot-team/Muse-animated-short-film
+Video & Animasi,Cliptalk Motion Graphics,motion graphics video dengan kode,https://github.com/Cliptalk/claude-motion-graphics
+Video & Animasi,Creative Aldi Stickman Animation,animasi stickman 2D sinkron narasi,https://github.com/aldisansss/creative-aldi-stickman-animation
+Video & Animasi,Directing Stickman Videos,storyboard dan prompt video stickman,https://github.com/kaomei/stickman-video-director
+Video & Animasi,Draw Stickman 2d3d,short vertikal stickman 2D di dunia 3D,https://github.com/ashtypa/Stickman-Draw-Skill-CLAUDE-
+Video & Animasi,Explainer Video,meniru gaya visual channel explainer terkenal,https://github.com/doorlessai/explainer-video
+Video & Animasi,Find Animation Opportunities,mencari UI yang layak dianimasikan,https://github.com/emilkowalski/skills
+Video & Animasi,Fixing Motion Performance,audit dan perbaiki performa animasi,https://github.com/ibelick/ui-skills
+Video & Animasi,Fruit Drama,short 3D berkepala buah format 9:16,https://github.com/flowith-ai/viral-shorts-kit
+Video & Animasi,Gestures,interaksi drag/swipe/sheet mengikuti jari,https://github.com/emilkowalski/skills
+Video & Animasi,GSAP Core,API inti GSAP,https://github.com/greensock/gsap-skills
+Video & Animasi,GSAP Frameworks,GSAP untuk Vue/Svelte/framework non-React,https://github.com/greensock/gsap-skills
+Video & Animasi,GSAP Performance,performa animasi GSAP,https://github.com/greensock/gsap-skills
+Video & Animasi,GSAP Plugins,plugin-plugin GSAP,https://github.com/greensock/gsap-skills
+Video & Animasi,GSAP React,GSAP di React dengan useGSAP,https://github.com/greensock/gsap-skills
+Video & Animasi,GSAP Scrolltrigger,animasi berbasis scroll GSAP,https://github.com/greensock/gsap-skills
+Video & Animasi,GSAP Timeline,timeline animasi GSAP,https://github.com/greensock/gsap-skills
+Video & Animasi,GSAP Utils,utilitas gsap.utils,https://github.com/greensock/gsap-skills
+Video & Animasi,Hook Reel,reel bedah hook dari video viral,https://github.com/dovudhusan/viral-hook-reels-skill
+Video & Animasi,Hook Writer,menulis hook pembuka konten sosial,https://github.com/social-media-skills/skills
+Video & Animasi,Hyperframes,membuat/mengedit/render video HyperFrames,https://github.com/heygen-com/hyperframes
+Video & Animasi,Hyperframes CLI,CLI HyperFrames untuk scaffold sampai render,https://github.com/heygen-com/hyperframes
+Video & Animasi,Hyperframes Registry,blok/komponen HyperFrames siap pakai,https://github.com/heygen-com/hyperframes
+Video & Animasi,Image To Video,menganimasikan gambar diam via RunComfy,https://github.com/prime-skills/runcomfy-agent-skills
+Video & Animasi,Improve Animations,audit animasi dan rencana perbaikan,https://github.com/emilkowalski/skills
+Video & Animasi,Kling 3 0,generasi video Kling 3.0 di RunComfy,https://github.com/prime-skills/runcomfy-agent-skills
+Video & Animasi,Map Facts,short geografi vertikal bernarasi,https://github.com/flowith-ai/viral-shorts-kit
+Video & Animasi,Media Use,mengambil/membuat media untuk video HyperFrames,https://github.com/heygen-com/hyperframes
+Video & Animasi,Minecraft Shorts,naskah short Minecraft 30–60 detik,https://github.com/fahniazz/claude-shorts-skills
+Video & Animasi,Minecraft Story,video cerita Minecraft vertikal di Remotion,https://github.com/fahniazz/claude-shorts-skills
+Video & Animasi,Mirroring Reference Video,meniru struktur/gaya video referensi,https://github.com/adimaulanat/claude-skills
+Video & Animasi,Motion Advanced,pola motion lanjutan React/Next.js,https://github.com/affaan-m/ECC
+Video & Animasi,Motion Design,prinsip motion design untuk animasi/transisi,https://github.com/LottieFiles/motion-design-skill
+Video & Animasi,Motion Foundations,fondasi motion React/Next.js,https://github.com/affaan-m/ECC
+Video & Animasi,Motion Patterns,pola animasi siap produksi React/Next.js,https://github.com/affaan-m/ECC
+Video & Animasi,Narrated Shorts,short vertikal bernarasi HyperFrames,https://github.com/adimaulanat/claude-skills
+Video & Animasi,Papercraft,scene/video gaya papercraft pop-up book,https://github.com/xikhar/papercraft
+Video & Animasi,Pip 3D Story,cerita Blender portrait 45–60 detik,https://github.com/flowith-ai/viral-shorts-kit
+Video & Animasi,Pixelcore,scene/game/film pixel-art WebGL2,https://github.com/xikhar/pixelcore
+Video & Animasi,Reel Skills,66 paket gaya video vertikal,https://github.com/satyaxbt/reel-skills
+Video & Animasi,Remotion Best Practices,router skill Remotion,https://github.com/remotion-dev/skills
+Video & Animasi,Remotion Captions,transkripsi dan animasi caption Remotion,https://github.com/remotion-dev/skills
+Video & Animasi,Remotion Ffmpeg Skill,render/edit video lokal Remotion + ffmpeg,https://github.com/kajisho5/remotion-ffmpeg-skill
+Video & Animasi,Remotion Render,ekspor video Remotion jadi MP4,https://github.com/remotion-dev/skills
+Video & Animasi,Remove Animations,menghapus animasi UI yang tidak perlu,https://github.com/emilkowalski/skills
+Video & Animasi,Reverse Any Video,membangun ulang video jadi proyek HyperFrames,https://github.com/heygen-com/hyperframes
+Video & Animasi,Review Animations,review kode animasi standar tinggi,https://github.com/emilkowalski/skills
+Video & Animasi,Seam Craft,transisi antar-scene HyperFrames yang benar,https://github.com/heygen-com/hyperframes
+Video & Animasi,Slideshow,slideshow HyperFrames untuk presentasi,https://github.com/heygen-com/hyperframes
+Video & Animasi,Sprite Stacking,pixel-art pseudo-3D sprite stacking,https://github.com/danielwh2/sprite-stacking
+Video & Animasi,stickman,video cerita stickman sinematik dari kode,https://github.com/krishnagoswami52/stickman-skill
+Video & Animasi,Stickman Infographic Video,video explainer stickman Remotion,https://github.com/nispa/stickman-video
+Video & Animasi,Stickman Shorts,membuat/men-clone video pendek Remotion 2D,https://github.com/SyedBahjat/claude-stickman-shorts
+Video & Animasi,Storyboard To Video,storyboard/prompt scene jadi video bernarasi,https://github.com/adimaulanat/claude-skills
+Video & Animasi,Threejs Animation,animasi Three.js keyframe/skeletal/morph,https://github.com/CloudAI-X/threejs-skills
+Video & Animasi,Threejs Fundamentals,dasar scene/kamera/renderer Three.js,https://github.com/CloudAI-X/threejs-skills
+Video & Animasi,Threejs Postprocessing,post-processing Three.js,https://github.com/CloudAI-X/threejs-skills
+Video & Animasi,Thumbnail Design,thumbnail YouTube yang mengundang klik,https://github.com/social-media-skills/skills
+Video & Animasi,VFX JS,efek shader WebGL dan transisi halaman,https://github.com/fand/vfx-js
+Video & Animasi,Video Edit,edit video via RunComfy,https://github.com/prime-skills/runcomfy-agent-skills
+Video & Animasi,Video Prompt Director,"arahan scene jadi prompt video Seedance berbayar, bukan Muse",https://github.com/Wanfeng1028/muse
+Video & Animasi,Video Use,edit video lewat percakapan,https://github.com/browser-use/video-use
+Video & Animasi,Viral Animated Video Generator,short animasi vertikal parodi anime,https://github.com/Dibakar49/viral-animated-video-generator
+Video & Animasi,Viral Hooks,menulis/mengkritik hook video pendek,https://github.com/vyralcontent/content-skills
+Video & Animasi,Viral Instagram Reels,merencanakan/menulis Reels viral,https://github.com/vyralcontent/content-skills
+Video & Animasi,Viral Tiktok Content,naskah/hook/ide video TikTok,https://github.com/vyralcontent/content-skills
+Video & Animasi,Viral Youtube Shorts,menulis/mendiagnosis YouTube Shorts,https://github.com/vyralcontent/content-skills
+Konten & Sosmed,Ad Creative,menulis/menilai materi iklan berbagai platform,https://github.com/coreyhaines31/marketingskills
+Konten & Sosmed,Copywriting,menulis ulang copy halaman web,https://github.com/coreyhaines31/marketingskills
+Konten & Sosmed,Dialectica,basis pengetahuan terverifikasi untuk jawaban bersitasi,https://github.com/dialectica-xyz/skills
+Konten & Sosmed,DOCX,membuat/mengedit dokumen Word,https://github.com/anthropics/skills
+Konten & Sosmed,Humanizer,membuat teks AI terdengar natural,https://github.com/blader/humanizer
+Konten & Sosmed,PDF,mengelola file PDF,https://github.com/anthropics/skills
+Konten & Sosmed,PPTX,mengelola file presentasi PowerPoint,https://github.com/anthropics/skills
+Konten & Sosmed,Reddit Reading,membaca/merangkum thread Reddit,https://github.com/NousResearch/hermes-agent
+Konten & Sosmed,Research,riset dari sumber primer tepercaya,https://github.com/mattpocock/skills
+Konten & Sosmed,Rss Feeds,memantau dan merangkum feed RSS,https://github.com/NousResearch/hermes-agent
+Konten & Sosmed,Viral Reverse Engineering,membedah alasan konten viral,https://github.com/social-media-skills/skills
+Konten & Sosmed,XLSX,mengelola spreadsheet XLSX,https://github.com/anthropics/skills
+Desain & UI,Algorithmic Art,seni algoritmik p5.js,https://github.com/anthropics/skills
+Desain & UI,Apple Design,desain antarmuka ala Apple untuk web,https://github.com/emilkowalski/skills
+Desain & UI,Ask Emil,memilih skill/flow yang cocok,https://github.com/emilkowalski/skills
+Desain & UI,Break UI,menguji UI dengan data ekstrem,https://github.com/emilkowalski/skills
+Desain & UI,Canvas Design,karya visual PNG/PDF,https://github.com/anthropics/skills
+Desain & UI,Codebase Design,kosakata desain modul mendalam,https://github.com/mattpocock/skills
+Desain & UI,Diagram Design,diagram arsitektur/flowchart/ER dan lainnya,https://github.com/cathrynlavery/diagram-design
+Desain & UI,Emil Design Eng,filosofi design engineering Emil Kowalski,https://github.com/emilkowalski/skills
+Desain & UI,Frontend Design,panduan desain visual UI,https://github.com/anthropics/skills
+Desain & UI,Game Engine,game engine web HTML5/Canvas/WebGL,https://github.com/github/awesome-copilot
+Desain & UI,Pick UI Library,memilih library frontend,https://github.com/emilkowalski/skills
+Desain & UI,Theme Factory,styling artefak dengan tema,https://github.com/anthropics/skills
+Desain & UI,UI UX Pro Max,kecerdasan desain UI web/mobile/desktop,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+Desain & UI,Unslop,mengubah UI ala AI jadi berkarakter,https://github.com/heydamir/unslop
+Desain & UI,Web Design Guidelines,pedoman desain web Vercel,https://github.com/vercel-labs/agent-skills
+Coding & Dev,Agent Browser,mengendalikan browser Chrome dari agent,https://github.com/vercel-labs/agent-browser
+Coding & Dev,Agent Reach,subset Agent Reach teraudit,https://github.com/Panniantong/Agent-Reach
+Coding & Dev,Agents SDK,aplikasi Cloudflare Agents SDK,https://github.com/cloudflare/skills
+Coding & Dev,Brainstorming,merencanakan fitur/komponen baru,https://github.com/obra/superpowers
+Coding & Dev,Cloudflare,memilih produk Cloudflare,https://github.com/cloudflare/skills
+Coding & Dev,Code Review,review perubahan kode standar vs spec,https://github.com/mattpocock/skills
+Coding & Dev,Differential Review,review keamanan perubahan kode,https://github.com/trailofbits/skills
+Coding & Dev,Domain Modeling,membangun model domain proyek,https://github.com/mattpocock/skills
+Coding & Dev,Durable Objects,Cloudflare Durable Objects,https://github.com/cloudflare/skills
+Coding & Dev,Find Skills,menemukan dan memasang agent skill,https://github.com/vercel-labs/skills
+Coding & Dev,Fizz,fuzz suite Echidna Solidity,https://github.com/pashov/skills
+Coding & Dev,Gemini API Dev,kode yang memanggil Gemini API,https://github.com/google-gemini/gemini-skills
+Coding & Dev,Git Guardrails Claude Code,hook pemblokir perintah git berbahaya,https://github.com/mattpocock/skills
+Coding & Dev,Grill Me,wawancara tajam mempertajam rencana/desain,https://github.com/mattpocock/skills
+Coding & Dev,Grilling,menggrill pengguna soal rencana/keputusan,https://github.com/mattpocock/skills
+Coding & Dev,Handoff,dokumen handoff untuk agent lain,https://github.com/mattpocock/skills
+Coding & Dev,Implement,mengimplementasikan spec/tiket,https://github.com/mattpocock/skills
+Coding & Dev,Implement Spec,mengimplementasikan hasil spec ke kode,https://github.com/mattpocock/skills
+Coding & Dev,Improve Codebase Architecture,mencari peluang pendalaman arsitektur,https://github.com/mattpocock/skills
+Coding & Dev,Mobile Native,web app terasa native di ponsel,https://github.com/emilkowalski/skills
+Coding & Dev,Fizz by Pashov,fuzz suite Echidna Solidity,https://github.com/pashov/skills
+Coding & Dev,Pashov Solidity Auditor,audit keamanan Solidity saat develop,https://github.com/pashov/skills
+Coding & Dev,Pr,menulis body pull request,https://github.com/mattpocock/skills
+Coding & Dev,Prototype,prototipe sekali pakai menjawab pertanyaan desain,https://github.com/mattpocock/skills
+Coding & Dev,Retro,retrospektif sesi coding,https://github.com/mattpocock/skills
+Coding & Dev,Rust Review,review keamanan Rust,https://github.com/trailofbits/skills
+Coding & Dev,Setup Pre Commit,Husky pre-commit hooks,https://github.com/mattpocock/skills
+Coding & Dev,Skill Creator,membuat/memodifikasi skill,https://github.com/anthropics/skills
+Coding & Dev,Solidity Auditor,audit keamanan Solidity,https://github.com/pashov/skills
+Coding & Dev,Sui Move Security Review,audit kode Move di Sui,https://github.com/MystenLabs/sui
+Coding & Dev,Systematic Debugging,debugging sistematis bug/test gagal,https://github.com/obra/superpowers
+Coding & Dev,Tdd,test-driven development,https://github.com/mattpocock/skills
+Coding & Dev,To Spec,percakapan jadi spec di issue tracker,https://github.com/mattpocock/skills
+Coding & Dev,To Tickets,rencana/spec jadi tiket-tiket,https://github.com/mattpocock/skills
+Coding & Dev,Variant Analysis,mencari varian bug sejenis,https://github.com/briiirussell/cybersecurity-skills
+Coding & Dev,Vercel React Best Practices,optimasi performa React/Next.js,https://github.com/vercel-labs/agent-skills
+Coding & Dev,Wayfinder,peta tiket keputusan pekerjaan besar,https://github.com/mattpocock/skills
+Coding & Dev,Webapp Testing,testing web app lokal Playwright,https://github.com/anthropics/skills
+Coding & Dev,Wizard,wizard bash interaktif,https://github.com/mattpocock/skills
+Coding & Dev,Workers Best Practices,best practice Cloudflare Workers,https://github.com/cloudflare/skills
+Coding & Dev,Workers Development,menjalankan/debug Workers lokal,https://github.com/cloudflare/skills
+Coding & Dev,Wrangler,perintah CLI Wrangler,https://github.com/cloudflare/skills
+Coding & Dev,Writing For Agents,menulis dokumen untuk agent,https://github.com/mattpocock/skills
+Bug Bounty & Keamanan,Agent Supply Chain Audit,audit ekstensi yang dimuat agent coding,https://github.com/briiirussell/cybersecurity-skills
+Bug Bounty & Keamanan,Agent Wallet Security,panduan keamanan wallet agent,https://github.com/Sperax/sperax-skills
+Bug Bounty & Keamanan,Agentic Actions Auditor,audit workflow GitHub Actions integrasi AI,https://github.com/trailofbits/skills
+Bug Bounty & Keamanan,Agentic Bug Hunter,koleksi bug hunter agentik,https://github.com/awarexone/Agentic-Bug-Hunter
+Bug Bounty & Keamanan,Anti Detect Browser,browser anti-deteksi fingerprint asli,https://github.com/antibrow/anti-detect-browser-skills
+Bug Bounty & Keamanan,Attack Surface Mapping,memetakan attack surface target sah,https://github.com/yaklang/hack-skills
+Bug Bounty & Keamanan,Audit Context Building,memahami codebase sebelum cari bug,https://github.com/trailofbits/skills
+Bug Bounty & Keamanan,Breach Patterns,pelajaran dari disclosure breach publik,https://github.com/briiirussell/cybersecurity-skills
+Bug Bounty & Keamanan,Bug Reaper,agent bug bounty web2 berbasis bukti,https://github.com/shaniidev/bug-reaper
+Bug Bounty & Keamanan,Claude Bughunter,koleksi hunt skill bug bounty web2,https://github.com/elementalsouls/Claude-BugHunter
+Bug Bounty & Keamanan,Cosmos Vulnerability Scanner,scan modul Cosmos SDK/CosmWasm,https://github.com/trailofbits/skills
+Bug Bounty & Keamanan,Crypto Audit,audit implementasi kriptografi,https://github.com/briiirussell/cybersecurity-skills
+Bug Bounty & Keamanan,Cvss Scoring,vektor CVSS v4.0 dari deskripsi,https://github.com/trailofbits/skills
+Bug Bounty & Keamanan,Diagnosing Bugs,loop diagnosis bug sulit/regresi performa,https://github.com/mattpocock/skills
+Bug Bounty & Keamanan,Entry Point Analyzer,entry point smart contract,https://github.com/trailofbits/skills
+Bug Bounty & Keamanan,Finding Triage,triase temuan keamanan,https://github.com/briiirussell/cybersecurity-skills
+Bug Bounty & Keamanan,Fp Check,verifikasi bug false positive,https://github.com/trailofbits/skills
+Bug Bounty & Keamanan,Ghost Bits Cast Attack,playbook serangan Java Ghost Bits,https://github.com/yaklang/hack-skills
+Bug Bounty & Keamanan,Hackenproof Triage Marketplace,workflow triase HackenProof,https://github.com/hackenproof-public/skills
+Bug Bounty & Keamanan,Hunterkit Access Control,hunt broken access control/IDOR,https://github.com/fennih/hunterkit
+Bug Bounty & Keamanan,Hunterkit Business Logic,hunt cacat business logic web,https://github.com/fennih/hunterkit
+Bug Bounty & Keamanan,Hunterkit Report,laporan temuan siap submit,https://github.com/fennih/hunterkit
+Bug Bounty & Keamanan,Murrtada,skill bug bounty agent web3,https://github.com/murrtada/bug-bounty-agent-skills
+Bug Bounty & Keamanan,Nucleifuzzer Safe,fuzzing endpoint Nuclei dalam scope,https://github.com/0xKayala/NucleiFuzzer
+Bug Bounty & Keamanan,Pashov X Ray,laporan pra-audit x-ray,https://github.com/pashov/skills
+Bug Bounty & Keamanan,Query Token Audit,audit keamanan token sebelum trading,https://github.com/binance/binance-skills-hub
+Bug Bounty & Keamanan,Security Audit,review keamanan codebase/API,https://github.com/cloudflare/security-audit-skill
+Bug Bounty & Keamanan,Sharp Edges,API/konfigurasi rawan kesalahan keamanan,https://github.com/trailofbits/skills
+Bug Bounty & Keamanan,Supply Chain Risk Auditor,audit risiko supply-chain dependensi,https://github.com/trailofbits/skills
+Bug Bounty & Keamanan,Triage,triase issue/PR eksternal,https://github.com/mattpocock/skills
+Bug Bounty & Keamanan,Turnstile Spin,setup Cloudflare Turnstile,https://github.com/cloudflare/skills
+Bug Bounty & Keamanan,Web Perf,audit performa loading/interaksi web,https://github.com/cloudflare/skills
+Bug Bounty & Keamanan,X Ray,laporan pra-audit x-ray,https://github.com/pashov/skills
+Trading & Kripto,Airdrop Hunting Guide,panduan berburu airdrop aman,https://github.com/Sperax/sperax-skills
+Trading & Kripto,Binance Agentic Wallet,"wallet Binance: saldo, kirim, swap, order",https://github.com/binance/binance-skills-hub
+Trading & Kripto,Binance Tokenized Securities Info,data saham AS tokenisasi Ondo,https://github.com/binance/binance-skills-hub
+Trading & Kripto,Binance Wallet Tracker,tracking wallet Binance Web3,https://github.com/binance/binance-skills-hub
+Trading & Kripto,Crypto Market Rank,leaderboard pasar kripto,https://github.com/binance/binance-skills-hub
+Trading & Kripto,Dexscreener MCP Server,MCP server API DexScreener,https://github.com/opensvm/dexscreener-mcp-server
+Trading & Kripto,Dexscreener Trending MCP,pair trending DexScreener,https://github.com/kukapay/dexscreener-trending-mcp
+Trading & Kripto,Gang,koordinasi komunitas trading,https://github.com/gangfun/gang-launchpad
+Trading & Kripto,Gmgn Readonly,due diligence memecoin GMGN read-only,https://github.com/GMGNAI/gmgn-skills
+Trading & Kripto,Gmgn Token Buy,token jadi order beli terverifikasi,https://github.com/GMGNAI/gmgn-skills
+Trading & Kripto,Hyperliquid,data pasar/posisi/trading perpetual,https://github.com/NousResearch/hermes-agent
+Trading & Kripto,Liquidity Pools MCP,pool likuiditas DEX per token,https://github.com/kukapay/liquidity-pools-mcp
+Trading & Kripto,Meme Rush,feed launchpad dan topik meme token,https://github.com/binance/binance-skills-hub
+Trading & Kripto,Okx Dex Market,data pasar DEX OKX,https://github.com/okx/onchainos-skills
+Trading & Kripto,Openpump,referensi API trading Solana OpenPump,https://github.com/openpumpio/openpump
+Trading & Kripto,Pumpclaw,trading token pump.fun/Raydium,https://github.com/chainstacklabs/pumpfun-cli
+Trading & Kripto,Pumpfun Bonkfun Bot,referensi bot pump.fun + BonkFun,https://github.com/chainstacklabs/pumpfun-bonkfun-bot
+Trading & Kripto,Pumpfun CLI,dokumentasi pumpfun-cli,https://github.com/chainstacklabs/pumpfun-cli
+Trading & Kripto,Query Address Info,snapshot holdings wallet,https://github.com/binance/binance-skills-hub
+Trading & Kripto,Query Token Info,detail token per kata kunci/simbol/kontrak,https://github.com/binance/binance-skills-hub
+Trading & Kripto,Rug Checker Bot Solana,referensi rug checker Solana,https://github.com/0xtan1319/rug-checker-bot-solana
+Trading & Kripto,Solana,wallet/token/transaksi Solana,https://github.com/NousResearch/hermes-agent
+Trading & Kripto,Solana Agent Kit,referensi Solana Agent Kit,https://github.com/sendaifun/solana-agent-kit
+Trading & Kripto,Token Approval Safety,panduan keamanan approval token,https://github.com/Sperax/sperax-skills
+Trading & Kripto,Token Integration Analyzer,analisis integrasi token Trail of Bits,https://github.com/trailofbits/skills
