@@ -622,7 +622,6 @@ Agent Learn,debugging-and-error-recovery,"Guides systematic root-cause debugging
 Agent Learn,engagement-handoff,"Documents the current state of an active pentest engagement so the next agent session can continue without losing context, covering findings, coverage, next ste",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/engagement-handoff
 Agent Learn,memory-curator,整理 AI 助手的长期记忆：把杂乱记忆统一成「时间戳 + 信息」格式，按判断机制打标，归入大类文件，并维护总入口文件的详细路由表与流水账。当用户说「整理记忆」「记忆太乱了」「把记忆归类一下」「新增一个记忆大类」「清理一下过时记忆」，或抱怨找不到某条记忆、记忆重复或过时时，必须使用本 skill。本 skill 自带完整,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/memory-curator
 Agent Learn,Write A Skill,skill agent-learn dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/write-a-skill
-Agent Learn,Pending_Box,skill agent-learn dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/pending_box
 Agent Learn,Verify_Status_Claims,skill agent-learn dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/verify_status_claims
 Agent Learn,muse-self-guide,skill agent-learn dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/muse-self-guide
 Agent Learn,Muse Skill Scout,skill agent-learn dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/muse-skill-scout
@@ -735,7 +734,6 @@ Tools,Instagram Collection Media,skill dari vault sendiri,https://github.com/rus
 Tools,Ios Pdf Reading,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/ios_pdf_reading
 Tools,Muse Mail Watcher,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/muse_mail_watcher
 Tools,Opencode Delegation,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation
-Tools,Pending Box,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/pending_box
 Tools,Space Live Data,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/space_live_data
 Tools,X Post Fetch,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/x_post_fetch
 Tools,Muse Mail Watcher,skill dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/agent-infra/muse_mail_watcher

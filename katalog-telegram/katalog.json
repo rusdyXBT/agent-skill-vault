@@ -3739,12 +3739,6 @@
   },
   {
     "kategori": "Agent Learn",
-    "nama": "Pending_Box",
-    "kegunaan": "skill agent-learn dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/pending_box"
-  },
-  {
-    "kategori": "Agent Learn",
     "nama": "Verify_Status_Claims",
     "kegunaan": "skill agent-learn dari vault sendiri",
     "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/verify_status_claims"
@@ -4414,12 +4408,6 @@
     "nama": "Opencode Delegation",
     "kegunaan": "skill dari vault sendiri",
     "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation"
-  },
-  {
-    "kategori": "Tools",
-    "nama": "Pending Box",
-    "kegunaan": "skill dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/pending_box"
   },
   {
     "kategori": "Tools",
