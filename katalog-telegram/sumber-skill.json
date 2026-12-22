@@ -1,0 +1,2960 @@
+[
+  {
+    "path": "skills/bug-bounty/agentic-actions-auditor",
+    "nama": "agentic-actions-auditor",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.99); katalog_luar inventaris menunjuk repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/audit-context-building",
+    "nama": "audit-context-building",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.96); katalog_luar inventaris menunjuk repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/auditing-foundry-smart-contract-security",
+    "nama": "auditing-foundry-smart-contract-security",
+    "sumber": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/auditing-foundry-smart-contract-security",
+    "bukti": "raw SKILL.md cocok nama+author devredious; PR #81"
+  },
+  {
+    "path": "skills/bug-bounty/bb-predator-rules",
+    "nama": "bugbountyrules",
+    "sumber": "https://github.com/sanjarbiy/bugbountyrules",
+    "bukti": "nama skill bugbountyrules + deskripsi predator cocok persis; url ada di urls_dalam, raw terverifikasi"
+  },
+  {
+    "path": "skills/bug-bounty/bb-program-parser",
+    "nama": "bb-program-parser",
+    "sumber": null,
+    "bukti": "kemungkinan bikinan sendiri — SKILL.md lokal: 'Skill karya tim (Tim Bug Bounty Discord)', deskripsi Bahasa Indonesia"
+  },
+  {
+    "path": "skills/bug-bounty/bb-think-beyond-obvious",
+    "nama": "bb-think-beyond-obvious",
+    "sumber": "https://github.com/emadshanab/Think-Beyond-the-Obvious-be-ambitious",
+    "bukti": "baris Sumber: eksplisit di SKILL.md lokal (adaptasi ringkas)"
+  },
+  {
+    "path": "skills/bug-bounty/bb-version-cve-precheck",
+    "nama": "bb-version-cve-precheck",
+    "sumber": null,
+    "bukti": "kemungkinan bikinan sendiri — 'Promoted from AGENTS.md §0g' tim, tidak ketemu di GitHub"
+  },
+  {
+    "path": "skills/bug-bounty/behavioral-state-analysis",
+    "nama": "behavioral-state-analysis",
+    "sumber": "https://github.com/quillai-network/quillshield_skills/tree/main/plugins/behavioral-state-analysis/skills/behavioral-state-analysis",
+    "bukti": "folder+nama skill ada di repo quillai-network/quillshield_skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/bsc-contract-audit",
+    "nama": "bsc-contract-audit",
+    "sumber": "https://github.com/setyamickala/bsc-contract-audit-skill/tree/main/skills/bsc-contract-audit",
+    "bukti": "raw SKILL.md cocok nama+author setyamickala+versi 3.2.0"
+  },
+  {
+    "path": "skills/bug-bounty/bug-bounty-report-writing",
+    "nama": "bug-bounty-report-writing",
+    "sumber": "https://github.com/securityskills/skills/tree/main/bug-bounty/bug-bounty-report-writing",
+    "bukti": "folder+nama skill ada di repo securityskills/skills; isi SKILL.md cocok (overlap teks 0.93)"
+  },
+  {
+    "path": "skills/bug-bounty/bug-bounty-triage",
+    "nama": "bug-bounty-triage",
+    "sumber": "https://github.com/sequester-ag/bug-bounty-triage",
+    "bukti": "raw SKILL.md root cocok nama+deskripsi persis"
+  },
+  {
+    "path": "skills/bug-bounty/bugbounty-reporter",
+    "nama": "bugbounty-reporter",
+    "sumber": "https://github.com/rifteo/skills/tree/main/bugbounty-reporter",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/check-exploit",
+    "nama": "check-exploit",
+    "sumber": "https://github.com/rifteo/skills/tree/main/check-exploit",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/client-auditor",
+    "nama": "client-auditor",
+    "sumber": "https://github.com/DarkNavySecurity/web3-skills/tree/main/client-auditor",
+    "bukti": "raw SKILL.md cocok nama+deskripsi"
+  },
+  {
+    "path": "skills/bug-bounty/constant-time-analysis",
+    "nama": "constant-time-analysis",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/constant-time-analysis/skills/constant-time-analysis",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/contract-auditor",
+    "nama": "contract-auditor",
+    "sumber": "https://github.com/DarkNavySecurity/web3-skills/tree/main/contract-auditor",
+    "bukti": "raw SKILL.md cocok nama+deskripsi"
+  },
+  {
+    "path": "skills/bug-bounty/cvss-scorer",
+    "nama": "cvss-scorer",
+    "sumber": "https://github.com/rifteo/skills/tree/main/cvss-scorer",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/cvss-scoring",
+    "nama": "cvss-scoring",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/cvss-scoring/skills/cvss-scoring",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.98); katalog_luar inventaris menunjuk repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/dedup-prior-art-check",
+    "nama": "dedup-prior-art-check",
+    "sumber": null,
+    "bukti": "kemungkinan bikinan sendiri — konteks squad/corpus internal + systematic-attacking, tidak ketemu di GitHub"
+  },
+  {
+    "path": "skills/bug-bounty/differential-review",
+    "nama": "differential-review",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/differential-review/skills/differential-review",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.97); katalog_luar inventaris menunjuk repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/dimensional-analysis",
+    "nama": "dimensional-analysis",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/dimensional-analysis/skills/dimensional-analysis",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/discovering-protocol-properties",
+    "nama": "discovering-protocol-properties",
+    "sumber": "https://github.com/nuroctane/nur-cli/tree/main/skills/security/SCA/discovering-protocol-properties",
+    "bukti": "raw SKILL.md cocok nama+deskripsi persis"
+  },
+  {
+    "path": "skills/bug-bounty/dos-griefing-analysis",
+    "nama": "dos-griefing-analysis",
+    "sumber": "https://github.com/quillai-network/quillshield_skills/tree/main/plugins/dos-griefing-analysis/skills/dos-griefing-analysis",
+    "bukti": "folder+nama skill ada di repo quillai-network/quillshield_skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/entry-point-analyzer",
+    "nama": "entry-point-analyzer",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/entry-point-analyzer/skills/entry-point-analyzer",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.98); katalog_luar inventaris menunjuk repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/evidence-hygiene",
+    "nama": "evidence-hygiene",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/evidence-hygiene",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-access-control",
+    "nama": "evm-audit-access-control",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-access-control",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.77)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-assembly",
+    "nama": "evm-audit-assembly",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-assembly",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.71)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-bridges",
+    "nama": "evm-audit-bridges",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-bridges",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.70)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-chain-specific",
+    "nama": "evm-audit-chain-specific",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-chain-specific",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.74)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-checklists",
+    "nama": "evm-audit-checklists",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills",
+    "bukti": "frontmatter source: eksplisit austintgriffith/evm-audit-skills (MIT), LICENSE Austin Griffith; skill indeks lokal atas 20 sub-skill repo itu"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-defi-amm",
+    "nama": "evm-audit-defi-amm",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-defi-amm",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.68)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-defi-lending",
+    "nama": "evm-audit-defi-lending",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-defi-lending",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.69)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-defi-staking",
+    "nama": "evm-audit-defi-staking",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-defi-staking",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.65)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-dos",
+    "nama": "evm-audit-dos",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-dos",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.77)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-erc20",
+    "nama": "evm-audit-erc20",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-erc20",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.75)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-erc4337",
+    "nama": "evm-audit-erc4337",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-erc4337",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.68)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-erc4626",
+    "nama": "evm-audit-erc4626",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-erc4626",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.70)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-erc721",
+    "nama": "evm-audit-erc721",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-erc721",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.78)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-flashloans",
+    "nama": "evm-audit-flashloans",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-flashloans",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.76)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-general",
+    "nama": "evm-audit-general",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-general",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.72)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-governance",
+    "nama": "evm-audit-governance",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-governance",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.70)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-master",
+    "nama": "evm-audit-master",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-master",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-oracles",
+    "nama": "evm-audit-oracles",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-oracles",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.74)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-precision-math",
+    "nama": "evm-audit-precision-math",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-precision-math",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.72)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-proxies",
+    "nama": "evm-audit-proxies",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-proxies",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.67)"
+  },
+  {
+    "path": "skills/bug-bounty/evm-audit-signatures",
+    "nama": "evm-audit-signatures",
+    "sumber": "https://github.com/austintgriffith/evm-audit-skills/tree/main/evm-audit-signatures",
+    "bukti": "folder+nama skill ada di repo austintgriffith/evm-audit-skills; isi SKILL.md cocok (overlap teks 0.71)"
+  },
+  {
+    "path": "skills/bug-bounty/exploit-completion",
+    "nama": "exploit-completion",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/exploit-completion",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/external-call-safety",
+    "nama": "external-call-safety",
+    "sumber": "https://github.com/quillai-network/quillshield_skills/tree/main/plugins/external-call-safety/skills/external-call-safety",
+    "bukti": "folder+nama skill ada di repo quillai-network/quillshield_skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/finding-writer",
+    "nama": "finding-writer",
+    "sumber": "https://github.com/rifteo/skills/tree/main/finding-writer",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/fp-check",
+    "nama": "fp-check",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/fp-check/skills/fp-check",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.96); katalog_luar inventaris menunjuk repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/input-arithmetic-safety",
+    "nama": "input-arithmetic-safety",
+    "sumber": "https://github.com/quillai-network/quillshield_skills/tree/main/plugins/input-arithmetic-safety/skills/input-arithmetic-safety",
+    "bukti": "folder+nama skill ada di repo quillai-network/quillshield_skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/launch-curve-audit",
+    "nama": "launch-curve-audit",
+    "sumber": "https://github.com/setyamickala/bsc-contract-audit-skill/tree/main/skills/launch-curve-audit",
+    "bukti": "raw SKILL.md cocok nama+deskripsi; repo sama dgn bsc-contract-audit"
+  },
+  {
+    "path": "skills/bug-bounty/onchain-safety-rails",
+    "nama": "On-Chain Safety Rails",
+    "sumber": null,
+    "bukti": "kemungkinan bikinan sendiri: bundle Dossier, isi = aturan safety owner, search frasa persis tidak ketemu repo GitHub cocok"
+  },
+  {
+    "path": "skills/bug-bounty/onchain_amount_verification",
+    "nama": "onchain_amount_verification",
+    "sumber": null,
+    "bukti": "kemungkinan bikinan sendiri: bundle Dossier tanpa frontmatter, search judul persis tidak ketemu repo GitHub cocok"
+  },
+  {
+    "path": "skills/bug-bounty/oracle-flashloan-analysis",
+    "nama": "oracle-flashloan-analysis",
+    "sumber": "https://github.com/quillai-network/quillshield_skills",
+    "bukti": "SKILL.md identik persis dengan plugins/oracle-flashloan-analysis di repo ini (clone shallow, hash sama)"
+  },
+  {
+    "path": "skills/bug-bounty/pentest-report",
+    "nama": "pentest-report",
+    "sumber": "https://github.com/Rifteo/skills",
+    "bukti": "author Rifteo di frontmatter; SKILL.md identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/proxy-upgrade-safety",
+    "nama": "proxy-upgrade-safety",
+    "sumber": "https://github.com/quillai-network/quillshield_skills",
+    "bukti": "SKILL.md identik persis dengan plugins/proxy-upgrade-safety di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/quillshield-analysis",
+    "nama": "quillshield-analysis",
+    "sumber": "https://github.com/quillai-network/quillshield_skills",
+    "bukti": "metadata.source di SKILL.md lokal menunjuk repo ini; versi adaptasi/meta 10 plugin, bukan file asli repo"
+  },
+  {
+    "path": "skills/bug-bounty/recon-scope-triage",
+    "nama": "recon-scope-triage",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw SKILL.md skills/recon-scope-triage di repo ini cocok 99,9% nama+deskripsi+isi"
+  },
+  {
+    "path": "skills/bug-bounty/reentrancy-pattern-analysis",
+    "nama": "reentrancy-pattern-analysis",
+    "sumber": "https://github.com/quillai-network/quillshield_skills",
+    "bukti": "SKILL.md identik persis dengan plugins/reentrancy-pattern-analysis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/remediation-planner",
+    "nama": "remediation-planner",
+    "sumber": "https://github.com/Rifteo/skills",
+    "bukti": "author Rifteo; SKILL.md identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/report-writing",
+    "nama": "report-writing",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw SKILL.md skills/report-writing di repo ini cocok 99,9%"
+  },
+  {
+    "path": "skills/bug-bounty/risk-assessor",
+    "nama": "risk-assessor",
+    "sumber": "https://github.com/Rifteo/skills",
+    "bukti": "SKILL.md identik persis di repo ini (daftar skill Rifteo)"
+  },
+  {
+    "path": "skills/bug-bounty/semantic-guard-analysis",
+    "nama": "semantic-guard-analysis",
+    "sumber": "https://github.com/quillai-network/quillshield_skills",
+    "bukti": "SKILL.md identik persis dengan plugins/semantic-guard-analysis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/sharp-edges",
+    "nama": "sharp-edges",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "katalog_luar menunjuk repo ini; SKILL.md plugins/sharp-edges cocok 99,3% (beda versi kecil)"
+  },
+  {
+    "path": "skills/bug-bounty/signature-replay-analysis",
+    "nama": "signature-replay-analysis",
+    "sumber": "https://github.com/quillai-network/quillshield_skills",
+    "bukti": "SKILL.md identik persis dengan plugins/signature-replay-analysis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/solana-auditor",
+    "nama": "auditor-skill",
+    "sumber": "https://github.com/solanabr/auditor-skill",
+    "bukti": "urls_dalam memuat repo ini; SKILL.md root identik persis, name auditor-skill cocok"
+  },
+  {
+    "path": "skills/bug-bounty/solana-vulnerability-scanner",
+    "nama": "solana-vulnerability-scanner",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "SKILL.md identik persis di plugins/building-secure-contracts/skills/solana-vulnerability-scanner"
+  },
+  {
+    "path": "skills/bug-bounty/solidity-security-audit",
+    "nama": "solidity-security-audit",
+    "sumber": "https://github.com/mariano-aguero/solidity-security-audit-skill",
+    "bukti": "raw SKILL.md root repo ini cocok 98,9% nama+deskripsi persis"
+  },
+  {
+    "path": "skills/bug-bounty/solodit-api-skill",
+    "nama": "solodit",
+    "sumber": "https://github.com/bowtiedswan/solodit-api-skill",
+    "bukti": "SKILL.md root identik persis, name solodit + deskripsi 50,000+ cocok"
+  },
+  {
+    "path": "skills/bug-bounty/state-invariant-detection",
+    "nama": "state-invariant-detection",
+    "sumber": "https://github.com/quillai-network/quillshield_skills",
+    "bukti": "SKILL.md identik persis dengan plugins/state-invariant-detection di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/token-integration-analyzer",
+    "nama": "token-integration-analyzer",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "katalog_luar menunjuk repo ini; SKILL.md identik persis di plugins/building-secure-contracts"
+  },
+  {
+    "path": "skills/bug-bounty/triaging-and-deduping-findings",
+    "nama": "triaging-and-deduping-findings",
+    "sumber": "https://github.com/nuroctane/nur-cli",
+    "bukti": "raw skills/security/SCA/triaging-and-deduping-findings/SKILL.md identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/variant-analysis",
+    "nama": "variant-analysis",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "SKILL.md identik persis di plugins/variant-analysis; katalog_luar briiirussell isinya beda, bukan sumber salinan ini"
+  },
+  {
+    "path": "skills/bug-bounty/vuln-diagnose",
+    "nama": "vuln-diagnose",
+    "sumber": "https://github.com/Rifteo/skills",
+    "bukti": "author Rifteo; SKILL.md identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/vuln-research",
+    "nama": "vuln-research",
+    "sumber": "https://github.com/aeondave/malskill",
+    "bukti": "author AeonDave; SKILL.md knowledge-offensive/vuln-research cocok 97,7%"
+  },
+  {
+    "path": "skills/bug-bounty/vulnerability-triage-brocards",
+    "nama": "vulnerability-triage-brocards",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "SKILL.md identik persis di plugins/vulnerability-triage-brocards di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/web3-grep-arsenal",
+    "nama": "web3-grep-arsenal",
+    "sumber": "https://github.com/shuvonsec/web3-bug-bounty-hunting-ai-skills",
+    "bukti": "SKILL.md web3-grep-arsenal di repo ini cocok 97,7% nama+deskripsi+isi"
+  },
+  {
+    "path": "skills/bug-bounty/web3-poc-foundry",
+    "nama": "web3-poc-foundry",
+    "sumber": "https://github.com/shuvonsec/web3-bug-bounty-hunting-ai-skills",
+    "bukti": "SKILL.md web3-poc-foundry di repo ini cocok 98,2%"
+  },
+  {
+    "path": "skills/bug-bounty/web3-testing",
+    "nama": "web3-testing",
+    "sumber": "https://github.com/kaynetik/skills",
+    "bukti": "raw web3-testing/SKILL.md identik persis, deskripsi Foundry/Hardhat 3 cocok"
+  },
+  {
+    "path": "skills/bug-bounty/web3-triage-report",
+    "nama": "web3-triage-report",
+    "sumber": "https://github.com/shuvonsec/web3-bug-bounty-hunting-ai-skills",
+    "bukti": "SKILL.md web3-triage-report identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/401-403-bypass-techniques",
+    "nama": "401-403-bypass-techniques",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/recon/401-403-bypass",
+    "bukti": "raw SKILL.md uphiago/recon-skills recon/401-403-bypass identik frontmatter+isi lokal"
+  },
+  {
+    "path": "skills/bug-bounty/algorand-vulnerability-scanner",
+    "nama": "algorand-vulnerability-scanner",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts/skills/algorand-vulnerability-scanner",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/android-pentesting-tricks",
+    "nama": "android-pentesting-tricks",
+    "sumber": "https://github.com/yaklang/hack-skills/tree/main/skills/android-pentesting-tricks",
+    "bukti": "folder+nama skill ada di repo yaklang/hack-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/api-fuzzing-bug-bounty",
+    "nama": "api-fuzzing-bug-bounty",
+    "sumber": "https://github.com/zebbern/claude-code-guide/tree/main/skills/api-fuzzing-bug-bounty",
+    "bukti": "raw SKILL.md cocok nama+author zebbern"
+  },
+  {
+    "path": "skills/bug-bounty/api-noauth-hunt",
+    "nama": "api-noauth-hunt",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/recon/api-noauth-hunt",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/apk-redteam-pipeline",
+    "nama": "apk-redteam-pipeline",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/apk-redteam-pipeline",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/attack-surface",
+    "nama": "attack-surface",
+    "sumber": "https://github.com/rifteo/skills/tree/main/attack-surface",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.94)"
+  },
+  {
+    "path": "skills/bug-bounty/auditing-cross-chain-bridge-and-message-trust",
+    "nama": "auditing-cross-chain-bridge-and-message-trust",
+    "sumber": "https://github.com/UnboundCompute/security-agent-skills/tree/main/skills/auditing-cross-chain-bridge-and-message-trust",
+    "bukti": "folder+nama skill ada di repo UnboundCompute/security-agent-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/auditing-electron-ipc-trust",
+    "nama": "auditing-electron-ipc-trust",
+    "sumber": "https://github.com/UnboundCompute/security-agent-skills/tree/main/skills/auditing-electron-ipc-trust",
+    "bukti": "folder+nama skill ada di repo UnboundCompute/security-agent-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/auditing-ota-and-firmware-update-channel-trust",
+    "nama": "auditing-ota-and-firmware-update-channel-trust",
+    "sumber": "https://github.com/UnboundCompute/security-agent-skills/tree/main/skills/auditing-ota-and-firmware-update-channel-trust",
+    "bukti": "folder+nama skill ada di repo UnboundCompute/security-agent-skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/auditing-secure-boot-and-firmware-signing",
+    "nama": "auditing-secure-boot-and-firmware-signing",
+    "sumber": "https://github.com/UnboundCompute/security-agent-skills/tree/main/skills/auditing-secure-boot-and-firmware-signing",
+    "bukti": "folder+nama skill ada di repo UnboundCompute/security-agent-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/auditing-windows-named-pipe-and-rpc-exposure",
+    "nama": "auditing-windows-named-pipe-and-rpc-exposure",
+    "sumber": "https://github.com/UnboundCompute/security-agent-skills/tree/main/skills/auditing-windows-named-pipe-and-rpc-exposure",
+    "bukti": "folder+nama skill ada di repo UnboundCompute/security-agent-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/aws-cloud-pentesting",
+    "nama": "aws-cloud-pentesting",
+    "sumber": "https://github.com/xalgorix/xalgorix/tree/main/internal/tools/skills/data/cloud-security/aws-cloud-pentesting",
+    "bukti": "folder+nama skill ada di repo xalgorix/xalgorix; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/azure-entra-cloud-pentesting",
+    "nama": "azure-entra-cloud-pentesting",
+    "sumber": "https://github.com/xalgorix/xalgorix/tree/main/internal/tools/skills/data/cloud-security/azure-entra-cloud-pentesting",
+    "bukti": "folder+nama skill ada di repo xalgorix/xalgorix; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/bb-electron-audit",
+    "nama": "bb-electron-audit",
+    "sumber": null,
+    "bukti": "kemungkinan bikinan sendiri — prosedur bb-* tim (rujuk bb-version-cve-precheck/bb-surface-mapping), tidak ketemu di GitHub"
+  },
+  {
+    "path": "skills/bug-bounty/bb-firmware-audit",
+    "nama": "bb-firmware-audit",
+    "sumber": null,
+    "bukti": "kemungkinan bikinan sendiri — prosedur bb-* tim (rujuk bb-version-cve-precheck), tidak ketemu di GitHub"
+  },
+  {
+    "path": "skills/bug-bounty/bb-methodology",
+    "nama": "bb-methodology",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/bb-methodology",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/bug-bounty",
+    "nama": "bug-bounty",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/bug-bounty",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 1.00); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/bug-bounty-recon-pipeline",
+    "nama": "bug-bounty-recon-pipeline",
+    "sumber": "https://github.com/securityskills/skills/tree/main/bug-bounty/bug-bounty-recon-pipeline",
+    "bukti": "folder+nama skill ada di repo securityskills/skills; isi SKILL.md cocok (overlap teks 0.93)"
+  },
+  {
+    "path": "skills/bug-bounty/CacheDeception",
+    "nama": "CacheDeception",
+    "sumber": "https://github.com/Monesgoda/AgntX-Hunter/tree/main/pentest/intelligence_source/playbooks/02-Web-Application-Security/CacheDeception",
+    "bukti": "folder CacheDeception ada di repo; deskripsi+author xssdoctor cocok"
+  },
+  {
+    "path": "skills/bug-bounty/cairo-vulnerability-scanner",
+    "nama": "cairo-vulnerability-scanner",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts/skills/cairo-vulnerability-scanner",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/clickjacking-hunter",
+    "nama": "clickjacking-hunter",
+    "sumber": "https://github.com/rifteo/skills/tree/main/clickjacking-hunter",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/cloud-audit",
+    "nama": "cloud-audit",
+    "sumber": "https://github.com/briiirussell/cybersecurity-skills/tree/main/skills/cloud-audit",
+    "bukti": "raw SKILL.md cocok nama+deskripsi persis"
+  },
+  {
+    "path": "skills/bug-bounty/cloud-iam-deep",
+    "nama": "cloud-iam-deep",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/cloud-iam-deep",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/cloud-metadata-workload-identity",
+    "nama": "cloud-metadata-workload-identity",
+    "sumber": "https://github.com/xalgorix/xalgorix/tree/main/internal/tools/skills/data/cloud-security/cloud-metadata-workload-identity",
+    "bukti": "folder+nama skill ada di repo xalgorix/xalgorix; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/cloud-storage-exposure-testing",
+    "nama": "cloud-storage-exposure-testing",
+    "sumber": "https://github.com/xalgorix/xalgorix/tree/main/internal/tools/skills/data/cloud-security/cloud-storage-exposure-testing",
+    "bukti": "folder+nama skill ada di repo xalgorix/xalgorix; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/cors-chain-automation",
+    "nama": "cors-chain-automation",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/cors-chain-automation",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/cosmos-vulnerability-scanner",
+    "nama": "cosmos-vulnerability-scanner",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts/skills/cosmos-vulnerability-scanner",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.98); katalog_luar inventaris menunjuk repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/cross-attack-chains",
+    "nama": "cross-attack-chains",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/chains/cross-attack-chains",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/cross-chain-bridge-audit",
+    "nama": "cross-chain-bridge-audit",
+    "sumber": "https://github.com/mtarcure/claude-vibe-squad/tree/main/.agents/skills/cross-chain-bridge-audit",
+    "bukti": "raw SKILL.md cocok nama+deskripsi persis"
+  },
+  {
+    "path": "skills/bug-bounty/defi-attack-patterns",
+    "nama": "defi-attack-patterns",
+    "sumber": "https://github.com/yaklang/hack-skills/tree/main/skills/defi-attack-patterns",
+    "bukti": "folder+nama skill ada di repo yaklang/hack-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/defi-expert",
+    "nama": "defi-expert",
+    "sumber": null,
+    "bukti": "tidak ketemu — deskripsi v3.0.0 lokal tidak cocok defi-expert publik (aiskillstore/barissozen beda isi)"
+  },
+  {
+    "path": "skills/bug-bounty/docker-privesc",
+    "nama": "docker-privesc",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/infra/docker-privesc",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/economist-attack",
+    "nama": "economist-attack",
+    "sumber": "https://github.com/rifteo/skills/tree/main/economist-attack",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/enterprise-vpn-attack",
+    "nama": "enterprise-vpn-attack",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/enterprise-vpn-attack",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/exploit-investigator",
+    "nama": "exploit-investigator",
+    "sumber": "https://github.com/DarkNavySecurity/web3-skills/tree/main/exploit-investigator",
+    "bukti": "raw SKILL.md cocok nama+deskripsi"
+  },
+  {
+    "path": "skills/bug-bounty/firebase-apk-scanner",
+    "nama": "firebase-apk-scanner",
+    "sumber": "https://github.com/trailofbits/skills/tree/main/plugins/firebase-apk-scanner/skills/firebase-apk-scanner",
+    "bukti": "folder+nama skill ada di repo trailofbits/skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/firmware-analyst",
+    "nama": "firmware-analyst",
+    "sumber": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/firmware-analyst",
+    "bukti": "raw SKILL.md cocok nama+deskripsi+source community/date_added"
+  },
+  {
+    "path": "skills/bug-bounty/firmware-pentest",
+    "nama": "firmware-pentest",
+    "sumber": "https://github.com/zhaoxuya520/reverse-skill/tree/main/skills/firmware-pentest",
+    "bukti": "frontmatter source: eksplisit zhaoxuya520/reverse-skill; folder skills/firmware-pentest ada"
+  },
+  {
+    "path": "skills/bug-bounty/gcp-cloud-pentesting",
+    "nama": "gcp-cloud-pentesting",
+    "sumber": "https://github.com/xalgorix/xalgorix/tree/main/internal/tools/skills/data/cloud-security/gcp-cloud-pentesting",
+    "bukti": "folder+nama skill ada di repo xalgorix/xalgorix; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/github-secret-hunting",
+    "nama": "github-secret-hunting",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/recon/github-secret-hunting",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/google-dorks-catalog",
+    "nama": "google-dorks-catalog",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/meta/google-dorks-catalog",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.95)"
+  },
+  {
+    "path": "skills/bug-bounty/graphql-raider",
+    "nama": "graphql-raider",
+    "sumber": "https://github.com/rifteo/skills/tree/main/graphql-raider",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.99)"
+  },
+  {
+    "path": "skills/bug-bounty/high-severity-hunter",
+    "nama": "high-severity-hunter",
+    "sumber": "https://github.com/rifteo/skills/tree/main/high-severity-hunter",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hpp-hunter",
+    "nama": "hpp-hunter",
+    "sumber": "https://github.com/rifteo/skills/tree/main/hpp-hunter",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-api-misconfig",
+    "nama": "hunt-api-misconfig",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-api-misconfig",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-aspnet",
+    "nama": "hunt-aspnet",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-aspnet",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-ato",
+    "nama": "hunt-ato",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-ato",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-auth-bypass",
+    "nama": "hunt-auth-bypass",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-auth-bypass",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-brute-force",
+    "nama": "hunt-brute-force",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-brute-force",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-business-logic",
+    "nama": "hunt-business-logic",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-business-logic",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-cache-poison",
+    "nama": "hunt-cache-poison",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-cache-poison",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-captcha-bypass",
+    "nama": "hunt-captcha-bypass",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-captcha-bypass",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-cicd",
+    "nama": "hunt-cicd",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-cicd",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-cloud-misconfig",
+    "nama": "hunt-cloud-misconfig",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-cloud-misconfig",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-cors",
+    "nama": "hunt-cors",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-cors",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-csrf",
+    "nama": "hunt-csrf",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-csrf",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-deserialization",
+    "nama": "hunt-deserialization",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-deserialization",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.96); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-dom",
+    "nama": "hunt-dom",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-dom",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-file-upload",
+    "nama": "hunt-file-upload",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-file-upload",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.96); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-fintech-graphql",
+    "nama": "hunt-fintech-graphql",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-fintech-graphql",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-firebase",
+    "nama": "hunt-firebase",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-firebase",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-forgot-password",
+    "nama": "hunt-forgot-password",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-forgot-password",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-graphql",
+    "nama": "hunt-graphql",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-graphql",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-grpc",
+    "nama": "hunt-grpc",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-grpc",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-host-header",
+    "nama": "hunt-host-header",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-host-header",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-html-injection",
+    "nama": "hunt-html-injection",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-html-injection",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-http-smuggling",
+    "nama": "hunt-http-smuggling",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-http-smuggling",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.97); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-idor",
+    "nama": "hunt-idor",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-idor",
+    "bukti": "folder+nama+deskripsi+frontmatter (sources/report_count, tanpa version) cocok gaya asli elementalsouls/Claude-BugHunter; salinan adaptasi juga ada di uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-information-disclosure",
+    "nama": "hunt-information-disclosure",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-information-disclosure",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-jwt-crypto",
+    "nama": "hunt-jwt-crypto",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-jwt-crypto",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-k8s",
+    "nama": "hunt-k8s",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-k8s",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-laravel",
+    "nama": "hunt-laravel",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-laravel",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-ldap",
+    "nama": "hunt-ldap",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-ldap",
+    "bukti": "folder+nama+deskripsi+frontmatter (sources/report_count, tanpa version) cocok gaya asli elementalsouls/Claude-BugHunter; salinan adaptasi juga ada di uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-lfi",
+    "nama": "hunt-lfi",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-lfi",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-llm-ai",
+    "nama": "hunt-llm-ai",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-llm-ai",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-mass-assignment",
+    "nama": "hunt-mass-assignment",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-mass-assignment",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-metrics-exposure",
+    "nama": "hunt-metrics-exposure",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-metrics-exposure",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.95)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-mfa-bypass",
+    "nama": "hunt-mfa-bypass",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-mfa-bypass",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.97); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-misc",
+    "nama": "hunt-misc",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-misc",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-nestjs",
+    "nama": "hunt-nestjs",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-nestjs",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-nextjs",
+    "nama": "hunt-nextjs",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-nextjs",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.97); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-nodejs",
+    "nama": "hunt-nodejs",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-nodejs",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.95)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-nosqli",
+    "nama": "hunt-nosqli",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-nosqli",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.95); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-ntlm-info",
+    "nama": "hunt-ntlm-info",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-ntlm-info",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-oauth",
+    "nama": "hunt-oauth",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-oauth",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-open-redirect",
+    "nama": "hunt-open-redirect",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-open-redirect",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.95); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-prototype-pollution",
+    "nama": "hunt-prototype-pollution",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-prototype-pollution",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-race-condition",
+    "nama": "hunt-race-condition",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-race-condition",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-rag-vector",
+    "nama": "hunt-rag-vector",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-rag-vector",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-rce",
+    "nama": "hunt-rce",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-rce",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-saml",
+    "nama": "hunt-saml",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-saml",
+    "bukti": "folder+nama+deskripsi+frontmatter (sources/report_count, tanpa version) cocok gaya asli elementalsouls/Claude-BugHunter; salinan adaptasi juga ada di uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-schema-enumeration",
+    "nama": "hunt-schema-enumeration",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-schema-enumeration",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-session",
+    "nama": "hunt-session",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-session",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-shadow-api",
+    "nama": "hunt-shadow-api",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-shadow-api",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-source-leak",
+    "nama": "hunt-source-leak",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-source-leak",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.97); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-spa-api",
+    "nama": "hunt-spa-api",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-spa-api",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-springboot",
+    "nama": "hunt-springboot",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-springboot",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.97); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-sqli",
+    "nama": "hunt-sqli",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-sqli",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-ssrf",
+    "nama": "hunt-ssrf",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-ssrf",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-ssti",
+    "nama": "hunt-ssti",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-ssti",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.97); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-subdomain",
+    "nama": "hunt-subdomain",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-subdomain",
+    "bukti": "folder+nama+deskripsi+frontmatter (sources/report_count, tanpa version) cocok gaya asli elementalsouls/Claude-BugHunter; salinan adaptasi juga ada di uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-supabase",
+    "nama": "hunt-supabase",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-supabase",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-tls-network",
+    "nama": "hunt-tls-network",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-tls-network",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-websocket",
+    "nama": "hunt-websocket",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-websocket",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-wordpress",
+    "nama": "hunt-wordpress",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-wordpress",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-write-gap",
+    "nama": "hunt-write-gap",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/hunt-write-gap",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.96)"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-xss",
+    "nama": "hunt-xss",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-xss",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunt-xxe",
+    "nama": "hunt-xxe",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-xxe",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/hunting-firmware-secrets-and-debug-interfaces",
+    "nama": "hunting-firmware-secrets-and-debug-interfaces",
+    "sumber": "https://github.com/UnboundCompute/security-agent-skills/tree/main/skills/hunting-firmware-secrets-and-debug-interfaces",
+    "bukti": "folder+nama skill ada di repo UnboundCompute/security-agent-skills; isi SKILL.md cocok (overlap teks 0.97)"
+  },
+  {
+    "path": "skills/bug-bounty/hunting-windows-dll-hijacking-and-search-order",
+    "nama": "hunting-windows-dll-hijacking-and-search-order",
+    "sumber": "https://github.com/UnboundCompute/security-agent-skills/tree/main/skills/hunting-windows-dll-hijacking-and-search-order",
+    "bukti": "folder+nama skill ada di repo UnboundCompute/security-agent-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/ios-pentesting-tricks",
+    "nama": "ios-pentesting-tricks",
+    "sumber": "https://github.com/yaklang/hack-skills/tree/main/skills/ios-pentesting-tricks",
+    "bukti": "folder+nama skill ada di repo yaklang/hack-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/ios-redteam-pipeline",
+    "nama": "ios-redteam-pipeline",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/ios-redteam-pipeline",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99)"
+  },
+  {
+    "path": "skills/bug-bounty/js-analyzer",
+    "nama": "js-analyzer",
+    "sumber": "https://github.com/rifteo/skills/tree/main/js-analyzer",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.99)"
+  },
+  {
+    "path": "skills/bug-bounty/jwt-cracker",
+    "nama": "jwt-cracker",
+    "sumber": "https://github.com/rifteo/skills/tree/main/jwt-cracker",
+    "bukti": "folder+nama skill ada di repo rifteo/skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/llm-prompt-injection",
+    "nama": "llm-prompt-injection",
+    "sumber": "https://github.com/uphiago/recon-skills/tree/main/redteam/llm-prompt-injection",
+    "bukti": "folder+nama skill ada di repo uphiago/recon-skills; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: yaklang/hack-skills"
+  },
+  {
+    "path": "skills/bug-bounty/meme-coin-audit",
+    "nama": "meme-coin-audit",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/meme-coin-audit",
+    "bukti": "folder+nama skill ada di repo elementalsouls/Claude-BugHunter; isi SKILL.md cocok (overlap teks 0.99); kandidat lain: uphiago/recon-skills"
+  },
+  {
+    "path": "skills/bug-bounty/mobile-pentest",
+    "nama": "mobile-pentest",
+    "sumber": "https://github.com/shuvonsec/claude-bug-bounty/tree/main/skills/mobile-pentest",
+    "bukti": "deskripsi cocok persis versi lokal (tanpa hybrid shortcuts); repo shuvonsec/claude-bug-bounty"
+  },
+  {
+    "path": "skills/bug-bounty/mobile-ssl-pinning-bypass",
+    "nama": "mobile-ssl-pinning-bypass",
+    "sumber": "https://github.com/yaklang/hack-skills/tree/main/skills/mobile-ssl-pinning-bypass",
+    "bukti": "folder+nama skill ada di repo yaklang/hack-skills; isi SKILL.md cocok (overlap teks 0.98)"
+  },
+  {
+    "path": "skills/bug-bounty/move-audit",
+    "nama": "move-audit",
+    "sumber": "https://github.com/MrG6OOT/claude-HunterSkills/tree/main/skills/move-audit",
+    "bukti": "raw SKILL.md cocok nama+deskripsi+references/checklist.md+poc-move.md"
+  },
+  {
+    "path": "skills/bug-bounty/offensive-mobile",
+    "nama": "offensive-mobile",
+    "sumber": "https://github.com/SnailSploit/Claude-Red",
+    "bukti": "SKILL.md Skills/mobile/offensive-mobile identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/offensive-osint",
+    "nama": "offensive-osint",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw skills/offensive-osint identik persis; salinan uphiago/recon-skills hanya cocok 91,1%"
+  },
+  {
+    "path": "skills/bug-bounty/origin-ip-discovery",
+    "nama": "origin-ip-discovery",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md recon/origin-ip-discovery identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/osint-methodology",
+    "nama": "osint-methodology",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw skills/osint-methodology cocok 93,3% (versi beda), lebih cocok dari salinan uphiago 91,2%; nama+deskripsi+version 2.3 sama"
+  },
+  {
+    "path": "skills/bug-bounty/otp-bruteforce-testing",
+    "nama": "otp-bruteforce-testing",
+    "sumber": "https://github.com/Security-Talent/bugskill-ai",
+    "bukti": "raw Personal-Claude-Code-Agent-Skills/otp-bruteforce-testing/SKILL.md identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/regression-hunting",
+    "nama": "regression-hunting",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw skills/regression-hunting/SKILL.md identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/scope-grill",
+    "nama": "scope-grill",
+    "sumber": "https://github.com/Rifteo/skills",
+    "bukti": "author Rifteo; SKILL.md identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/secrets-in-git-history",
+    "nama": "secrets-in-git-history",
+    "sumber": "https://github.com/UseOSINT/Skills",
+    "bukti": "deskripsi lokal menyebut useosint.com/skills/secrets-in-git-history; SKILL.md skills/secrets-in-git-history cocok 97,9%"
+  },
+  {
+    "path": "skills/bug-bounty/security-arsenal",
+    "nama": "security-arsenal",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw skills/security-arsenal cocok 99,9%"
+  },
+  {
+    "path": "skills/bug-bounty/security-bounty-hunter",
+    "nama": "security-bounty-hunter",
+    "sumber": "https://github.com/affaan-m/ECC",
+    "bukti": "metadata origin ECC direct-port; raw skills/security-bounty-hunter/SKILL.md identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/serverless-cloud-security",
+    "nama": "serverless-cloud-security",
+    "sumber": "https://github.com/xalgorix/xalgorix",
+    "bukti": "raw internal/tools/skills/data/cloud-security/serverless-cloud-security/SKILL.md identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/solana-audit",
+    "nama": "solana-audit",
+    "sumber": "https://github.com/beriktassuly/solana-audit-skill",
+    "bukti": "raw skill/SKILL.md identik persis, deskripsi report-backed cocok"
+  },
+  {
+    "path": "skills/bug-bounty/solana-auditor-nmcarv",
+    "nama": "solana-auditor",
+    "sumber": "https://github.com/NMCarv/solana-auditor",
+    "bukti": "SKILL.md root identik persis, name solana-auditor cocok"
+  },
+  {
+    "path": "skills/bug-bounty/solana-auditor-pashov",
+    "nama": "solana-auditor",
+    "sumber": "https://github.com/humblefool13/pashov-skills-solana",
+    "bukti": "SKILL.md skills/solana-auditor identik persis; adaptasi Solana dari pashov/skills (disebut di isi), bukan repo pashov sendiri"
+  },
+  {
+    "path": "skills/bug-bounty/solana-fuzz",
+    "nama": "solana-fuzz",
+    "sumber": "https://github.com/humblefool13/pashov-skills-solana",
+    "bukti": "SKILL.md skills/solana-fuzz identik persis; adaptasi fizz pashov/skills"
+  },
+  {
+    "path": "skills/bug-bounty/solana-xray",
+    "nama": "solana-xray",
+    "sumber": "https://github.com/humblefool13/pashov-skills-solana",
+    "bukti": "SKILL.md skills/solana-xray identik persis; adaptasi x-ray pashov/skills"
+  },
+  {
+    "path": "skills/bug-bounty/solidity-audit",
+    "nama": "solidity-audit",
+    "sumber": "https://github.com/0xharbs/agent-setup",
+    "bukti": "SKILL.md claude/skills/domain/solidity-audit identik persis, deskripsi 104 patterns cocok"
+  },
+  {
+    "path": "skills/bug-bounty/source-leak-hunt",
+    "nama": "source-leak-hunt",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md recon/source-leak-hunt identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/ssti-hunter",
+    "nama": "ssti-hunter",
+    "sumber": "https://github.com/Rifteo/skills",
+    "bukti": "author Rifteo; SKILL.md identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/staging-subdomain-hunt",
+    "nama": "staging-subdomain-hunt",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md recon/staging-subdomain-hunt identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/subdomain-enumeration",
+    "nama": "subdomain-enumeration",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md recon/subdomain-enumeration identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/substrate-vulnerability-scanner",
+    "nama": "substrate-vulnerability-scanner",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "SKILL.md identik persis di plugins/building-secure-contracts/skills/substrate-vulnerability-scanner"
+  },
+  {
+    "path": "skills/bug-bounty/supply-chain-attack-recon",
+    "nama": "supply-chain-attack-recon",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw skills/supply-chain-attack-recon identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/supply-chain-risk-auditor",
+    "nama": "supply-chain-risk-auditor",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "katalog_luar menunjuk repo ini; SKILL.md identik persis di plugins/supply-chain-risk-auditor"
+  },
+  {
+    "path": "skills/bug-bounty/ton-vulnerability-scanner",
+    "nama": "ton-vulnerability-scanner",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "SKILL.md identik persis di plugins/building-secure-contracts/skills/ton-vulnerability-scanner"
+  },
+  {
+    "path": "skills/bug-bounty/url-parser-confusion-testing",
+    "nama": "url-parser-confusion-testing",
+    "sumber": "https://github.com/Security-Talent/bugskill-ai",
+    "bukti": "raw Personal-Claude-Code-Agent-Skills/url-parser-confusion-testing/SKILL.md identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/vhost-enumeration",
+    "nama": "vhost-enumeration",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md recon/vhost-enumeration identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/viper-electron-tauri-desktop",
+    "nama": "viper-electron-tauri-desktop",
+    "sumber": "https://github.com/zahidoverflow/viperclaw",
+    "bukti": "isi menyebut ViperClaw Skill 56; SKILL.md skills/viper-electron-tauri-desktop identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/visual-recon",
+    "nama": "visual-recon",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md recon/visual-recon identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/vmware-vcenter-attack",
+    "nama": "vmware-vcenter-attack",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw skills/vmware-vcenter-attack identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/web2-recon",
+    "nama": "web2-recon",
+    "sumber": "https://github.com/elementalsouls/Claude-BugHunter",
+    "bukti": "raw skills/web2-recon identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/web3-bug-classes",
+    "nama": "web3-bug-classes",
+    "sumber": "https://github.com/shuvonsec/web3-bug-bounty-hunting-ai-skills",
+    "bukti": "SKILL.md web3-bug-classes identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/web3-case-study-role-misconfig",
+    "nama": "web3-case-study-role-misconfig",
+    "sumber": "https://github.com/shuvonsec/web3-bug-bounty-hunting-ai-skills",
+    "bukti": "SKILL.md web3-case-study-role-misconfig identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/web3-hunt-zksync-era",
+    "nama": "web3-hunt-zksync-era",
+    "sumber": "https://github.com/shuvonsec/web3-bug-bounty-hunting-ai-skills",
+    "bukti": "SKILL.md web3-hunt-zksync-era identik persis di repo ini"
+  },
+  {
+    "path": "skills/bug-bounty/wordpress-cors-xmlrpc-rce-chain",
+    "nama": "wordpress-cors-xmlrpc-rce-chain",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md redteam/wordpress-cors-xmlrpc-rce-chain cocok 99,8%"
+  },
+  {
+    "path": "skills/bug-bounty/wordpress-full-compromise",
+    "nama": "wordpress-full-compromise",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md chains/wordpress-full-compromise cocok 99,5%"
+  },
+  {
+    "path": "skills/bug-bounty/wordpress-plugin-hunt",
+    "nama": "wordpress-plugin-hunt",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md recon/wordpress-plugin-hunt identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/wp-plugin-cve-hunt",
+    "nama": "wp-plugin-cve-hunt",
+    "sumber": "https://github.com/uphiago/recon-skills",
+    "bukti": "SKILL.md redteam/wp-plugin-cve-hunt identik persis"
+  },
+  {
+    "path": "skills/bug-bounty/yara-authoring",
+    "nama": "yara-rule-authoring",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "SKILL.md identik persis di plugins/yara-authoring/skills/yara-rule-authoring, name yara-rule-authoring cocok"
+  },
+  {
+    "path": "skills/bug-bounty/ghidra-headless",
+    "nama": "ghidra-headless",
+    "sumber": "https://github.com/trailofbits/skills-curated/tree/main/plugins/ghidra-headless/skills/ghidra-headless",
+    "bukti": "raw SKILL.md cocok nama+deskripsi persis"
+  },
+  {
+    "path": "skills/bug-bounty/nuclei-template-writer",
+    "nama": "nuclei-template-writer",
+    "sumber": "https://github.com/Rifteo/skills",
+    "bukti": "author Rifteo; SKILL.md identik persis di repo ini"
+  },
+  {
+    "path": "skills/naskah/addictive-writing",
+    "nama": "addictive-writing",
+    "sumber": "https://github.com/MarcoWorms/addictive-writing",
+    "bukti": "Search: repo MarcoWorms/addictive-writing, deskripsi earned attention cocok; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/naskah/cc-stop-slop",
+    "nama": "cc-stop-slop",
+    "sumber": "https://github.com/hardikpandya/stop-slop",
+    "bukti": "Isi lokal = stop-slop Hardik Pandya (references/phrases+structures, aturan sama); repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/chapter-writing",
+    "nama": "chapter-writing",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/character-management",
+    "nama": "character-management",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/chekhov-dramaturgy",
+    "nama": "chekhov-dramaturgy",
+    "sumber": "https://github.com/jtydhr88/screenwriting-skills",
+    "bukti": "SKILL.md/skill.yaml lokal menyebut diterjemahkan dari jtydhr88/screenwriting-skills; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/comedy-writer",
+    "nama": "comedy-writer",
+    "sumber": "https://github.com/l8ntlabs/agent-skills",
+    "bukti": "SKILL.md lokal: Sumber l8ntlabs/agent-skills commit 5b2b21b; ls-remote HEAD sama 5b2b21b"
+  },
+  {
+    "path": "skills/naskah/comedy-writing",
+    "nama": "comedy-writing",
+    "sumber": "https://github.com/novincode/creator-skills",
+    "bukti": "Search GitHub: creator-skills/skills/comedy-writing deskripsi+versi 0.1.0 cocok persis lokal"
+  },
+  {
+    "path": "skills/naskah/cw-hitchcock",
+    "nama": "cw-hitchcock",
+    "sumber": "https://github.com/EveryInc/compound-writing",
+    "bukti": "Search: npx skills add everyinc/compound-writing --skill cw-hitchcock, isi cocok; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/naskah/dialogue",
+    "nama": "dialogue",
+    "sumber": "https://github.com/jwynia/agent-skills",
+    "bukti": "urls_dalam + frontmatter upstream jwynia/agent-skills skills/creative/fiction/character/dialogue"
+  },
+  {
+    "path": "skills/naskah/discovery-drafting",
+    "nama": "discovery-drafting",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/editorial-review",
+    "nama": "editorial-review",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/film-script-supervisor",
+    "nama": "film-script-supervisor",
+    "sumber": "https://github.com/changhochien/film-production-team-skills",
+    "bukti": "urls_dalam SKILL.md lokal; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/folklore-generator",
+    "nama": "folklore-generator",
+    "sumber": "https://github.com/sandervw/claude-fiction-kit",
+    "bukti": "SKILL.md lokal: Sumber hulu sandervw/claude-fiction-kit via skills.sh; catatan lokal repo 404/tidak bisa clone, ls-remote kini juga kosong"
+  },
+  {
+    "path": "skills/naskah/generate-creative-ideas",
+    "nama": "generate-creative-ideas",
+    "sumber": "https://github.com/thepexcel/agent-skills",
+    "bukti": "SKILL.md lokal: Sumber hulu thepexcel/agent-skills MIT; ls-remote kini kosong (repo mungkin hilang/privat)"
+  },
+  {
+    "path": "skills/naskah/genre-craft",
+    "nama": "genre-craft",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/idea-generation",
+    "nama": "idea-generation",
+    "sumber": "https://github.com/thecraighewitt/skills",
+    "bukti": "SKILL.md lokal: Sumber hulu thecraighewitt/skills youtube/idea-generation; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/indonesia-eyd-writing-skill",
+    "nama": "indonesia-eyd-writing-skill",
+    "sumber": "https://github.com/fathurwithyou/indonesia-eyd-writing-skill",
+    "bukti": "urls_dalam SKILL.md lokal; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/joke-engineering",
+    "nama": "joke-engineering",
+    "sumber": "https://github.com/jwynia/agent-skills",
+    "bukti": "urls_dalam + frontmatter upstream jwynia/agent-skills skills/creative/humor/joke-engineering"
+  },
+  {
+    "path": "skills/naskah/line-editing",
+    "nama": "line-editing",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/mystery-payoff-and-fairness-judge",
+    "nama": "mystery-payoff-and-fairness-judge",
+    "sumber": null,
+    "bukti": "SKILL.md menyebut hulu ($strategic-webserial-architecture) tapi repo sumber tidak ketemu di search nama/frasa; tidak ada bukti cukup"
+  },
+  {
+    "path": "skills/naskah/narrative-fallacy-guard",
+    "nama": "narrative-fallacy-guard",
+    "sumber": "https://github.com/lyndonkl/claude",
+    "bukti": "Search: skills/narrative-fallacy-guard di lyndonkl/claude, deskripsi cocok persis; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/naskah/narrative-nonfiction-writing",
+    "nama": "narrative-nonfiction-writing",
+    "sumber": "https://github.com/wnsdy95/writer-skills",
+    "bukti": "Search: wnsdy95/writer-skills skills/narrative-nonfiction-writing, deskripsi cocok; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/naskah/plot-structure",
+    "nama": "plot-structure",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/plot-twist-principles",
+    "nama": "plot-twist-principles",
+    "sumber": "https://github.com/MushroomFleet/PlotTwistPrinciples-skill",
+    "bukti": "urls_dalam SKILL.md lokal, commit hulu ffb92be = HEAD ls-remote"
+  },
+  {
+    "path": "skills/naskah/premise-workshop",
+    "nama": "premise-workshop",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/reader-panel",
+    "nama": "reader-panel",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/resonance-engine",
+    "nama": "resonance-engine",
+    "sumber": "https://github.com/joellewis/skill-library",
+    "bukti": "skill.yaml lokal: Adaptasi dari joellewis/skill-library; clone berisi resonance-engine"
+  },
+  {
+    "path": "skills/naskah/revision-continuity",
+    "nama": "revision-continuity",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/scene-craft",
+    "nama": "scene-craft",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/script-writing",
+    "nama": "script-writing",
+    "sumber": "https://github.com/novincode/creator-skills",
+    "bukti": "SKILL.md lokal menyebut hulu novincode/creator-skills; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/series-continuity",
+    "nama": "series-continuity",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/story-craft",
+    "nama": "story-craft",
+    "sumber": "https://github.com/novincode/creator-skills",
+    "bukti": "SKILL.md lokal menyebut hulu novincode/creator-skills; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/sw-dialogue",
+    "nama": "sw-dialogue",
+    "sumber": "https://github.com/jtydhr88/screenwriting-skills",
+    "bukti": "SKILL.md/skill.yaml lokal menyebut diterjemahkan dari jtydhr88/screenwriting-skills; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/sw-series-engine-bible",
+    "nama": "sw-series-engine-bible",
+    "sumber": "https://github.com/jtydhr88/screenwriting-skills",
+    "bukti": "SKILL.md/skill.yaml lokal menyebut diterjemahkan dari jtydhr88/screenwriting-skills; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/sw-series-structure",
+    "nama": "sw-series-structure",
+    "sumber": "https://github.com/jtydhr88/screenwriting-skills",
+    "bukti": "SKILL.md/skill.yaml lokal menyebut diterjemahkan dari jtydhr88/screenwriting-skills; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/sw-sitcom-comedy",
+    "nama": "sw-sitcom-comedy",
+    "sumber": "https://github.com/jtydhr88/screenwriting-skills",
+    "bukti": "SKILL.md/skill.yaml lokal menyebut diterjemahkan dari jtydhr88/screenwriting-skills; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/technical-video-script",
+    "nama": "technical-video-script",
+    "sumber": "https://github.com/samber/developer-relations-skills",
+    "bukti": "urls_dalam + Source line SKILL.md lokal; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/theme-craft",
+    "nama": "theme-craft",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/thriller-writing",
+    "nama": "thriller-writing",
+    "sumber": "https://github.com/pajama-studio/thriller",
+    "bukti": "urls_dalam SKILL.md lokal pajama-studio/thriller/tree/main/thriller-writing"
+  },
+  {
+    "path": "skills/naskah/tutur-jabodetabek-urban",
+    "nama": "tutur-jabodetabek-urban",
+    "sumber": "https://github.com/RamaAditya49/tutur",
+    "bukti": "urls_dalam + LICENSE Copyright Rama Aditya; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/naskah/voice-style",
+    "nama": "voice-style",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/worldbuilding",
+    "nama": "worldbuilding",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "Pack danjdewhurst/story-skills (clone terverifikasi berisi skill ini); SKILL.md lokal adaptasi script agent dari hulu story-skills/story CLI"
+  },
+  {
+    "path": "skills/naskah/writing-beats",
+    "nama": "writing-beats",
+    "sumber": "https://github.com/mattpocock/skills",
+    "bukti": "SKILL.md lokal: hulu mattpocock/skills terverifikasi 2026-12-11; clone berisi writing-beats"
+  },
+  {
+    "path": "skills/naskah/chinese-novelist-skill",
+    "nama": "chinese-novelist",
+    "sumber": "https://github.com/PenglongHuang/chinese-novelist-skill",
+    "bukti": "urls_dalam + LICENSE Copyright PenglongHuang; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/analyst/agent-reach",
+    "nama": "agent-reach",
+    "sumber": "https://github.com/Panniantong/Agent-Reach",
+    "bukti": "urls_dalam + katalog_luar + Source raw SKILL.md lokal"
+  },
+  {
+    "path": "skills/analyst/ai-seo",
+    "nama": "ai-seo",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "Clone coreyhaines31/marketingskills berisi skills/<nama>; pola frontmatter version sama"
+  },
+  {
+    "path": "skills/analyst/blue-ocean-strategy",
+    "nama": "blue-ocean-strategy",
+    "sumber": "https://github.com/wondelai/skills",
+    "bukti": "author: wondelai + LICENSE Copyright Wondel.ai; clone wondelai/skills berisi folder skill ini"
+  },
+  {
+    "path": "skills/analyst/bullshit-detector",
+    "nama": "bullshit-detector",
+    "sumber": "https://github.com/SerhiiKorniienko/bullshit-detector",
+    "bukti": "urls_dalam experiments di SerhiiKorniienko/bullshit-detector; repo terverifikasi ls-remote"
+  },
+  {
+    "path": "skills/analyst/competitor-analysis",
+    "nama": "competitor-analysis",
+    "sumber": "https://github.com/phuryn/pm-skills",
+    "bukti": "Clone phuryn/pm-skills berisi skill ini; deskripsi SKILL.md lokal cocok persis"
+  },
+  {
+    "path": "skills/analyst/content-strategy",
+    "nama": "content-strategy",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "Clone coreyhaines31/marketingskills berisi skills/<nama>; pola frontmatter version sama"
+  },
+  {
+    "path": "skills/analyst/data-analysis",
+    "nama": "data-analysis",
+    "sumber": "https://github.com/bytedance/deer-flow",
+    "bukti": "Search: data-analysis DuckDB /mnt/skills/public dari bytedance/deer-flow, deskripsi cocok persis; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/analyst/data-storytelling",
+    "nama": "data-storytelling",
+    "sumber": "https://github.com/wshobson/agents",
+    "bukti": "Search: data-storytelling di wshobson/agents, deskripsi+isi cocok persis"
+  },
+  {
+    "path": "skills/analyst/data-visualization",
+    "nama": "data-visualization",
+    "sumber": "https://github.com/anthropics/knowledge-work-plugins",
+    "bukti": "Search: data/skills/data-visualization anthropics/knowledge-work-plugins, user-invocable false cocok; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/analyst/explore-data",
+    "nama": "explore-data",
+    "sumber": "https://github.com/anthropics/knowledge-work-plugins",
+    "bukti": "Search: data/skills/explore-data anthropics/knowledge-work-plugins, deskripsi+CONNECTORS.md cocok"
+  },
+  {
+    "path": "skills/analyst/fact-checker",
+    "nama": "fact-checker",
+    "sumber": "https://github.com/slatehq-repo/marketing-skills",
+    "bukti": "Frontmatter author Slate homepage slatehq.com/skills/fact-checker; halaman resmi: npx skills add slatehq-repo/marketing-skills --skill fact-checker; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/analyst/fetch-content",
+    "nama": "fetch-content",
+    "sumber": "https://github.com/SerhiiKorniienko/bullshit-detector",
+    "bukti": "Search: skills/ingestion/fetch-content di SerhiiKorniienko/bullshit-detector, deskripsi cocok persis"
+  },
+  {
+    "path": "skills/analyst/find-the-original-image",
+    "nama": "find-the-original-image",
+    "sumber": "https://github.com/useosint/skills",
+    "bukti": "urls_dalam + homepage useosint/skills, commit lokal 06243a5 = HEAD ls-remote"
+  },
+  {
+    "path": "skills/analyst/form-social",
+    "nama": "form-social",
+    "sumber": "https://github.com/tonone-ai/tonone",
+    "bukti": "author tonone-ai, LICENSE Jeremy Longshore; README tonone-ai/tonone mendaftar /form-social; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/analyst/indonesia-context",
+    "nama": "indonesia-context",
+    "sumber": null,
+    "bukti": "Kemungkinan bikinan sendiri: Bahasa Indonesia, lensa jobdesk Analyst (J2/J3/J10-13), tanpa petunjuk hulu"
+  },
+  {
+    "path": "skills/analyst/jobs-to-be-done",
+    "nama": "jobs-to-be-done",
+    "sumber": "https://github.com/wondelai/skills",
+    "bukti": "author: wondelai + LICENSE Copyright Wondel.ai; clone wondelai/skills berisi folder skill ini"
+  },
+  {
+    "path": "skills/analyst/keyword-research",
+    "nama": "keyword-research",
+    "sumber": "https://github.com/every-app/open-seo",
+    "bukti": "Search GitHub: every-app/open-seo plugins/openseo/skills/keyword-research deskripsi cocok persis; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/analyst/lean-startup",
+    "nama": "lean-startup",
+    "sumber": "https://github.com/wondelai/skills",
+    "bukti": "author: wondelai + LICENSE Copyright Wondel.ai; clone wondelai/skills berisi folder skill ini"
+  },
+  {
+    "path": "skills/analyst/local-seo",
+    "nama": "local-seo",
+    "sumber": "https://github.com/every-app/open-seo",
+    "bukti": "Judul lokal OpenSEO Local SEO; repo every-app/open-seo berisi local-seo (README/search), deskripsi cocok"
+  },
+  {
+    "path": "skills/analyst/market-research",
+    "nama": "market-research",
+    "sumber": "https://github.com/affaan-m/ECC",
+    "bukti": "Frontmatter metadata origin: ECC; search: affaan-m/ECC skills/market-research deskripsi cocok; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/analyst/market-sizing-analysis",
+    "nama": "market-sizing-analysis",
+    "sumber": "https://github.com/wshobson/agents",
+    "bukti": "LICENSE Copyright Seth Hobson (wshobson); repo wshobson/agents terverifikasi ls-remote, skill sepack data-storytelling"
+  },
+  {
+    "path": "skills/analyst/prioritization-frameworks",
+    "nama": "prioritization-frameworks",
+    "sumber": "https://github.com/phuryn/pm-skills",
+    "bukti": "LICENSE Copyright Pawel Huryn; clone phuryn/pm-skills berisi prioritization-frameworks"
+  },
+  {
+    "path": "skills/analyst/product-strategy",
+    "nama": "product-strategy",
+    "sumber": "https://github.com/phuryn/pm-skills",
+    "bukti": "Clone phuryn/pm-skills berisi skill ini; deskripsi SKILL.md lokal cocok persis"
+  },
+  {
+    "path": "skills/analyst/research",
+    "nama": "research",
+    "sumber": "https://github.com/danjdewhurst/story-skills",
+    "bukti": "SKILL.md lokal eksplisit: hulu danjdewhurst/story-skills `research` (katalog_luar mattpocock tidak cocok isi); clone story-skills berisi research"
+  },
+  {
+    "path": "skills/analyst/schema",
+    "nama": "schema",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "Clone coreyhaines31/marketingskills berisi skills/<nama>; pola frontmatter version sama"
+  },
+  {
+    "path": "skills/analyst/scope_and_meaning_check",
+    "nama": "scope_and_meaning_check",
+    "sumber": null,
+    "bukti": "Kemungkinan bikinan sendiri: tanpa frontmatter, skill.yaml skill_improvement managed (learned skill lokal), konteks Analyst"
+  },
+  {
+    "path": "skills/analyst/seo-ecommerce",
+    "nama": "seo-ecommerce",
+    "sumber": "https://github.com/AgriciDaniel/claude-seo",
+    "bukti": "author AgriciDaniel; clone AgriciDaniel/claude-seo berisi skills/seo-ecommerce"
+  },
+  {
+    "path": "skills/analyst/site-architecture",
+    "nama": "site-architecture",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "Clone coreyhaines31/marketingskills berisi skills/<nama>; pola frontmatter version sama"
+  },
+  {
+    "path": "skills/analyst/source-verification",
+    "nama": "source-verification",
+    "sumber": "https://github.com/jamditis/claude-skills-journalism",
+    "bukti": "Search GitHub: journalism-core/skills/source-verification deskripsi SIFT cocok persis; ls-remote terverifikasi"
+  },
+  {
+    "path": "skills/analyst/startup-financial-modeling",
+    "nama": "startup-financial-modeling",
+    "sumber": "https://github.com/wshobson/agents",
+    "bukti": "LICENSE Copyright Seth Hobson (wshobson); repo wshobson/agents terverifikasi ls-remote, skill sepack data-storytelling"
+  },
+  {
+    "path": "skills/analyst/strategy-red-team",
+    "nama": "strategy-red-team",
+    "sumber": "https://github.com/phuryn/pm-skills",
+    "bukti": "Clone phuryn/pm-skills berisi skill ini; deskripsi SKILL.md lokal cocok persis"
+  },
+  {
+    "path": "skills/analyst/survey-design",
+    "nama": "survey-design",
+    "sumber": "https://github.com/phuryn/pm-skills",
+    "bukti": "Clone phuryn/pm-skills berisi skill ini; deskripsi SKILL.md lokal cocok persis"
+  },
+  {
+    "path": "skills/analyst/team-strategy",
+    "nama": "team-strategy",
+    "sumber": null,
+    "bukti": "Kemungkinan bikinan sendiri: Bahasa Indonesia, konteks tim agent lokal, tanpa petunjuk hulu"
+  },
+  {
+    "path": "skills/analyst/ezbot-project-research",
+    "nama": "ezbot-project-research",
+    "sumber": null,
+    "bukti": "Kemungkinan bikinan sendiri: skill custom EZbot proyek lokal, tanpa petunjuk repo hulu"
+  },
+  {
+    "path": "skills/editor/audio/humanize-audio",
+    "nama": "humanize-audio",
+    "sumber": null,
+    "bukti": "bundle Naskah, isi custom script-agent (larangan RVC/GhostTon...), search frasa judul tidak ketemu repo asal"
+  },
+  {
+    "path": "skills/editor/audio/voice-direction",
+    "nama": "voice-direction",
+    "sumber": "https://github.com/novincode/creator-skills",
+    "bukti": "raw skills/voice-direction/SKILL.md 200, name+deskripsi cocok (lokal adaptasi: heading 'Isi hulu verbatim', trigger Indo ditambah)"
+  },
+  {
+    "path": "skills/editor/motion/cc-captions-overlay",
+    "nama": "cc-captions-overlay",
+    "sumber": "https://github.com/heygen-com/hyperframes",
+    "bukti": "raw .agents/skills/captions-overlay/SKILL.md 200, name captions-overlay, judul 'Captions Overlay Doctrine' + model drop/rail/embed cocok isi lokal"
+  },
+  {
+    "path": "skills/editor/motion/cc-motion-design",
+    "nama": "cc-motion-design",
+    "sumber": "https://github.com/LottieFiles/motion-design-skill",
+    "bukti": "raw skills/motion-design/SKILL.md 200; struktur lokal director/+patterns/+reference/ persis repo (motion-personality, disney-principles, archetype Playful/Premium/Corporate/Energetic)"
+  },
+  {
+    "path": "skills/editor/motion/enhance-prompt",
+    "nama": "enhance-prompt",
+    "sumber": null,
+    "bukti": "bundle Naskah, isi aturan AGENT-NASKAH-INTI bahasa Indonesia; enhance-prompt publik (google-labs-code/stitch-skills) isinya beda (Stitch UI)"
+  },
+  {
+    "path": "skills/editor/motion/finished_video_calibration",
+    "nama": "finished_video_calibration",
+    "sumber": null,
+    "bukti": "bundle Naskah, search nama/judul tidak ketemu repo asal"
+  },
+  {
+    "path": "skills/editor/motion/gsap-core",
+    "nama": "gsap-core",
+    "sumber": "https://github.com/greensock/gsap-skills",
+    "bukti": "katalog_luar inventaris + raw skills/gsap-core/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/gsap-frameworks",
+    "nama": "gsap-frameworks",
+    "sumber": "https://github.com/greensock/gsap-skills",
+    "bukti": "katalog_luar inventaris + raw skills/gsap-frameworks/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/gsap-performance",
+    "nama": "gsap-performance",
+    "sumber": "https://github.com/greensock/gsap-skills",
+    "bukti": "katalog_luar inventaris + raw skills/gsap-performance/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/gsap-plugins",
+    "nama": "gsap-plugins",
+    "sumber": "https://github.com/greensock/gsap-skills",
+    "bukti": "katalog_luar inventaris + raw skills/gsap-plugins/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/gsap-react",
+    "nama": "gsap-react",
+    "sumber": "https://github.com/greensock/gsap-skills",
+    "bukti": "katalog_luar inventaris + raw skills/gsap-react/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/gsap-scrolltrigger",
+    "nama": "gsap-scrolltrigger",
+    "sumber": "https://github.com/greensock/gsap-skills",
+    "bukti": "katalog_luar inventaris + raw skills/gsap-scrolltrigger/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/gsap-timeline",
+    "nama": "gsap-timeline",
+    "sumber": "https://github.com/greensock/gsap-skills",
+    "bukti": "katalog_luar inventaris + raw skills/gsap-timeline/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/gsap-utils",
+    "nama": "gsap-utils",
+    "sumber": "https://github.com/greensock/gsap-skills",
+    "bukti": "katalog_luar inventaris + raw skills/gsap-utils/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/text-over-footage",
+    "nama": "text-over-footage",
+    "sumber": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills",
+    "bukti": "raw skills/3-styles-on-camera/text-over-footage/SKILL.md + skills/3-editing/edit-video/SKILL.md 200 name cocok; edit-video lokal menyebut style text-over-footage"
+  },
+  {
+    "path": "skills/editor/motion/better-motion",
+    "nama": "better-motion",
+    "sumber": "https://github.com/jakubkrehel/skills",
+    "bukti": "raw skills/better-motion/SKILL.md 200 name+deskripsi persis"
+  },
+  {
+    "path": "skills/editor/motion/capcut",
+    "nama": "capcut",
+    "sumber": "https://github.com/social-media-skills/skills",
+    "bukti": "raw skills/capcut/SKILL.md 200 name+deskripsi 'CapCut craft skill' persis"
+  },
+  {
+    "path": "skills/editor/motion/clipper-skill",
+    "nama": "clipper-skill",
+    "sumber": null,
+    "bukti": "bundle OwO, README lokal: dibangun sendiri dari 20 repo Motion Studio + workflow bounty, bahasa Indonesia, versi internal v6 21 Nov 2026"
+  },
+  {
+    "path": "skills/editor/motion/clips",
+    "nama": "clips",
+    "sumber": "https://github.com/Melvynx/video-agent-skills",
+    "bukti": "raw skills/clips/SKILL.md + skills/steal/SKILL.md 200 name+deskripsi persis"
+  },
+  {
+    "path": "skills/editor/motion/edit-video",
+    "nama": "edit-video",
+    "sumber": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills",
+    "bukti": "raw skills/3-styles-on-camera/text-over-footage/SKILL.md + skills/3-editing/edit-video/SKILL.md 200 name cocok; edit-video lokal menyebut style text-over-footage"
+  },
+  {
+    "path": "skills/editor/motion/footage-effects",
+    "nama": "footage-effects",
+    "sumber": "https://github.com/vargHQ/skills",
+    "bukti": "author vargHQ di frontmatter lokal + raw footage-effects/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/short-form-ffmpeg-cookbook",
+    "nama": "short-form-ffmpeg-cookbook",
+    "sumber": "https://github.com/vargHQ/skills",
+    "bukti": "author vargHQ di frontmatter lokal + raw short-form-ffmpeg-cookbook/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/steal",
+    "nama": "steal",
+    "sumber": "https://github.com/Melvynx/video-agent-skills",
+    "bukti": "raw skills/clips/SKILL.md + skills/steal/SKILL.md 200 name+deskripsi persis"
+  },
+  {
+    "path": "skills/editor/motion/transition-craft",
+    "nama": "transition-craft",
+    "sumber": "https://github.com/vargHQ/skills",
+    "bukti": "author vargHQ di frontmatter lokal + raw transition-craft/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/yt-edit",
+    "nama": "yt-edit",
+    "sumber": "https://github.com/Jakeschincariol/youtube-agent-skill",
+    "bukti": "raw skills/yt-edit/SKILL.md 200 name+deskripsi persis, deadair.py sama"
+  },
+  {
+    "path": "skills/editor/motion/muse-video-skill",
+    "nama": "muse-video",
+    "sumber": "https://github.com/LuoJiangYong/muse-video-skill",
+    "bukti": "urls_dalam inventaris + raw SKILL.md root 200 name muse-video cocok"
+  },
+  {
+    "path": "skills/editor/motion/muse-ugc-skills/skills/muse-ugc-video",
+    "nama": "muse-ugc-video",
+    "sumber": "https://github.com/Frio99/muse-ugc-skills",
+    "bukti": "README induk lokal: npx skills add Frio99/muse-ugc-skills + raw skills/muse-ugc-video/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/muse-ugc-skills/skills/photo-reverse-prompt",
+    "nama": "photo-reverse-prompt",
+    "sumber": "https://github.com/Frio99/muse-ugc-skills",
+    "bukti": "README induk lokal: npx skills add Frio99/muse-ugc-skills + raw skills/photo-reverse-prompt/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/maintainers/skills/short-drama-knowhow",
+    "nama": "short-drama-knowhow",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw maintainers/skills/short-drama-knowhow/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-assets",
+    "nama": "short-drama-assets",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-assets/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-breakdown",
+    "nama": "short-drama-breakdown",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-breakdown/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-develop",
+    "nama": "short-drama-develop",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-develop/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-edit",
+    "nama": "short-drama-edit",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-edit/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-image-prompts",
+    "nama": "short-drama-image-prompts",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-image-prompts/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-novel-analyze",
+    "nama": "short-drama-novel-analyze",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-novel-analyze/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-produce",
+    "nama": "short-drama-produce",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-produce/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-review",
+    "nama": "short-drama-review",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-review/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-storyboard",
+    "nama": "short-drama-storyboard",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-storyboard/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-video-prompts",
+    "nama": "short-drama-video-prompts",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-video-prompts/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama-write",
+    "nama": "short-drama-write",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama-write/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/editor/motion/drama-skills/skills/short-drama",
+    "nama": "short-drama",
+    "sumber": "https://github.com/zenstory-ai/drama-skills",
+    "bukti": "README induk lokal badge zenstory-ai/drama-skills + raw skills/short-drama/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/code_review_and_quality",
+    "nama": "code-review-and-quality",
+    "sumber": "https://github.com/addyosmani/agent-skills",
+    "bukti": "header SKILL.md lokal: Source raw.githubusercontent.com/addyosmani/agent-skills/main/skills/code-review-and-quality/SKILL.md"
+  },
+  {
+    "path": "skills/coder/test_driven_development",
+    "nama": "test-driven-development",
+    "sumber": "https://github.com/addyosmani/agent-skills",
+    "bukti": "header SKILL.md lokal: Source raw.githubusercontent.com/addyosmani/agent-skills/main/skills/test-driven-development/SKILL.md"
+  },
+  {
+    "path": "skills/coder/spec-to-code-compliance",
+    "nama": "spec-to-code-compliance",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "header SKILL.md lokal: Source raw.githubusercontent.com/trailofbits/skills/main/plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md"
+  },
+  {
+    "path": "skills/coder/security-and-hardening",
+    "nama": "security-and-hardening",
+    "sumber": "https://github.com/addyosmani/agent-skills",
+    "bukti": "header SKILL.md lokal: Source raw.githubusercontent.com/addyosmani/agent-skills/main/skills/security-and-hardening/SKILL.md"
+  },
+  {
+    "path": "skills/coder/deploy-to-vercel",
+    "nama": "deploy-to-vercel",
+    "sumber": "https://github.com/vercel-labs/agent-skills",
+    "bukti": "author vercel + raw skills/deploy-to-vercel/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/shipping-and-launch",
+    "nama": "shipping-and-launch",
+    "sumber": "https://github.com/addyosmani/agent-skills",
+    "bukti": "raw skills/shipping-and-launch/SKILL.md 200 name cocok (koleksi sama dgn 3 skill berheader sumber)"
+  },
+  {
+    "path": "skills/coder/a11y-debugging",
+    "nama": "a11y-debugging",
+    "sumber": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "bukti": "raw skills/a11y-debugging/SKILL.md 200 name cocok; deskripsi lokal menyebut Chrome DevTools MCP"
+  },
+  {
+    "path": "skills/coder/accessibility",
+    "nama": "accessibility",
+    "sumber": "https://github.com/addyosmani/web-quality-skills",
+    "bukti": "author web-quality-skills di frontmatter + raw skills/accessibility/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/ci-cd-and-automation",
+    "nama": "ci-cd-and-automation",
+    "sumber": "https://github.com/addyosmani/agent-skills",
+    "bukti": "raw skills/ci-cd-and-automation/SKILL.md 200 name cocok (koleksi sama dgn 3 skill berheader sumber)"
+  },
+  {
+    "path": "skills/coder/cookie-debugging",
+    "nama": "cookie-debugging",
+    "sumber": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "bukti": "raw skills/cookie-debugging/SKILL.md 200 name cocok; deskripsi lokal menyebut Chrome DevTools MCP"
+  },
+  {
+    "path": "skills/coder/debug-optimize-lcp",
+    "nama": "debug-optimize-lcp",
+    "sumber": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "bukti": "raw skills/debug-optimize-lcp/SKILL.md 200 name cocok; deskripsi lokal menyebut Chrome DevTools MCP"
+  },
+  {
+    "path": "skills/coder/eas-app-stores",
+    "nama": "eas-app-stores",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/eas-app-stores/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-animation",
+    "nama": "expo-animation",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-animation/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-data-fetching",
+    "nama": "expo-data-fetching",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-data-fetching/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-design-system",
+    "nama": "expo-design-system",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-design-system/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-dev-client",
+    "nama": "expo-dev-client",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-dev-client/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-native-ui",
+    "nama": "expo-native-ui",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-native-ui/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-overview",
+    "nama": "expo-overview",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-overview/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-project-structure",
+    "nama": "expo-project-structure",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-project-structure/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-router",
+    "nama": "expo-router",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-router/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/expo-ui",
+    "nama": "expo-ui",
+    "sumber": "https://github.com/expo/skills",
+    "bukti": "raw plugins/expo/skills/expo-ui/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/memory-leak-debugging",
+    "nama": "memory-leak-debugging",
+    "sumber": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "bukti": "raw skills/memory-leak-debugging/SKILL.md 200 name cocok; deskripsi lokal menyebut Chrome DevTools MCP"
+  },
+  {
+    "path": "skills/coder/openapi-spec-generation",
+    "nama": "openapi-spec-generation",
+    "sumber": "https://github.com/wshobson/agents",
+    "bukti": "raw plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md 200 name+deskripsi persis"
+  },
+  {
+    "path": "skills/coder/supabase",
+    "nama": "supabase",
+    "sumber": "https://github.com/supabase/agent-skills",
+    "bukti": "urls_dalam commit supabase/agent-skills + raw skills/supabase/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/supabase-postgres-best-practices",
+    "nama": "supabase-postgres-best-practices",
+    "sumber": "https://github.com/supabase/agent-skills",
+    "bukti": "urls_dalam commit supabase/agent-skills + raw skills/supabase-postgres-best-practices/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/vercel-composition-patterns",
+    "nama": "vercel-composition-patterns",
+    "sumber": "https://github.com/vercel-labs/agent-skills",
+    "bukti": "author vercel + raw skills/composition-patterns/SKILL.md 200 name vercel-composition-patterns cocok"
+  },
+  {
+    "path": "skills/coder/vercel-react-best-practices",
+    "nama": "vercel-react-best-practices",
+    "sumber": "https://github.com/vercel-labs/agent-skills",
+    "bukti": "katalog_luar inventaris + raw skills/react-best-practices/SKILL.md 200 name vercel-react-best-practices cocok"
+  },
+  {
+    "path": "skills/coder/vitest",
+    "nama": "vitest",
+    "sumber": "https://github.com/antfu/skills",
+    "bukti": "frontmatter source: scripts located at github.com/antfu/skills, author Anthony Fu + raw skills/vitest/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/inspect-in-devtools",
+    "nama": "inspect-in-devtools",
+    "sumber": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "bukti": "raw skills/inspect-in-devtools/SKILL.md 200 name cocok; deskripsi lokal menyebut Chrome DevTools MCP"
+  },
+  {
+    "path": "skills/coder/playwright-cli",
+    "nama": "playwright-cli",
+    "sumber": "https://github.com/microsoft/playwright-cli",
+    "bukti": "raw skills/playwright-cli/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/troubleshooting",
+    "nama": "troubleshooting",
+    "sumber": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "bukti": "raw skills/troubleshooting/SKILL.md 200 name cocok; deskripsi lokal menyebut Chrome DevTools MCP"
+  },
+  {
+    "path": "skills/coder/post-patch-validation",
+    "nama": "post-patch-validation",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "raw plugins/post-patch-validation/skills/post-patch-validation/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/property-based-testing",
+    "nama": "property-based-testing",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "raw plugins/property-based-testing/skills/property-based-testing/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/prove-patch",
+    "nama": "prove-patch",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "raw plugins/patching-bugs/skills/prove-patch/SKILL.md 200 name cocok; lokal merujuk patching-bugs + references/records.md"
+  },
+  {
+    "path": "skills/coder/reproduce-bug",
+    "nama": "reproduce-bug",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "raw plugins/patching-bugs/skills/reproduce-bug/SKILL.md 200 name cocok; lokal merujuk patching-bugs + references/records.md"
+  },
+  {
+    "path": "skills/coder/sarif-parsing",
+    "nama": "sarif-parsing",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "raw plugins/static-analysis/skills/sarif-parsing/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/semgrep-rule-variant-creator",
+    "nama": "semgrep-rule-variant-creator",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "urls_dalam trailofbits/skills + raw plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/validate-bug",
+    "nama": "validate-bug",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "raw plugins/patching-bugs/skills/validate-bug/SKILL.md 200 name cocok; lokal merujuk patching-bugs + references/records.md"
+  },
+  {
+    "path": "skills/coder/cargo-fuzz",
+    "nama": "cargo-fuzz",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "raw plugins/testing-handbook-skills/skills/cargo-fuzz/SKILL.md 200 name+deskripsi persis"
+  },
+  {
+    "path": "skills/coder/foundry-forge",
+    "nama": "foundry-forge",
+    "sumber": "https://github.com/felixnorden/skills",
+    "bukti": "raw skills/foundry-forge/SKILL.md 200 name+deskripsi persis"
+  },
+  {
+    "path": "skills/coder/opencode_delegation",
+    "nama": "opencode_delegation",
+    "sumber": null,
+    "bukti": "bundle OwO, isi internal (OpenCode LXC, nyanshiba) tanpa link asal"
+  },
+  {
+    "path": "skills/coder/roblox_rojo_publish_verification",
+    "nama": "roblox_rojo_publish_verification",
+    "sumber": null,
+    "bukti": "bundle OwO, isi internal workflow Roblox owner tanpa link asal"
+  },
+  {
+    "path": "skills/coder/semgrep-rule-creator",
+    "nama": "semgrep-rule-creator",
+    "sumber": "https://github.com/trailofbits/skills",
+    "bukti": "raw plugins/semgrep-rule-creator/skills/semgrep-rule-creator/SKILL.md 200 name cocok"
+  },
+  {
+    "path": "skills/coder/space_live_data",
+    "nama": "space_live_data",
+    "sumber": null,
+    "bukti": "bundle OwO, isi internal Muse Space tanpa link asal"
+  },
+  {
+    "path": "skills/designer/ui-ux/design",
+    "nama": "design",
+    "sumber": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "bukti": "SKILL.md author: claudekit + LICENSE Copyright Next Level Builder; web: skill 'design' deskripsi identik di repo itu (.claude/skills/design), repo HEAD 200"
+  },
+  {
+    "path": "skills/designer/ui-ux/design-dna",
+    "nama": "design-dna",
+    "sumber": null,
+    "bukti": "SKILL.md Bahasa Indonesia bundle Analyst, tanpa URL/author; kandidat web zanwei/design-dna isi/struktur beda (JSON 3 dimensi) — tidak ada bukti cocok, diduga internal"
+  },
+  {
+    "path": "skills/designer/ui-ux/huashu-design",
+    "nama": "huashu-design",
+    "sumber": "https://github.com/alchaincyf/huashu-design",
+    "bukti": "urls_dalam + LICENSE Copyright alchaincyf; repo HEAD 200"
+  },
+  {
+    "path": "skills/designer/ui-ux/shadcn",
+    "nama": "shadcn",
+    "sumber": "https://github.com/shadcn-ui/ui",
+    "bukti": "Web: skills/shadcn/SKILL.md di shadcn-ui/ui deskripsi identik 'Manages shadcn components and projects'; repo HEAD 200"
+  },
+  {
+    "path": "skills/designer/ui-ux/ux-evaluation",
+    "nama": "ux-evaluation",
+    "sumber": null,
+    "bukti": "SKILL.md Bahasa Indonesia bundle Analyst, tanpa URL/author; pencarian web tidak menemukan isi cocok — diduga internal"
+  },
+  {
+    "path": "skills/designer/ui-ux/web-design-guidelines",
+    "nama": "web-design-guidelines",
+    "sumber": "https://github.com/vercel-labs/agent-skills",
+    "bukti": "katalog_luar inventaris + author: vercel; urls_dalam menunjuk guidelines upstream vercel-labs/web-interface-guidelines; repo HEAD 200"
+  },
+  {
+    "path": "skills/designer/ui-ux/better-ui",
+    "nama": "better-ui",
+    "sumber": "https://github.com/jakubkrehel/skills",
+    "bukti": "Web: skill better-ui deskripsi identik 'Polishes surfaces and icons...' di jakubkrehel/skills; repo HEAD 200"
+  },
+  {
+    "path": "skills/designer/visual/baoyu-infographic",
+    "nama": "baoyu-infographic",
+    "sumber": "https://github.com/JimLiu/baoyu-skills",
+    "bukti": "urls_dalam JimLiu/baoyu-skills + LICENSE Copyright Jim Liu; repo HEAD 200"
+  },
+  {
+    "path": "skills/designer/brand/brand",
+    "nama": "brand",
+    "sumber": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "bukti": "author: claudekit + LICENSE Next Level Builder; web: skill 'brand' deskripsi identik di repo itu; repo HEAD 200"
+  },
+  {
+    "path": "skills/designer/brand/brand-profile",
+    "nama": "brand-profile",
+    "sumber": "https://github.com/social-media-skills/skills",
+    "bukti": "Raw skills/brand-profile/SKILL.md 200, deskripsi cocok isi lokal; web install social-media-skills/skills --skill brand-profile"
+  },
+  {
+    "path": "skills/designer/brand/brandkit",
+    "nama": "brandkit",
+    "sumber": "https://github.com/Leonxlnx/taste-skill",
+    "bukti": "LICENSE Copyright Leonxlnx; web: skill brandkit deskripsi identik di Leonxlnx/taste-skill (juga ada di Leonxlnx/imagegen-skills); repo HEAD 200"
+  },
+  {
+    "path": "skills/designer/brand/logo-design",
+    "nama": "logo-design",
+    "sumber": "https://github.com/kaankiziltug/logo-design-skill",
+    "bukti": "LICENSE Copyright kaankiziltug; web: repo kaankiziltug/logo-design-skill skill logo-design deskripsi identik; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/x/x_link_summary_routing",
+    "nama": "x_link_summary_routing",
+    "sumber": null,
+    "bukti": "Bundle OwO, skill.yaml internal (evidence_handles pesan), tanpa URL sumber — internal"
+  },
+  {
+    "path": "skills/social-media/x/x_post_fetch",
+    "nama": "x_post_fetch",
+    "sumber": null,
+    "bukti": "Bundle OwO, helper x_thread internal, tanpa URL sumber — internal"
+  },
+  {
+    "path": "skills/social-media/youtube/breakout-detector",
+    "nama": "breakout-detector",
+    "sumber": "https://github.com/Mohcen56/ytb-research-skills",
+    "bukti": "Web: repo Mohcen56/ytb-research-skills memuat breakout-detector, deskripsi/730 hari/rolling median cocok isi lokal; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/channel-analysis",
+    "nama": "channel-analysis",
+    "sumber": "https://github.com/Mohcen56/ytb-research-skills",
+    "bukti": "Web: repo sama memuat channel-analysis deskripsi cocok skill.yaml lokal; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/retention-analysis",
+    "nama": "retention-analysis",
+    "sumber": "https://github.com/artempierce/art-lab",
+    "bukti": "SKILL.md lokal: 'Sumber hulu: artempierce/art-lab, backend/skills/retention-analysis' + commit; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/thumbnail-title-optimizer",
+    "nama": "thumbnail-title-optimizer",
+    "sumber": "https://github.com/EasyCanadianGamer/content-creator-suite",
+    "bukti": "SKILL.md lokal baris Sumber + urls_dalam; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/vidiq-retention-analysis",
+    "nama": "vidiq-retention-analysis",
+    "sumber": "https://github.com/vid-io/vidiq-mcp",
+    "bukti": "SKILL.md lokal: 'Sumber hulu: vid-io/vidiq-mcp' + commit; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/youtube-thumbnail",
+    "nama": "youtube-thumbnail",
+    "sumber": "https://github.com/charlie947/social-media-skills",
+    "bukti": "SKILL.md lokal baris Sumber skills/youtube-thumbnail + urls_dalam; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/yt-audience-insights",
+    "nama": "yt-audience-insights",
+    "sumber": "https://github.com/sergebulaev/youtube-skills",
+    "bukti": "SKILL.md lokal baris Sumber + urls_dalam; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/yt-retention",
+    "nama": "yt-retention",
+    "sumber": "https://github.com/Jakeschincariol/youtube-agent-skill",
+    "bukti": "Web: skill yt-retention isi identik ('retention graph is the only honest feedback', hook leak/cliffs/slide) di Jakeschincariol/youtube-agent-skill; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/yt-shorts",
+    "nama": "yt-shorts",
+    "sumber": "https://github.com/Jakeschincariol/youtube-agent-skill",
+    "bukti": "Web: skill yt-shorts isi identik (span 20-55 detik, 3 tes) di repo sama; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/youtube/yt-title-optimizer",
+    "nama": "yt-title-optimizer",
+    "sumber": "https://github.com/sergebulaev/youtube-skills",
+    "bukti": "SKILL.md lokal baris Sumber + urls_dalam; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/facebook/publish_part_gate",
+    "nama": "publish_part_gate",
+    "sumber": null,
+    "bukti": "Bundle OwO, skill.yaml internal SOP, tanpa URL sumber — internal"
+  },
+  {
+    "path": "skills/social-media/instagram/instagram_collection_media",
+    "nama": "instagram_collection_media",
+    "sumber": null,
+    "bukti": "Bundle OwO, helper instagram_media internal, tanpa URL sumber — internal"
+  },
+  {
+    "path": "skills/social-media/tiktok/content-repurposer-sms",
+    "nama": "content-repurposer-sms",
+    "sumber": "https://github.com/blacktwist/social-media-skills",
+    "bukti": "Header SKILL.md: Source raw.githubusercontent.com/blacktwist/social-media-skills/.../content-repurposer-sms; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/tiktok/social-content",
+    "nama": "social",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "Header SKILL.md: Source raw coreyhaines31/marketingskills/skills/social; raw 200 nama 'social' cocok"
+  },
+  {
+    "path": "skills/social-media/tiktok/tiktok-captions",
+    "nama": "tiktok-captions",
+    "sumber": "https://github.com/kostja94/marketing-skills",
+    "bukti": "Header SKILL.md: Source raw kostja94/marketing-skills/skills/platforms/tiktok; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/tiktok/tiktok-growth",
+    "nama": "tiktok-growth",
+    "sumber": "https://github.com/social-media-skills/skills",
+    "bukti": "Header SKILL.md Source raw social-media-skills/skills/skills/tiktok-growth; raw 200"
+  },
+  {
+    "path": "skills/social-media/tiktok/tiktok-marketing",
+    "nama": "tiktok-marketing",
+    "sumber": "https://github.com/elophanto/elophanto",
+    "bukti": "Header SKILL.md Source raw elophanto/elophanto/skills/tiktok-marketing (adapted from msitarzewski/agency-agents); repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/tiktok/tiktok-script",
+    "nama": "tiktok-script",
+    "sumber": "https://github.com/social-media-skills/skills",
+    "bukti": "Header SKILL.md Source raw social-media-skills/skills/skills/tiktok-script; raw 200"
+  },
+  {
+    "path": "skills/social-media/tiktok/tiktok-skill",
+    "nama": "tiktok-skill",
+    "sumber": "https://github.com/social-media-skills/tiktok-skill",
+    "bukti": "Web: repo social-media-skills/tiktok-skill deskripsi identik (WoopSocial, 9:16, safe-zone); repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/content-calendar",
+    "nama": "content-calendar",
+    "sumber": "https://github.com/thecraighewitt/skills",
+    "bukti": "SKILL.md lokal: 'Sumber hulu: thecraighewitt/skills, youtube/content-calendar, MIT'; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/content-skills",
+    "nama": "content-skills",
+    "sumber": "https://github.com/vyralcontent/content-skills",
+    "bukti": "SKILL.md lokal: paket 3 sub-skill dari vyralcontent/content-skills commit 349e495d; raw viral-hooks/viral-short-form 200"
+  },
+  {
+    "path": "skills/social-media/hook-machine",
+    "nama": "hook-machine",
+    "sumber": "https://github.com/Mohcen56/ytb-research-skills",
+    "bukti": "Web: hook-machine di Mohcen56/ytb-research-skills, rubrik 15-20 rules cocok isi lokal; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/short-form-video-script",
+    "nama": "short-form-video-script",
+    "sumber": "https://github.com/social-media-skills/skills",
+    "bukti": "references lokal: 'Diadaptasi dari social-media-skills/skills skill short-form-video-script commit f28cef2'; raw 200"
+  },
+  {
+    "path": "skills/social-media/social-media-trends-research",
+    "nama": "social-media-trends-research",
+    "sumber": "https://github.com/drshailesh88/integrated_content_os",
+    "bukti": "SKILL.md lokal: 'Sumber hulu: drshailesh88/integrated_content_os skills/cardiology/social-media-trends-research'; repo HEAD 200"
+  },
+  {
+    "path": "skills/social-media/viral-hooks",
+    "nama": "viral-hooks",
+    "sumber": "https://github.com/vyralcontent/content-skills",
+    "bukti": "katalog_luar + SKILL.md lokal 'Source: vyralcontent/content-skills commit 349e495d'; raw 200"
+  },
+  {
+    "path": "skills/social-media/viral-reverse-engineering",
+    "nama": "viral-reverse-engineering",
+    "sumber": "https://github.com/social-media-skills/skills",
+    "bukti": "katalog_luar + raw skills/viral-reverse-engineering/SKILL.md 200 nama cocok"
+  },
+  {
+    "path": "skills/social-media/viral-short-form",
+    "nama": "viral-short-form",
+    "sumber": "https://github.com/vyralcontent/content-skills",
+    "bukti": "SKILL.md lokal 'Source: vyralcontent/content-skills commit 349e495d'; raw 200"
+  },
+  {
+    "path": "skills/social-media/viral-short-form-ideas",
+    "nama": "viral-short-form-ideas",
+    "sumber": "https://github.com/vyralcontent/content-skills",
+    "bukti": "SKILL.md lokal 'Source: vyralcontent/content-skills commit 349e495d'; repo terverifikasi via raw sibling"
+  },
+  {
+    "path": "skills/marketing/ab-testing",
+    "nama": "ab-testing",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "LICENSE Copyright Corey Haines; raw skills/ab-testing/SKILL.md 200 deskripsi cocok"
+  },
+  {
+    "path": "skills/marketing/analytics",
+    "nama": "analytics",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "LICENSE Corey Haines + urls_dalam marketingskills; raw 200 cocok"
+  },
+  {
+    "path": "skills/marketing/aso-keyword-research",
+    "nama": "aso-keyword-research",
+    "sumber": "https://github.com/appeeky/aso-skills",
+    "bukti": "Web: skills/keyword-research/SKILL.md di appeeky/aso-skills isi/deskripsi nyaris identik (nama lokal ditambah prefix aso-); repo HEAD 200"
+  },
+  {
+    "path": "skills/marketing/launch",
+    "nama": "launch",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "urls_dalam marketingskills; raw skills/launch/SKILL.md 200 cocok"
+  },
+  {
+    "path": "skills/marketing/lead-magnets",
+    "nama": "lead-magnets",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "LICENSE Corey Haines; raw 200 cocok"
+  },
+  {
+    "path": "skills/marketing/offers",
+    "nama": "offers",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "LICENSE Corey Haines; raw 200 cocok"
+  },
+  {
+    "path": "skills/marketing/pricing",
+    "nama": "pricing",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "LICENSE Corey Haines; raw 200 cocok"
+  },
+  {
+    "path": "skills/marketing/product-marketing",
+    "nama": "product-marketing",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "Raw skills/product-marketing/SKILL.md 200 deskripsi cocok isi lokal"
+  },
+  {
+    "path": "skills/marketing/prospecting",
+    "nama": "prospecting",
+    "sumber": "https://github.com/coreyhaines31/marketingskills",
+    "bukti": "urls_dalam marketingskills; raw 200 cocok"
+  },
+  {
+    "path": "skills/marketing/shopee-scraper",
+    "nama": "shopee-scraper",
+    "sumber": "https://github.com/omkarcloud/shopee-scraper",
+    "bukti": "SKILL.md/desc menyebut omkarcloud/shopee-scraper + urls_dalam; repo HEAD 200"
+  },
+  {
+    "path": "skills/office/defuddle",
+    "nama": "defuddle",
+    "sumber": "https://github.com/obsidianmd/obsidian-skills",
+    "bukti": "SKILL.md lokal bundle Analyst tanpa link; pencarian web: repo obsidian-skills (awalnya kepano/obsidian-skills, kini obsidianmd/obsidian-skills) memuat 7 skill termasuk ini, nama+deskripsi cocok persis; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/office/json-canvas",
+    "nama": "json-canvas",
+    "sumber": "https://github.com/obsidianmd/obsidian-skills",
+    "bukti": "SKILL.md lokal bundle Analyst tanpa link; pencarian web: repo obsidian-skills (awalnya kepano/obsidian-skills, kini obsidianmd/obsidian-skills) memuat 7 skill termasuk ini, nama+deskripsi cocok persis; repo terverifikasi HTTP 200; urls_dalam hanya menunjuk spec obsidianmd/jsoncanvas, bukan sumber skill"
+  },
+  {
+    "path": "skills/office/knap",
+    "nama": "knap",
+    "sumber": "https://github.com/obsidianmd/obsidian-skills",
+    "bukti": "SKILL.md lokal bundle Analyst tanpa link; pencarian web: repo obsidian-skills (awalnya kepano/obsidian-skills, kini obsidianmd/obsidian-skills) memuat 7 skill termasuk ini, nama+deskripsi cocok persis; repo terverifikasi HTTP 200; katalog luar menyebut origin kepano/obsidian-skills skills/knap/SKILL.md"
+  },
+  {
+    "path": "skills/office/obsidian-bases",
+    "nama": "obsidian-bases",
+    "sumber": "https://github.com/obsidianmd/obsidian-skills",
+    "bukti": "SKILL.md lokal bundle Analyst tanpa link; pencarian web: repo obsidian-skills (awalnya kepano/obsidian-skills, kini obsidianmd/obsidian-skills) memuat 7 skill termasuk ini, nama+deskripsi cocok persis; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/office/obsidian-cli",
+    "nama": "obsidian-cli",
+    "sumber": "https://github.com/obsidianmd/obsidian-skills",
+    "bukti": "SKILL.md lokal bundle Analyst tanpa link; pencarian web: repo obsidian-skills (awalnya kepano/obsidian-skills, kini obsidianmd/obsidian-skills) memuat 7 skill termasuk ini, nama+deskripsi cocok persis; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/office/obsidian-headless",
+    "nama": "obsidian-headless",
+    "sumber": "https://github.com/obsidianmd/obsidian-skills",
+    "bukti": "SKILL.md lokal bundle Analyst tanpa link; pencarian web: repo obsidian-skills (awalnya kepano/obsidian-skills, kini obsidianmd/obsidian-skills) memuat 7 skill termasuk ini, nama+deskripsi cocok persis; repo terverifikasi HTTP 200; file upstream plugins/obsidian/skills/obsidian-headless/SKILL.md deskripsi cocok kata-per-kata"
+  },
+  {
+    "path": "skills/office/obsidian-markdown",
+    "nama": "obsidian-markdown",
+    "sumber": "https://github.com/obsidianmd/obsidian-skills",
+    "bukti": "SKILL.md lokal bundle Analyst tanpa link; pencarian web: repo obsidian-skills (awalnya kepano/obsidian-skills, kini obsidianmd/obsidian-skills) memuat 7 skill termasuk ini, nama+deskripsi cocok persis; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/office/ios_pdf_reading",
+    "nama": "ios_pdf_reading",
+    "sumber": "https://github.com/nyanshiba/muse-tan",
+    "bukti": "SKILL.md lokal bundle OwO tanpa link; pencarian web: ios_pdf_reading adalah salah satu skill di repo nyanshiba/muse-tan (deskripsi PyMuPDF/poppler cocok); repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/collections/edit-reel",
+    "nama": "edit-reel",
+    "sumber": "https://github.com/artemisln/edit-reel",
+    "bukti": "SKILL.md lokal bundle OwO tanpa link (urls_dalam hanya dependensi openai/whisper); pencarian web: artemisln/edit-reel memuat skill edit-reel deskripsi karaoke/talking-head cocok persis + scripts/make-sfx.py sama; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/collections/heditor",
+    "nama": "heditor",
+    "sumber": "https://github.com/pycodebr/heditor",
+    "bukti": "Frontmatter SKILL.md lokal: author PycodeBR (Felipe Azambuja), homepage https://github.com/pycodebr/heditor; pencarian web cocok; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/evoskill",
+    "nama": "evoskill",
+    "sumber": "https://github.com/sentient-agi/EvoSkill",
+    "bukti": "Header SKILL.md lokal: 'Adapted... Source method: https://github.com/sentient-agi/EvoSkill, Apache-2.0, team adaptation not upstream framework'; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/muse-active-learning",
+    "nama": "muse-active-learning",
+    "sumber": "https://github.com/shuo4476-ship-it/muse-active-learning",
+    "bukti": "Header SKILL.md lokal: Source raw.githubusercontent.com/shuo4476-ship-it/muse-active-learning/main/skills/muse-active-learning/SKILL.md, MIT; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/verification-before-completion",
+    "nama": "verification-before-completion",
+    "sumber": "https://github.com/obra/superpowers",
+    "bukti": "Header SKILL.md lokal: Source raw.githubusercontent.com/obra/superpowers/main/skills/verification-before-completion/SKILL.md, MIT; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/verify-fix",
+    "nama": "verify-fix",
+    "sumber": "https://github.com/openai/plugins",
+    "bukti": "Header SKILL.md lokal: Source raw.githubusercontent.com/openai/plugins/main/plugins/codex-security/skills/verify-fix/SKILL.md; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/debugging_and_error_recovery",
+    "nama": "debugging-and-error-recovery",
+    "sumber": "https://github.com/addyosmani/agent-skills",
+    "bukti": "Header SKILL.md lokal: Source raw.githubusercontent.com/addyosmani/agent-skills/main/skills/debugging-and-error-recovery/SKILL.md, MIT; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/find-skills",
+    "nama": "find-skills",
+    "sumber": "https://github.com/vercel-labs/skills",
+    "bukti": "Header SKILL.md lokal: Source raw.githubusercontent.com/vercel-labs/skills/main/skills/find-skills/SKILL.md, MIT; katalog_luar sama; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/engagement-handoff",
+    "nama": "engagement-handoff",
+    "sumber": "https://github.com/Rifteo/skills",
+    "bukti": "Header SKILL.md lokal: Source raw.githubusercontent.com/Rifteo/skills/main/engagement-handoff/SKILL.md, MIT, author Rifteo; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/memory-curator",
+    "nama": "memory-curator",
+    "sumber": "https://github.com/Rick-newbit/memory-curator",
+    "bukti": "Header SKILL.md lokal: Source raw.githubusercontent.com/Rick-newbit/memory-curator/main/SKILL.md, MIT; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/write-a-skill",
+    "nama": "write-a-skill",
+    "sumber": "https://github.com/mattpocock/skills",
+    "bukti": "Isi SKILL.md lokal: 'diadaptasi dari write-a-skill di https://github.com/mattpocock/skills (MIT), sudah tidak ada lagi di main upstream per 2026-12-11, ditulis ulang format Muse'; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/writing-for-agents",
+    "nama": "writing-for-agents",
+    "sumber": "https://github.com/mattpocock/skills",
+    "bukti": "katalog_luar inventaris mattpocock/skills; pencarian web: skill writing-for-agents di mattpocock/skills (skills/productivity/writing-for-agents) deskripsi+SKILL-MECHANICS.md cocok; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/pending_box",
+    "nama": "pending_box",
+    "sumber": "https://github.com/nyanshiba/muse-tan",
+    "bukti": "SKILL.md lokal bundle OwO tanpa link, menyebut nyanshiba/Muse-tan pending box; pencarian web: pending_box dari nyanshiba/muse-tan, isi cocok kata-per-kata; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/verify_status_claims",
+    "nama": "verify_status_claims",
+    "sumber": null,
+    "bukti": "Bikinan sendiri (learned skill OwO): skill.yaml lokal skill_improvement managed, evidence_handles insiden submit-log make.fun 2026-11-24, bundle OwO tanpa link; pencarian web tidak menemukan repo sumber cocok"
+  },
+  {
+    "path": "skills/agent-learn/muse-self-guide",
+    "nama": "muse-self-guide",
+    "sumber": "https://github.com/erick-hj010/muse-self-guide",
+    "bukti": "README lokal badge/link erick-hj010/muse-self-guide (urls_dalam); repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/agent-learn/muse-skill-scout",
+    "nama": "muse-skill-scout",
+    "sumber": "https://github.com/HUANG-J-J/muse-skill-scout",
+    "bukti": "SKILL.md/README lokal tanpa link sumber (urls_dalam hanya dependensi); pencarian web: HUANG-J-J/muse-skill-scout deskripsi+scout.py cocok persis; repo terverifikasi HTTP 200"
+  },
+  {
+    "path": "skills/ugc/ugc-ad-production",
+    "nama": "ugc-ad-production",
+    "sumber": "https://github.com/calesthio/generative-media-skills",
+    "bukti": "katalog_luar inventaris; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/ugc-fal",
+    "nama": "ugc",
+    "sumber": "https://github.com/fal-ai-community/skills",
+    "bukti": "katalog_luar inventaris (nama skill 'ugc'); repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/reelclaw",
+    "nama": "reelclaw",
+    "sumber": "https://github.com/dansugc/reelclaw",
+    "bukti": "katalog_luar + author: DansUGC di SKILL.md; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/silent-ugc",
+    "nama": "silent-ugc",
+    "sumber": "https://github.com/jasonlee-breadcrumb/silent-ugc",
+    "bukti": "katalog_luar inventaris; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/ugc-ad-strategist",
+    "nama": "ugc-ad-strategist",
+    "sumber": "https://github.com/kofiowusuai-lab/ugc-skills",
+    "bukti": "Web: README kofiowusuai-lab/ugc-skills memuat 5 skill termasuk ugc-ad-strategist deskripsi cocok; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/ugc-device-screen",
+    "nama": "ugc-device-screen",
+    "sumber": "https://github.com/kofiowusuai-lab/ugc-skills",
+    "bukti": "Web: README repo sama memuat ugc-device-screen deskripsi cocok; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/ugc-minimax-mode",
+    "nama": "ugc-minimax-mode",
+    "sumber": "https://github.com/kofiowusuai-lab/ugc-skills",
+    "bukti": "Web: skills/ugc-minimax-mode/SKILL.md di repo sama deskripsi identik; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/ugc-video-producer",
+    "nama": "ugc-video-producer",
+    "sumber": "https://github.com/kofiowusuai-lab/ugc-skills",
+    "bukti": "Web: skills/ugc-video-producer/SKILL.md di repo sama deskripsi identik; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/ugc-vision-referee",
+    "nama": "ugc-vision-referee",
+    "sumber": "https://github.com/kofiowusuai-lab/ugc-skills",
+    "bukti": "Bagian paket 5 skill yang sama (README web + saling rujuk ugc-minimax-mode lokal); repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/pynk-ugc",
+    "nama": "ugc",
+    "sumber": "https://github.com/biswajitbehera3-ops/Adds",
+    "bukti": "katalog_luar inventaris; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/muse-ugc-skills/skills/muse-ugc-video",
+    "nama": "muse-ugc-video",
+    "sumber": "https://github.com/Frio99/muse-ugc-skills",
+    "bukti": "README lokal muse-ugc-skills: install 'npx skills add Frio99/muse-ugc-skills'; repo HEAD 200"
+  },
+  {
+    "path": "skills/ugc/muse-ugc-skills/skills/photo-reverse-prompt",
+    "nama": "photo-reverse-prompt",
+    "sumber": "https://github.com/Frio99/muse-ugc-skills",
+    "bukti": "README lokal sama, skill kedua dalam paket; repo HEAD 200"
+  }
+]
