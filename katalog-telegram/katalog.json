@@ -3898,5 +3898,497 @@
     "nama": "Muse Video Skill",
     "kegunaan": "When the user asks to 策划/构思/设计/写脚本/画分镜 for a video project — e.g. '帮我策划一个广告创意' '这个产品演示视频怎么拍' '帮我写科幻短片的分镜脚本' '给我这个品牌TVC的美术方向'。Not for actual video rendering/comp",
     "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/muse-video-skill"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "agentic-actions-auditor",
+    "kegunaan": "Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Infe",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/agentic-actions-auditor"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "audit-context-building",
+    "kegunaan": "Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. Use when starting an aud",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/audit-context-building"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "cvss-scoring",
+    "kegunaan": "Produces CVSS v4.0 vector strings from plain-text vulnerability descriptions by systematically evaluating base metrics. Use when scoring a vulnerability, genera",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/cvss-scoring"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "differential-review",
+    "kegunaan": "Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by co",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/differential-review"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "entry-point-analyzer",
+    "kegunaan": "Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally callable functions that modify state, catego",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/entry-point-analyzer"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "fp-check",
+    "kegunaan": "Systematically verifies suspected security bugs to eliminate false positives, producing a TRUE POSITIVE or FALSE POSITIVE verdict with documented evidence for e",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/fp-check"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "sharp-edges",
+    "kegunaan": "Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when reviewing API designs, configuration schemas,",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/sharp-edges"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "token-integration-analyzer",
+    "kegunaan": "Token integration and implementation analyzer based on Trail of Bits' token integration checklist. Analyzes token implementations for ERC20/ERC721 conformity, c",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/token-integration-analyzer"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "variant-analysis",
+    "kegunaan": "Hunts for the other instances of a bug already found — the variants of one root cause across a codebase. Use immediately after a vulnerability, logic bug, or ba",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/variant-analysis"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "cosmos-vulnerability-scanner",
+    "kegunaan": "Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence. 25 core + 16 IBC +",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/cosmos-vulnerability-scanner"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "solana-auditor (solana-auditor-pashov)",
+    "kegunaan": "Multi-agent security audit of Solana programs written in Anchor or native Rust (Pinocchio too). Spawns 12 parallel specialist attackers (account validation, CPI",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/solana-auditor-pashov"
+  },
+  {
+    "kategori": "Bug Bounty & Keamanan",
+    "nama": "supply-chain-risk-auditor",
+    "kegunaan": "Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or archived upst",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/supply-chain-risk-auditor"
+  },
+  {
+    "kategori": "Analyst",
+    "nama": "agent-reach",
+    "kegunaan": "skill analyst dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/agent-reach"
+  },
+  {
+    "kategori": "Analyst",
+    "nama": "research (research)",
+    "kegunaan": "'This skill should be used when the user asks to",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/research"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "gsap-core",
+    "kegunaan": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion).",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/gsap-core"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "gsap-frameworks",
+    "kegunaan": "Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/gsap-frameworks"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "gsap-performance",
+    "kegunaan": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or w",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/gsap-performance"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "gsap-plugins",
+    "kegunaan": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physic",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/gsap-plugins"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "gsap-react",
+    "kegunaan": "Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with Reac",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/gsap-react"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "gsap-scrolltrigger",
+    "kegunaan": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax,",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/gsap-scrolltrigger"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "gsap-timeline",
+    "kegunaan": "Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when th",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/gsap-timeline"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "gsap-utils",
+    "kegunaan": "Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp,",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/gsap-utils"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "muse-ugc-video",
+    "kegunaan": "一步步带用户用 Muse 做真人感 AI UGC 视频：台词脚本、参考角色反推、定妆母图、分镜视频脚本、首帧、Muse 生成视频、剪辑成片。带货广告、社媒起号、推广 App、品牌内容都适用，每一步都可以手动在网页上做，也可以配好 API 自动做。用户说「做一条 UGC 视频」「AI UGC」「用 Muse 做视频」「真",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/muse-ugc-skills/skills/muse-ugc-video"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "photo-reverse-prompt",
+    "kegunaan": "把一张参考照片反推成一段能还原照片的英文生图提示词，适合拿真人手机自拍生成真实感的 AI 人物。用户发来一张照片并说「反推」「出提示词」「照着这张图写提示词」，或者在做 AI UGC 视频时需要从参考照片生成人物时使用。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/muse-ugc-skills/skills/photo-reverse-prompt"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-knowhow",
+    "kegunaan": "【仅限仓库维护者显式调用，勿自动触发】在维护者授权的只读隔离会话中研读短剧项目材料与成片，提炼脱敏创作指南、按级验证规则或降级废止旧规则。绝不用于日常短剧创作、未授权取数或媒体生成。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/maintainers/skills/short-drama-knowhow"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-assets",
+    "kegunaan": "从短剧剧本拆解并维护人物、造型、场景、道具、角色声线设定及跨场连戏锁，写入《视觉设定.md》。用于“拆角色/场景/道具”“做视觉设定”“判断沿用或新造型”“更新造型状态与声线”；不写图片或视频提示词，不负责跨文档审查或媒体生成。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-assets"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-breakdown",
+    "kegunaan": "拆解对标短剧或漫剧成片，测量集长、镜长、对白密度与留钩节奏，提炼可借鉴手法并与本项目同尺比对；也支持将成片反推为标准剧本与制作文档。用户提供视频/字幕说“拆解/对标这部剧”“把视频反推成剧本”时使用；不直接修改原创项目文档。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-breakdown"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-develop",
+    "kegunaan": "将短剧/漫剧点子、梗概、已拆解的原著材料或多集完整剧本整理为改编方案、立项简报、导演阐述、核心冲突设定与分集大纲。用户说“开发短剧”“做故事设定/分集规划”“写导演阐述”“从多集剧本补分集大纲”时使用；不含长篇拆书、项目配置或单集写作。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-develop"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-edit",
+    "kegunaan": "将已生成的短剧镜头与配音剪成成片，编写剪辑单并完成渲染验收。用于“剪成成片/套剪”“加字幕/画面文字”“统一响度”“调整成片剪辑节奏、配乐/字幕混音与渲染导出”或导出精修素材；需补素材或改故事时转回上游阶段。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-edit"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-image-prompts",
+    "kegunaan": "为角色/场景/道具设定图、视觉定调测试图、状态变化图、局部改图及需单出的首尾帧静图编写可直接复制的静态图片提示词，写入《图片提示词.md》。不负责项目级制作形态选型或 Lookdev 统筹、不拆视觉设定，也不直接调用外部模型出图。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-image-prompts"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-novel-analyze",
+    "kegunaan": "拆解长篇小说、连载网文或多章原著，完成章节索引、改编价值评估、情节提取、爽点与人物演进梳理及分集候选，移交 short-drama-develop 定改编方案。用户说“导入/拆这本小说”“分析原著”“先拆前N章”或给小说文件时使用；不写立项简报或剧本。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-novel-analyze"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-produce",
+    "kegunaan": "在创作者明确确认后，单条或按批调用已配置接口执行图片、视频、配音或配乐生成并保存产物与运行记录。用于“生成图/视频/配音/音乐”“开始跑图/跑视频”“把定稿提示词送去生成”；不写提示词、不改台词，不把预览或定稿当扣费确认。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-produce"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-review",
+    "kegunaan": "独立审查短剧原著拆解、对标拆解、大纲、剧本、视觉设定、提示词、分镜、剪辑单及已生成素材与成片，负责跨场/跨镜连戏核查（轴线、站位、视线、持物、状态与接缝）及出片问题归因。只输出审查问题单、结论与返修要求，不直接改原稿或调用生成。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-review"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-storyboard",
+    "kegunaan": "把短剧剧本和视觉设定拆成切镜有据、调度清晰并带首尾帧提示词的分镜，或快速草拟单场镜头与首帧提示词。用于拆分镜、设计镜头表、重头戏场面调度、比选分镜拍法、编写首帧或尾帧提示词；不生成媒体，不做独立连戏审查。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-storyboard"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-video-prompts",
+    "kegunaan": "把短剧分镜和首帧写成可直接复制的视频提示词，也可独立起草视频动作或成片配乐/主题曲提示词。用于文生/图生视频动作、人物表演、运镜、口型、环境动态、镜头时长与配乐提示词编写；不调生成接口、不写歌词、不改分镜起止状态。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-video-prompts"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama-write",
+    "kegunaan": "编写、修订或格式化可拍摄的短剧与漫剧单集 Markdown 剧本（保留作者原文与口吻）。用户说“写/改一集剧本”“把大纲写成剧本”“优化场景对白”“去 AI 味润色”“续写下一集”或整理现成剧本格式时使用；不负责大纲、视觉设定、分镜、提示词或终审。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama-write"
+  },
+  {
+    "kategori": "Video & Animasi",
+    "nama": "short-drama",
+    "kegunaan": "创建或继续短剧、漫剧项目，处理全局配置、制作形态选型、视觉定调（Lookdev）统筹、跨环节路由、本地创作台（Dashboard）与交付打包。用于立项、改配置、看进度、启动创作台或导出打包；单一环节的写作、设定、提示词、分镜、剪辑与审查交由对应子技能。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/drama-skills/skills/short-drama"
+  },
+  {
+    "kategori": "Coding & Dev",
+    "nama": "vercel-react-best-practices",
+    "kegunaan": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js c",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/coder/vercel-react-best-practices"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "design",
+    "kegunaan": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identit",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/design"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "design-dna",
+    "kegunaan": "Membedah",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/design-dna"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "huashu-design",
+    "kegunaan": "花叔Design——用HTML做高保真原型、幻灯片、动画、可视化与专家评审。任何新设计100%先出三个方向初稿给用户选（指定风格/品牌也不豁免），选定后才执行。触发词：做原型、App原型、微信小程序、App Store宣传图/商店截图、PPT、幻灯片、动画、设计风格、评审、做个HTML页面、UI mockup、导出MP",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/huashu-design"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "shadcn",
+    "kegunaan": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, c",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/shadcn"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "ux-evaluation",
+    "kegunaan": "Mengevaluasi UX/UI sebuah web atau app memakai heuristik usability, evaluasi berbasis tugas, uji pengguna 5 orang, dan pemeriksaan aksesibilitas dasar, lalu men",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/ux-evaluation"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "web-design-guidelines",
+    "kegunaan": "Review UI code for Web Interface Guidelines compliance. Use when asked to",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/web-design-guidelines"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "better-ui",
+    "kegunaan": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/better-ui"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "baoyu-infographic",
+    "kegunaan": "Generate professional infographics with 21 layout types and 22 visual styles. Analyzes content, recommends layout×style combinations, and generates publication-",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/visual/baoyu-infographic"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "brand",
+    "kegunaan": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand co",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/brand/brand"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "Brand Profile",
+    "kegunaan": "skill designer dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/brand/brand-profile"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "brandkit",
+    "kegunaan": "Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained fo",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/brand/brandkit"
+  },
+  {
+    "kategori": "Desain & UI",
+    "nama": "logo-design",
+    "kegunaan": "Professional logo and brand-mark design, from brief to production files. Guides discovery and the design brief, concept generation, choosing a mark type (wordma",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/brand/logo-design"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "X_Link_Summary_Routing",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/x/x_link_summary_routing"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "X_Post_Fetch",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/x/x_post_fetch"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Breakout Detector",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/breakout-detector"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Channel Analysis",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/channel-analysis"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "retention-analysis",
+    "kegunaan": "'This skill should be used when the user asks to analyse YouTube retention after a video airs, diagnose why viewers drop off, mine comments for complaints, comp",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/retention-analysis"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Thumbnail Title Optimizer",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/thumbnail-title-optimizer"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "vidiq-retention-analysis",
+    "kegunaan": "Find where and why viewers leave an authorized YouTube video using vidIQ audience-retention analytics, the transcript, watched scenes when available, and commen",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/vidiq-retention-analysis"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Youtube Thumbnail",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/youtube-thumbnail"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Yt Audience Insights",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/yt-audience-insights"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Yt Retention",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/yt-retention"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Yt Shorts",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/yt-shorts"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "yt-title-optimizer",
+    "kegunaan": "Write high-CTR YouTube and YouTube Shorts titles under 100 characters using 2026 packaging formulas (curiosity-gap, number, how-I outcome, mistake/loss, transfo",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/youtube/yt-title-optimizer"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Publish_Part_Gate",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/facebook/publish_part_gate"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Instagram_Collection_Media",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/instagram/instagram_collection_media"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "content-repurposer-sms",
+    "kegunaan": "When the user wants to turn one piece of content into multiple formats or adapt content across text-first and visual-first platforms (LinkedIn, Twitter/X, Threa",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/tiktok/content-repurposer-sms"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "social",
+    "kegunaan": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account:",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/tiktok/social-content"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "tiktok-captions",
+    "kegunaan": "Creates TikTok video scripts, SEO captions, 9:16 safe-zone layouts, and organic-to-Spark-Ads hooks when optimizing For You discovery or search intent. For paid",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/tiktok/tiktok-captions"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "tiktok-growth",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/tiktok/tiktok-growth"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "tiktok-marketing",
+    "kegunaan": "Expert TikTok marketing specialist focused on viral content creation, algorithm optimization, creator partnerships, and community building. Adapted from msitarz",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/tiktok/tiktok-marketing"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "tiktok-script",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/tiktok/tiktok-script"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "tiktok-skill",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/tiktok/tiktok-skill"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Viral Hooks (viral-hooks)",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/viral-hooks"
+  },
+  {
+    "kategori": "Konten & Sosmed",
+    "nama": "Viral Reverse Engineering (viral-reverse-engineering)",
+    "kegunaan": "skill social-media dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/viral-reverse-engineering"
+  },
+  {
+    "kategori": "Agent Learn",
+    "nama": "find-skills",
+    "kegunaan": "Helps users discover and install agent skills when they ask questions like",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/find-skills"
+  },
+  {
+    "kategori": "Agent Learn",
+    "nama": "writing-for-agents",
+    "kegunaan": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/writing-for-agents"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "ugc-ad-production",
+    "kegunaan": "Provider-independent workflow for producing UGC-style paid and social ads, creator testimonials, product demos, hooks, before/after concepts, app walkthroughs,",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/ugc-ad-production"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "ugc",
+    "kegunaan": "skill ugc dari vault sendiri",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/ugc-fal"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "reelclaw (reelclaw)",
+    "kegunaan": "Make short-form UGC video ads (TikTok, Reels, Shorts) for the product in the current repo with DansUGC ReelClaw and real human creator reactions from the DansUG",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/reelclaw"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "silent-ugc",
+    "kegunaan": "Clone viral TikTok UGC app-ad hooks with your own AI actor and app demo. Use when the user wants to recreate a viral TikTok ad, build a TikTok account around on",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/silent-ugc"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "ugc (pynk-ugc)",
+    "kegunaan": "PYNK AI UGC Studio — a guided pipeline that turns any product into a realistic 15-second UGC selfie-review ad. The skill writes the prompts, assembles the asset",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/pynk-ugc"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "muse-ugc-video (muse-ugc-video)",
+    "kegunaan": "一步步带用户用 Muse 做真人感 AI UGC 视频：台词脚本、参考角色反推、定妆母图、分镜视频脚本、首帧、Muse 生成视频、剪辑成片。带货广告、社媒起号、推广 App、品牌内容都适用，每一步都可以手动在网页上做，也可以配好 API 自动做。用户说「做一条 UGC 视频」「AI UGC」「用 Muse 做视频」「真",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/muse-ugc-skills/skills/muse-ugc-video"
+  },
+  {
+    "kategori": "UGC",
+    "nama": "photo-reverse-prompt (photo-reverse-prompt)",
+    "kegunaan": "把一张参考照片反推成一段能还原照片的英文生图提示词，适合拿真人手机自拍生成真实感的 AI 人物。用户发来一张照片并说「反推」「出提示词」「照着这张图写提示词」，或者在做 AI UGC 视频时需要从参考照片生成人物时使用。",
+    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/ugc/muse-ugc-skills/skills/photo-reverse-prompt"
   }
 ]
