@@ -34,6 +34,7 @@
 - [dsrx skill (format Zack D / in-this-town)](https://dsrx.vercel.app) — skill format video viral, klaim views tak terverifikasi
 - [finn-x-blender-mcp](https://github.com/picazo-star/finn-x-blender-mcp) — 9 skill workflow video: infografis, Kurzgesagt, peta, Minecraft 3D
 - [givemotion](https://github.com/givemotion/givemotion) — Claude bikin video animasi, open-source
+- [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) — animasi seni: 36 gaya seni + 9 tata bahasa video penjelasan, install `npx skills add alchaincyf/huashu-art-motion`
 - [huashu-motion](https://github.com/alchaincyf/huashu-motion) — film peluncuran produk + musik
 - [HyperFrames](https://github.com/heygen-com/hyperframes) — HTML jadi video motion graphics MP4
 - [linusscales video formats](http://linusscales.com) — 3 format video + prompt, klaim $26.052 tak terverifikasi

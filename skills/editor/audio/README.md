@@ -17,3 +17,4 @@
 - [speech skill (OpenAI)](https://github.com/openai/skills/tree/main/skills/.curated/speech) — sintesis narasi
 - [transcribe skill (OpenAI)](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) — transkrip audio/video + timestamp
 - [voice-clone-tts](https://github.com/x-half/voice-clone-tts) — clone suara dari klip 3-10 detik via demo VoxCPM2, tanpa API key/GPU
+- [WhisperX](https://github.com/m-bain/whisperX) — subtitle otomatis timing presisi per kata + diarization pembicara
