@@ -4222,5 +4222,23 @@
     "nama": "heditor",
     "kegunaan": "Edit video talking-head, kelas, live, atau podcast jadi Reel/Short/TikTok vertikal 1080x1920, atau video panjang.",
     "github": "https://github.com/pycodebr/heditor"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "huashu-art-motion",
+    "kegunaan": "Bikin animasi video dengan kode: 36 gaya seni, shot list, render per adegan, dan QA anti-slideshow.",
+    "github": "https://github.com/alchaincyf/huashu-art-motion"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "WhisperX",
+    "kegunaan": "Transkripsi audio jadi teks dengan timestamp per kata, buat subtitle yang sinkron persis.",
+    "github": "https://github.com/m-bain/whisperX"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "react-postprocessing",
+    "kegunaan": "Efek post-processing 3D di React Three Fiber: bloom, blur, dan efek visual layar lainnya.",
+    "github": "https://github.com/pmndrs/react-postprocessing"
   }
 ]

@@ -703,3 +703,6 @@ kategori,nama,kegunaan,github
 🗂️ Office,obsidian-markdown,"Buat dan edit Markdown khas Obsidian: wikilink, embed, callout, dan properties.",https://github.com/obsidianmd/obsidian-skills
 ✂️ Clipper,edit-reel,"Ubah video talking-head mentah jadi reel pendek rapi (Reels, TikTok, Shorts) dengan subtitle karaoke per kata, semua bahasa.",https://github.com/artemisln/edit-reel
 ✂️ Clipper,heditor,"Edit video talking-head, kelas, live, atau podcast jadi Reel/Short/TikTok vertikal 1080x1920, atau video panjang.",https://github.com/pycodebr/heditor
+🎬 Editor,huashu-art-motion,"Bikin animasi video dengan kode: 36 gaya seni, shot list, render per adegan, dan QA anti-slideshow.",https://github.com/alchaincyf/huashu-art-motion
+🎬 Editor,WhisperX,"Transkripsi audio jadi teks dengan timestamp per kata, buat subtitle yang sinkron persis.",https://github.com/m-bain/whisperX
+🎬 Editor,react-postprocessing,"Efek post-processing 3D di React Three Fiber: bloom, blur, dan efek visual layar lainnya.",https://github.com/pmndrs/react-postprocessing
