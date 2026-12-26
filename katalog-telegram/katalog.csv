@@ -308,12 +308,12 @@ kategori,nama,kegunaan,github
 🎬 Editor,Cc Motion Design,skill editor motion dari vault sendiri,https://github.com/LottieFiles/motion-design-skill
 🎬 Editor,Choreograph,mengoordinasikan elemen yang beranimasi bersama,https://github.com/emilkowalski/skills
 🎬 Editor,Claude Animated Short Film,film animasi pendek dari nol sampai render,https://github.com/sonlovinbot-team/Muse-animated-short-film
-✂️ Clipper,Clips,"Turns one long video (YouTube link, podcast, webinar, livestream, or a local file) into finished vertical shorts. Use when the user says long to short, repurpos",https://github.com/Melvynx/video-agent-skills
+✂️ Clipper,Clips,"Ubah satu video panjang (YouTube, podcast, webinar, livestream, atau file lokal) jadi Shorts vertikal siap tayang.",https://github.com/Melvynx/video-agent-skills
 🎬 Editor,Cliptalk Motion Graphics,motion graphics video dengan kode,https://github.com/Cliptalk/claude-motion-graphics
 🎬 Editor,Creative Aldi Stickman Animation,animasi stickman 2D sinkron narasi,https://github.com/aldisansss/creative-aldi-stickman-animation
 🎬 Editor,Directing Stickman Videos,storyboard dan prompt video stickman,https://github.com/kaomei/stickman-video-director
 🎬 Editor,Draw Stickman 2d3d,short vertikal stickman 2D di dunia 3D,https://github.com/ashtypa/Stickman-Draw-Skill-CLAUDE-
-✂️ Clipper,Edit Video,"Edit Reels, TikToks and YouTube Shorts from a brief, footage or reference: cut, captions, sound, motion graphics, safe areas and review of the encoded export. T",https://github.com/alisadiq-ai/favstash-ai-video-editing-skills
+✂️ Clipper,Edit Video,"Edit Reels, TikTok, dan YouTube Shorts dari brief, footage, atau referensi: potong, caption, suara, motion graphics, area aman, dan cek hasil ekspor.",https://github.com/alisadiq-ai/favstash-ai-video-editing-skills
 🎬 Editor,Explainer Video,meniru gaya visual channel explainer terkenal,https://github.com/doorlessai/explainer-video
 🎬 Editor,Find Animation Opportunities,mencari UI yang layak dianimasikan,https://github.com/emilkowalski/skills
 🎬 Editor,Fixing Motion Performance,audit dan perbaiki performa animasi,https://github.com/ibelick/ui-skills
@@ -701,5 +701,5 @@ kategori,nama,kegunaan,github
 🗂️ Office,obsidian-cli,"Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme deve",https://github.com/obsidianmd/obsidian-skills
 🗂️ Office,obsidian-headless,"Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian",https://github.com/obsidianmd/obsidian-skills
 🗂️ Office,obsidian-markdown,"Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in",https://github.com/obsidianmd/obsidian-skills
-✂️ Clipper,edit-reel,"Edit a raw talking-head video into a polished short-form reel (Instagram Reels, TikTok, YouTube Shorts) with word-by-word karaoke subtitles in any language, inc",https://github.com/artemisln/edit-reel
-✂️ Clipper,heditor,"'Use when the user wants to edit a talking-head, class, live or podcast video into a vertical Reel/Short/TikTok (1080x1920), or a long-form video (vídeo longo,",https://github.com/pycodebr/heditor
+✂️ Clipper,edit-reel,"Ubah video talking-head mentah jadi reel pendek rapi (Reels, TikTok, Shorts) dengan subtitle karaoke per kata, semua bahasa.",https://github.com/artemisln/edit-reel
+✂️ Clipper,heditor,"Edit video talking-head, kelas, live, atau podcast jadi Reel/Short/TikTok vertikal 1080x1920, atau video panjang.",https://github.com/pycodebr/heditor

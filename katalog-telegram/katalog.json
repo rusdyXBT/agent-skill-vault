@@ -1856,7 +1856,7 @@
   {
     "kategori": "✂️ Clipper",
     "nama": "Clips",
-    "kegunaan": "Turns one long video (YouTube link, podcast, webinar, livestream, or a local file) into finished vertical shorts. Use when the user says long to short, repurpos",
+    "kegunaan": "Ubah satu video panjang (YouTube, podcast, webinar, livestream, atau file lokal) jadi Shorts vertikal siap tayang.",
     "github": "https://github.com/Melvynx/video-agent-skills"
   },
   {
@@ -1886,7 +1886,7 @@
   {
     "kategori": "✂️ Clipper",
     "nama": "Edit Video",
-    "kegunaan": "Edit Reels, TikToks and YouTube Shorts from a brief, footage or reference: cut, captions, sound, motion graphics, safe areas and review of the encoded export. T",
+    "kegunaan": "Edit Reels, TikTok, dan YouTube Shorts dari brief, footage, atau referensi: potong, caption, suara, motion graphics, area aman, dan cek hasil ekspor.",
     "github": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills"
   },
   {
@@ -4214,13 +4214,13 @@
   {
     "kategori": "✂️ Clipper",
     "nama": "edit-reel",
-    "kegunaan": "Edit a raw talking-head video into a polished short-form reel (Instagram Reels, TikTok, YouTube Shorts) with word-by-word karaoke subtitles in any language, inc",
+    "kegunaan": "Ubah video talking-head mentah jadi reel pendek rapi (Reels, TikTok, Shorts) dengan subtitle karaoke per kata, semua bahasa.",
     "github": "https://github.com/artemisln/edit-reel"
   },
   {
     "kategori": "✂️ Clipper",
     "nama": "heditor",
-    "kegunaan": "'Use when the user wants to edit a talking-head, class, live or podcast video into a vertical Reel/Short/TikTok (1080x1920), or a long-form video (vídeo longo,",
+    "kegunaan": "Edit video talking-head, kelas, live, atau podcast jadi Reel/Short/TikTok vertikal 1080x1920, atau video panjang.",
     "github": "https://github.com/pycodebr/heditor"
   }
 ]
