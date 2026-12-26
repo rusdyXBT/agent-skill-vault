@@ -2107,12 +2107,6 @@
   },
   {
     "kategori": "🎬 Editor",
-    "nama": "Motion Design",
-    "kegunaan": "Prinsip motion design untuk membuat animasi dan transisi terasa enak dilihat.",
-    "github": "https://github.com/LottieFiles/motion-design-skill"
-  },
-  {
-    "kategori": "🎬 Editor",
     "nama": "Motion Foundations",
     "kegunaan": "Fondasi motion dan animasi untuk aplikasi React/Next.js.",
     "github": "https://github.com/affaan-m/ECC"
@@ -4246,5 +4240,71 @@
     "nama": "AutoClip",
     "kegunaan": "AI clipping lokal alternatif OpusClip: video panjang (podcast, wawancara, kursus) otomatis jadi klip pendek + subtitle, cover, dan caption.",
     "github": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "lottie-web",
+    "kegunaan": "Putar animasi Lottie (JSON dari After Effects) di web, Android, iOS, dan React Native.",
+    "github": "https://github.com/airbnb/lottie-web"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "konva",
+    "kegunaan": "Library canvas 2D buat editor desain, gambar interaktif, drag-drop, dan animasi di web.",
+    "github": "https://github.com/konvajs/konva"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "motion",
+    "kegunaan": "Library animasi web (eks Framer Motion): animasi UI, gesture, layout, dan scroll yang mulus.",
+    "github": "https://github.com/motiondivision/motion"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "lume",
+    "kegunaan": "Framework web component buat bikin grafis 2D/3D dan animasi pakai HTML/CSS.",
+    "github": "https://github.com/lume/lume"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "manim",
+    "kegunaan": "Mesin animasi matematika Python buat video penjelasan ala 3Blue1Brown.",
+    "github": "https://github.com/ManimCommunity/manim"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "gifenc",
+    "kegunaan": "Encoder GIF cepat dan ringan di JavaScript buat bikin GIF dari frame canvas/video.",
+    "github": "https://github.com/mattdesl/gifenc"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "ola",
+    "kegunaan": "Animasi angka/nilai yang mulus (smooth interpolation) buat UI dan visualisasi data.",
+    "github": "https://github.com/franciscop/ola"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "two.js",
+    "kegunaan": "Library gambar dan animasi 2D di web, render ke SVG, canvas, atau WebGL.",
+    "github": "https://github.com/jonobr1/two.js"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "motion-canvas",
+    "kegunaan": "Bikin animasi dan video penjelasan pakai TypeScript dengan preview editor visual.",
+    "github": "https://github.com/motion-canvas/motion-canvas"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "shifty",
+    "kegunaan": "Mesin tweening JavaScript ringan buat animasi nilai dengan easing.",
+    "github": "https://github.com/jeremyckahn/shifty"
+  },
+  {
+    "kategori": "🎬 Editor",
+    "nama": "TweenJS",
+    "kegunaan": "Library tween/animasi JavaScript dari CreateJS buat gerakin objek HTML5/canvas.",
+    "github": "https://github.com/CreateJS/TweenJS"
   }
 ]

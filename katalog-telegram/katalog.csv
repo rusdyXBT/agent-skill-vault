@@ -350,7 +350,6 @@ kategori,nama,kegunaan,github
 🎬 Editor,Minecraft Story,Membuat video cerita Minecraft vertikal dengan Remotion.,https://github.com/fahniazz/claude-shorts-skills
 🎬 Editor,Mirroring Reference Video,Tiru struktur dan gaya video referensi untuk membuat video serupa.,https://github.com/adimaulanat/claude-skills
 🎬 Editor,Motion Advanced,Pola motion lanjutan untuk antarmuka React dan Next.js.,https://github.com/affaan-m/ECC
-🎬 Editor,Motion Design,Prinsip motion design untuk membuat animasi dan transisi terasa enak dilihat.,https://github.com/LottieFiles/motion-design-skill
 🎬 Editor,Motion Foundations,Fondasi motion dan animasi untuk aplikasi React/Next.js.,https://github.com/affaan-m/ECC
 🎬 Editor,Motion Patterns,Pola animasi siap produksi untuk React dan Next.js.,https://github.com/affaan-m/ECC
 🎬 Editor,Muse Video Skill,"Rancang konsep, naskah, dan storyboard proyek video seperti iklan atau film pendek.",https://github.com/LuoJiangYong/muse-video-skill
@@ -707,3 +706,14 @@ kategori,nama,kegunaan,github
 🎬 Editor,WhisperX,"Transkripsi audio jadi teks dengan timestamp per kata, buat subtitle yang sinkron persis.",https://github.com/m-bain/whisperX
 🎬 Editor,react-postprocessing,"Efek post-processing 3D di React Three Fiber: bloom, blur, dan efek visual layar lainnya.",https://github.com/pmndrs/react-postprocessing
 ✂️ Clipper,AutoClip,"AI clipping lokal alternatif OpusClip: video panjang (podcast, wawancara, kursus) otomatis jadi klip pendek + subtitle, cover, dan caption.",https://github.com/zhouxiaoka/autoclip
+🎬 Editor,lottie-web,"Putar animasi Lottie (JSON dari After Effects) di web, Android, iOS, dan React Native.",https://github.com/airbnb/lottie-web
+🎬 Editor,konva,"Library canvas 2D buat editor desain, gambar interaktif, drag-drop, dan animasi di web.",https://github.com/konvajs/konva
+🎬 Editor,motion,"Library animasi web (eks Framer Motion): animasi UI, gesture, layout, dan scroll yang mulus.",https://github.com/motiondivision/motion
+🎬 Editor,lume,Framework web component buat bikin grafis 2D/3D dan animasi pakai HTML/CSS.,https://github.com/lume/lume
+🎬 Editor,manim,Mesin animasi matematika Python buat video penjelasan ala 3Blue1Brown.,https://github.com/ManimCommunity/manim
+🎬 Editor,gifenc,Encoder GIF cepat dan ringan di JavaScript buat bikin GIF dari frame canvas/video.,https://github.com/mattdesl/gifenc
+🎬 Editor,ola,Animasi angka/nilai yang mulus (smooth interpolation) buat UI dan visualisasi data.,https://github.com/franciscop/ola
+🎬 Editor,two.js,"Library gambar dan animasi 2D di web, render ke SVG, canvas, atau WebGL.",https://github.com/jonobr1/two.js
+🎬 Editor,motion-canvas,Bikin animasi dan video penjelasan pakai TypeScript dengan preview editor visual.,https://github.com/motion-canvas/motion-canvas
+🎬 Editor,shifty,Mesin tweening JavaScript ringan buat animasi nilai dengan easing.,https://github.com/jeremyckahn/shifty
+🎬 Editor,TweenJS,Library tween/animasi JavaScript dari CreateJS buat gerakin objek HTML5/canvas.,https://github.com/CreateJS/TweenJS

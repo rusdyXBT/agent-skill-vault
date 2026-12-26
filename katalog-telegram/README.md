@@ -3,7 +3,7 @@
 Data katalog bot Telegram @ToinkGuide_Bot. Bot mengambil `katalog.json`
 dari folder ini (cache GitHub raw maks 5 menit + cache Worker 1 menit).
 
-**Total sekarang: 708 skill, 12 kategori** (26 Des 2026).
+**Total sekarang: 718 skill, 12 kategori** (26 Des 2026).
 
 ## File
 - `katalog.json` — data yang dibaca bot. Ini sumber kebenaran jumlah skill.
@@ -15,7 +15,7 @@ dari folder ini (cache GitHub raw maks 5 menit + cache Worker 1 menit).
 
 ## Kategori dan jumlah
 - 🛡️ Bug Bounty — 267
-- 🎬 Editor — 143
+- 🎬 Editor — 153
 - 💻 Coder — 84
 - 📱 Social Media — 48
 - ✍️ Naskah — 43
@@ -26,7 +26,7 @@ dari folder ini (cache GitHub raw maks 5 menit + cache Worker 1 menit).
 - 🧠 Agent Learn — 12
 - 🗂️ Office — 8
 - ✂️ Clipper — 5
-- Total — 708
+- Total — 718
 
 ## Aturan
 - Tiap skill wajib tampil dengan link GitHub-nya, utamakan repo sumber asli.
