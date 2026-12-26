@@ -729,7 +729,7 @@ kategori,nama,kegunaan,github
 🗂️ Office,obsidian-headless,"Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian",https://github.com/obsidianmd/obsidian-skills
 🗂️ Office,obsidian-markdown,"Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in",https://github.com/obsidianmd/obsidian-skills
 ✂️ Clipper,edit-reel,"Edit a raw talking-head video into a polished short-form reel (Instagram Reels, TikTok, YouTube Shorts) with word-by-word karaoke subtitles in any language, inc",https://github.com/artemisln/edit-reel
-📦 Collections,heditor,"'Use when the user wants to edit a talking-head, class, live or podcast video into a vertical Reel/Short/TikTok (1080x1920), or a long-form video (vídeo longo,",https://github.com/pycodebr/heditor
+✂️ Clipper,heditor,"'Use when the user wants to edit a talking-head, class, live or podcast video into a vertical Reel/Short/TikTok (1080x1920), or a long-form video (vídeo longo,",https://github.com/pycodebr/heditor
 🧰 Tools,Instagram Collection Media,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/instagram_collection_media
 🧰 Tools,Ios Pdf Reading,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/ios_pdf_reading
 🧰 Tools,Opencode Delegation,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation
