@@ -4240,5 +4240,11 @@
     "nama": "react-postprocessing",
     "kegunaan": "Efek post-processing 3D di React Three Fiber: bloom, blur, dan efek visual layar lainnya.",
     "github": "https://github.com/pmndrs/react-postprocessing"
+  },
+  {
+    "kategori": "✂️ Clipper",
+    "nama": "AutoClip",
+    "kegunaan": "AI clipping lokal alternatif OpusClip: video panjang (podcast, wawancara, kursus) otomatis jadi klip pendek + subtitle, cover, dan caption.",
+    "github": "https://github.com/zhouxiaoka/autoclip"
   }
 ]

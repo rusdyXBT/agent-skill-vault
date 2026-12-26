@@ -706,3 +706,4 @@ kategori,nama,kegunaan,github
 🎬 Editor,huashu-art-motion,"Bikin animasi video dengan kode: 36 gaya seni, shot list, render per adegan, dan QA anti-slideshow.",https://github.com/alchaincyf/huashu-art-motion
 🎬 Editor,WhisperX,"Transkripsi audio jadi teks dengan timestamp per kata, buat subtitle yang sinkron persis.",https://github.com/m-bain/whisperX
 🎬 Editor,react-postprocessing,"Efek post-processing 3D di React Three Fiber: bloom, blur, dan efek visual layar lainnya.",https://github.com/pmndrs/react-postprocessing
+✂️ Clipper,AutoClip,"AI clipping lokal alternatif OpusClip: video panjang (podcast, wawancara, kursus) otomatis jadi klip pendek + subtitle, cover, dan caption.",https://github.com/zhouxiaoka/autoclip
