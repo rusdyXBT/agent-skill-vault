@@ -1908,7 +1908,7 @@
     "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/clipper-skill"
   },
   {
-    "kategori": "🎬 Editor",
+    "kategori": "✂️ Clipper",
     "nama": "Clips",
     "kegunaan": "Turns one long video (YouTube link, podcast, webinar, livestream, or a local file) into finished vertical shorts. Use when the user says long to short, repurpos",
     "github": "https://github.com/Melvynx/video-agent-skills"
@@ -1938,7 +1938,7 @@
     "github": "https://github.com/ashtypa/Stickman-Draw-Skill-CLAUDE-"
   },
   {
-    "kategori": "🎬 Editor",
+    "kategori": "✂️ Clipper",
     "nama": "Edit Video",
     "kegunaan": "Edit Reels, TikToks and YouTube Shorts from a brief, footage or reference: cut, captions, sound, motion graphics, safe areas and review of the encoded export. T",
     "github": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills"
@@ -4374,7 +4374,7 @@
     "github": "https://github.com/obsidianmd/obsidian-skills"
   },
   {
-    "kategori": "📦 Collections",
+    "kategori": "✂️ Clipper",
     "nama": "edit-reel",
     "kegunaan": "Edit a raw talking-head video into a polished short-form reel (Instagram Reels, TikTok, YouTube Shorts) with word-by-word karaoke subtitles in any language, inc",
     "github": "https://github.com/artemisln/edit-reel"
