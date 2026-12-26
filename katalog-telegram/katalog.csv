@@ -25,11 +25,7 @@ kategori,nama,kegunaan,github
 🛡️ Bug Bounty,aws-cloud-pentesting,"AWS offensive testing — account and principal identification, IAM enumeration, resource discovery across all regions (S3, EC2, ECS, Lambda, API Gateway, Secrets",https://github.com/xalgorix/xalgorix/tree/main/internal/tools/skills/data/cloud-security/aws-cloud-pentesting
 🛡️ Bug Bounty,azure-entra-cloud-pentesting,"Azure and Entra ID offensive testing — tenant discovery via OpenID metadata, users, service principals, managed identities, application registrations, Microsoft",https://github.com/xalgorix/xalgorix/tree/main/internal/tools/skills/data/cloud-security/azure-entra-cloud-pentesting
 🛡️ Bug Bounty,Bb Think Beyond Obvious,skill bug-bounty dari vault sendiri,https://github.com/emadshanab/Think-Beyond-the-Obvious-be-ambitious
-🛡️ Bug Bounty,bb-electron-audit,"Use when auditing an Electron / desktop app statically — asar extraction, shell.openExternal, preload / contextBridge, contextIsolation, custom scheme handler,",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/bb-electron-audit
-🛡️ Bug Bounty,bb-firmware-audit,"Use when analyzing router / IoT / camera firmware or an embedded binary — after bb-version-cve-precheck, to run the unpack → triage → grep-hunt → graded-report",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/bb-firmware-audit
 🛡️ Bug Bounty,bb-methodology,"Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-",https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/bb-methodology
-🛡️ Bug Bounty,bb-program-parser,"Parse halaman program bounty secara umum (Immunefi, self-hosted, HackerOne, Bugcrowd, Intigriti) untuk mengekstrak angka kunci: max reward realistis, cara bayar",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/bb-program-parser
-🛡️ Bug Bounty,bb-version-cve-precheck,"Use when starting analysis of software, firmware, native apps, mobile apps, SDKs, SaaS/cloud targets, downloading firmware, initializing a target, or before han",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/bb-version-cve-precheck
 🛡️ Bug Bounty,behavioral-state-analysis,"Token-efficient smart contract security auditing via Behavioral State Analysis (BSA). Scopes analysis to contract type, runs only relevant threat engines, and u",https://github.com/quillai-network/quillshield_skills/tree/main/plugins/behavioral-state-analysis/skills/behavioral-state-analysis
 🛡️ Bug Bounty,Breach Patterns,pelajaran dari disclosure breach publik,https://github.com/briiirussell/cybersecurity-skills
 🛡️ Bug Bounty,bsc-contract-audit,"Evidence-based due-diligence audit for BNB Smart Chain (chain 56) token contracts, NFT mints, and deposit-refund",https://github.com/setyamickala/bsc-contract-audit-skill/tree/main/skills/bsc-contract-audit
@@ -61,9 +57,7 @@ kategori,nama,kegunaan,github
 🛡️ Bug Bounty,Cvss Scoring,vektor CVSS v4.0 dari deskripsi,https://github.com/trailofbits/skills
 🛡️ Bug Bounty,cvss-scorer,"Computes an exact CVSS v3.1 base score and vector from a vulnerability description infers metrics from context, asks one sharp question only when ambiguity woul",https://github.com/rifteo/skills/tree/main/cvss-scorer
 🛡️ Bug Bounty,cvss-scoring,"Produces CVSS v4.0 vector strings from plain-text vulnerability descriptions by systematically evaluating base metrics. Use when scoring a vulnerability, genera",https://github.com/trailofbits/skills/tree/main/plugins/cvss-scoring/skills/cvss-scoring
-🛡️ Bug Bounty,dedup-prior-art-check,"Use before spending real effort on a bug-bounty lead, and again immediately before submitting a finding, to prove the vulnerability and its specific composite c",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/dedup-prior-art-check
 🛡️ Bug Bounty,defi-attack-patterns,skill bug-bounty dari vault sendiri,https://github.com/yaklang/hack-skills/tree/main/skills/defi-attack-patterns
-🛡️ Bug Bounty,defi-expert,skill bug-bounty dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/defi-expert
 🛡️ Bug Bounty,Diagnosing Bugs,loop diagnosis bug sulit/regresi performa,https://github.com/mattpocock/skills
 🛡️ Bug Bounty,differential-review,"Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by co",https://github.com/trailofbits/skills/tree/main/plugins/differential-review/skills/differential-review
 🛡️ Bug Bounty,dimensional-analysis,Audits code for unit and decimal-scaling bugs and annotates it with dimensional comments recording the units of each value. Use when someone asks to audit or re,https://github.com/trailofbits/skills/tree/main/plugins/dimensional-analysis/skills/dimensional-analysis
@@ -200,8 +194,6 @@ kategori,nama,kegunaan,github
 🛡️ Bug Bounty,Nucleifuzzer Safe,fuzzing endpoint Nuclei dalam scope,https://github.com/0xKayala/NucleiFuzzer
 🛡️ Bug Bounty,offensive-mobile,"Mobile (Android + iOS) application penetration testing methodology. Covers static analysis (apktool/jadx for Android, class-dump/Hopper/IDA for iOS), dynamic in",https://github.com/SnailSploit/Claude-Red
 🛡️ Bug Bounty,offensive-osint,"Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: subdomain enum, Grap",https://github.com/elementalsouls/Claude-BugHunter
-🛡️ Bug Bounty,On-Chain Safety Rails,"Use this whenever signing, broadcasting, approving, swapping, bridging, staking, or otherwise moving on-chain value — always-on safety rails for keys, user-fund",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/onchain-safety-rails
-🛡️ Bug Bounty,Onchain_Amount_Verification,skill bug-bounty dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/onchain_amount_verification
 🛡️ Bug Bounty,oracle-flashloan-analysis,"Detects price oracle manipulation and flash loan attack vectors in DeFi smart contracts. Classifies oracle trust models (Chainlink, TWAP, spot price, custom), i",https://github.com/quillai-network/quillshield_skills
 🛡️ Bug Bounty,origin-ip-discovery,"Discover origin IPs behind CDN/WAF via favicon hash, DNS history, and SSL certs.",https://github.com/uphiago/recon-skills
 🛡️ Bug Bounty,osint-methodology,"Plan and run OSINT for authorized red-team reconnaissance and external attack-surface assessments. Use for seed discovery, asset expansion and enrichment, expos",https://github.com/elementalsouls/Claude-BugHunter
@@ -316,17 +308,14 @@ kategori,nama,kegunaan,github
 🎬 Editor,Cc Motion Design,skill editor motion dari vault sendiri,https://github.com/LottieFiles/motion-design-skill
 🎬 Editor,Choreograph,mengoordinasikan elemen yang beranimasi bersama,https://github.com/emilkowalski/skills
 🎬 Editor,Claude Animated Short Film,film animasi pendek dari nol sampai render,https://github.com/sonlovinbot-team/Muse-animated-short-film
-✂️ Clipper,Clipper Skill,skill editor motion dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/clipper-skill
 ✂️ Clipper,Clips,"Turns one long video (YouTube link, podcast, webinar, livestream, or a local file) into finished vertical shorts. Use when the user says long to short, repurpos",https://github.com/Melvynx/video-agent-skills
 🎬 Editor,Cliptalk Motion Graphics,motion graphics video dengan kode,https://github.com/Cliptalk/claude-motion-graphics
 🎬 Editor,Creative Aldi Stickman Animation,animasi stickman 2D sinkron narasi,https://github.com/aldisansss/creative-aldi-stickman-animation
 🎬 Editor,Directing Stickman Videos,storyboard dan prompt video stickman,https://github.com/kaomei/stickman-video-director
 🎬 Editor,Draw Stickman 2d3d,short vertikal stickman 2D di dunia 3D,https://github.com/ashtypa/Stickman-Draw-Skill-CLAUDE-
 ✂️ Clipper,Edit Video,"Edit Reels, TikToks and YouTube Shorts from a brief, footage or reference: cut, captions, sound, motion graphics, safe areas and review of the encoded export. T",https://github.com/alisadiq-ai/favstash-ai-video-editing-skills
-🎬 Editor,Enhance Prompt,skill editor motion dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/enhance-prompt
 🎬 Editor,Explainer Video,meniru gaya visual channel explainer terkenal,https://github.com/doorlessai/explainer-video
 🎬 Editor,Find Animation Opportunities,mencari UI yang layak dianimasikan,https://github.com/emilkowalski/skills
-🎬 Editor,Finished_Video_Calibration,skill editor motion dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/finished_video_calibration
 🎬 Editor,Fixing Motion Performance,audit dan perbaiki performa animasi,https://github.com/ibelick/ui-skills
 🎬 Editor,Footage Effects,skill editor motion dari vault sendiri,https://github.com/vargHQ/skills
 🎬 Editor,Fruit Drama,short 3D berkepala buah format 9:16,https://github.com/flowith-ai/viral-shorts-kit
@@ -349,7 +338,6 @@ kategori,nama,kegunaan,github
 🎬 Editor,gsap-utils,"Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp,",https://github.com/greensock/gsap-skills
 🎬 Editor,Hook Reel,reel bedah hook dari video viral,https://github.com/dovudhusan/viral-hook-reels-skill
 🎬 Editor,Hook Writer,menulis hook pembuka konten sosial,https://github.com/social-media-skills/skills
-🎬 Editor,Humanize Audio,skill editor audio dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/audio/humanize-audio
 🎬 Editor,Hyperframes,membuat/mengedit/render video HyperFrames,https://github.com/heygen-com/hyperframes
 🎬 Editor,Hyperframes CLI,CLI HyperFrames untuk scaffold sampai render,https://github.com/heygen-com/hyperframes
 🎬 Editor,Hyperframes Registry,blok/komponen HyperFrames siap pakai,https://github.com/heygen-com/hyperframes
@@ -463,7 +451,6 @@ kategori,nama,kegunaan,github
 💻 Coder,memory-leak-debugging,"Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM errors, or wants to capture, compare, or",https://github.com/ChromeDevTools/chrome-devtools-mcp
 💻 Coder,Mobile Native,web app terasa native di ponsel,https://github.com/emilkowalski/skills
 💻 Coder,openapi-spec-generation,"Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creating API documentation, generating SDKs, o",https://github.com/wshobson/agents
-💻 Coder,Opencode_Delegation,skill coder dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/coder/opencode_delegation
 💻 Coder,Pashov Solidity Auditor,audit keamanan Solidity saat develop,https://github.com/pashov/skills
 💻 Coder,playwright-cli,"Automate browser interactions, test web pages and work with Playwright tests.",https://github.com/microsoft/playwright-cli
 💻 Coder,post-patch-validation,skill coder dari vault sendiri,https://github.com/trailofbits/skills
@@ -473,7 +460,6 @@ kategori,nama,kegunaan,github
 💻 Coder,prove-patch,Use when a local security patch commit needs independent scoped and three-arm proof.,https://github.com/trailofbits/skills
 💻 Coder,reproduce-bug,Use when a named runtime or compiler bug in a local repository needs independent reproduction.,https://github.com/trailofbits/skills
 💻 Coder,Retro,retrospektif sesi coding,https://github.com/mattpocock/skills
-💻 Coder,Roblox_Rojo_Publish_Verification,skill coder dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/coder/roblox_rojo_publish_verification
 💻 Coder,Rust Review,review keamanan Rust,https://github.com/trailofbits/skills
 💻 Coder,sarif-parsing,skill coder dari vault sendiri,https://github.com/trailofbits/skills
 💻 Coder,security-and-hardening,"Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or externa",https://github.com/addyosmani/agent-skills
@@ -483,7 +469,6 @@ kategori,nama,kegunaan,github
 💻 Coder,shipping-and-launch,"Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-laun",https://github.com/addyosmani/agent-skills
 💻 Coder,Skill Creator,membuat/memodifikasi skill,https://github.com/anthropics/skills
 💻 Coder,Solidity Auditor,audit keamanan Solidity,https://github.com/pashov/skills
-💻 Coder,Space_Live_Data,skill coder dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/coder/space_live_data
 💻 Coder,spec-to-code-compliance,"Check code against the documentation that specifies it - which requirements hold, which the code contradicts, which are absent, and what the code does that no d",https://github.com/trailofbits/skills
 💻 Coder,Sui Move Security Review,audit kode Move di Sui,https://github.com/MystenLabs/sui
 💻 Coder,supabase,"Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libra",https://github.com/supabase/agent-skills
@@ -521,7 +506,6 @@ kategori,nama,kegunaan,github
 📱 Social Media,DOCX,membuat/mengedit dokumen Word,https://github.com/anthropics/skills
 📱 Social Media,Hook Machine,skill social-media dari vault sendiri,https://github.com/Mohcen56/ytb-research-skills
 📱 Social Media,Humanizer,membuat teks AI terdengar natural,https://github.com/blader/humanizer
-📱 Social Media,Instagram_Collection_Media,skill social-media dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/instagram/instagram_collection_media
 📱 Social Media,launch,"When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta",https://github.com/coreyhaines31/marketingskills
 📱 Social Media,lead-magnets,"When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templ",https://github.com/coreyhaines31/marketingskills
 📱 Social Media,offers,"When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, sca",https://github.com/coreyhaines31/marketingskills
@@ -530,7 +514,6 @@ kategori,nama,kegunaan,github
 📱 Social Media,pricing,"When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-",https://github.com/coreyhaines31/marketingskills
 📱 Social Media,product-marketing,"When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether",https://github.com/coreyhaines31/marketingskills
 📱 Social Media,prospecting,"When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers",https://github.com/coreyhaines31/marketingskills
-📱 Social Media,Publish_Part_Gate,skill social-media dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/facebook/publish_part_gate
 📱 Social Media,Reddit Reading,membaca/merangkum thread Reddit,https://github.com/NousResearch/hermes-agent
 📱 Social Media,Research,riset dari sumber primer tepercaya,https://github.com/mattpocock/skills
 📱 Social Media,retention-analysis,"'This skill should be used when the user asks to analyse YouTube retention after a video airs, diagnose why viewers drop off, mine comments for complaints, comp",https://github.com/artempierce/art-lab
@@ -551,8 +534,6 @@ kategori,nama,kegunaan,github
 📱 Social Media,Viral Reverse Engineering (viral-reverse-engineering),skill social-media dari vault sendiri,https://github.com/social-media-skills/skills
 📱 Social Media,Viral Short Form,skill social-media dari vault sendiri,https://github.com/vyralcontent/content-skills
 📱 Social Media,Viral Short Form Ideas,skill social-media dari vault sendiri,https://github.com/vyralcontent/content-skills
-📱 Social Media,X_Link_Summary_Routing,skill social-media dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/x/x_link_summary_routing
-📱 Social Media,X_Post_Fetch,skill social-media dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/x/x_post_fetch
 📱 Social Media,XLSX,mengelola spreadsheet XLSX,https://github.com/anthropics/skills
 📱 Social Media,Youtube Thumbnail,skill social-media dari vault sendiri,https://github.com/charlie947/social-media-skills
 📱 Social Media,Yt Audience Insights,skill social-media dari vault sendiri,https://github.com/sergebulaev/youtube-skills
@@ -571,7 +552,6 @@ kategori,nama,kegunaan,github
 🎨 Designer,Canvas Design,karya visual PNG/PDF,https://github.com/anthropics/skills
 🎨 Designer,Codebase Design,kosakata desain modul mendalam,https://github.com/mattpocock/skills
 🎨 Designer,design,"Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identit",https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-🎨 Designer,design-dna,Membedah,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/design-dna
 🎨 Designer,Diagram Design,diagram arsitektur/flowchart/ER dan lainnya,https://github.com/cathrynlavery/diagram-design
 🎨 Designer,Emil Design Eng,filosofi design engineering Emil Kowalski,https://github.com/emilkowalski/skills
 🎨 Designer,Frontend Design,panduan desain visual UI,https://github.com/anthropics/skills
@@ -583,7 +563,6 @@ kategori,nama,kegunaan,github
 🎨 Designer,Theme Factory,styling artefak dengan tema,https://github.com/anthropics/skills
 🎨 Designer,UI UX Pro Max,kecerdasan desain UI web/mobile/desktop,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 🎨 Designer,Unslop,mengubah UI ala AI jadi berkarakter,https://github.com/heydamir/unslop
-🎨 Designer,ux-evaluation,"Mengevaluasi UX/UI sebuah web atau app memakai heuristik usability, evaluasi berbasis tugas, uji pengguna 5 orang, dan pemeriksaan aksesibilitas dasar, lalu men",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/ux-evaluation
 🎨 Designer,Web Design Guidelines,pedoman desain web Vercel,https://github.com/vercel-labs/agent-skills
 🎨 Designer,web-design-guidelines,Review UI code for Web Interface Guidelines compliance. Use when asked to,https://github.com/vercel-labs/agent-skills
 📈 Trading,Airdrop Hunting Guide,panduan berburu airdrop aman,https://github.com/Sperax/sperax-skills
@@ -649,7 +628,6 @@ kategori,nama,kegunaan,github
 ✍️ Naskah,Indonesia Eyd Writing Skill,skill naskah dari vault sendiri,https://github.com/fathurwithyou/indonesia-eyd-writing-skill
 ✍️ Naskah,joke-engineering,"'Diagnose and improve humor using systems thinking. Use when jokes fall flat, when humor feels forced, when punchlines don''t land, or when you want to systemat",https://github.com/jwynia/agent-skills
 ✍️ Naskah,line-editing,'This skill should be used when the user asks to,https://github.com/danjdewhurst/story-skills
-✍️ Naskah,mystery-payoff-and-fairness-judge,"'Judge whether a mystery arc, twist, or chapter actually earns its payoff: promises, clue fairness, causal integrity, strategic intelligence, and chapter value,",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/naskah/mystery-payoff-and-fairness-judge
 ✍️ Naskah,narrative-fallacy-guard,"Stops a true set of facts from being assembled into a false story. Runs the retrospective slot audit, the outcome-blind rewrite (flip test, separation test), th",https://github.com/lyndonkl/claude
 ✍️ Naskah,narrative-nonfiction-writing,"'Plan and write narrative nonfiction such as memoir, biography, history, reportage, and real-event storytelling. Use when the project combines factual research",https://github.com/wnsdy95/writer-skills
 ✍️ Naskah,plot-structure,'This skill should be used when the user asks to,https://github.com/danjdewhurst/story-skills
@@ -683,12 +661,10 @@ kategori,nama,kegunaan,github
 📊 Analyst,data-storytelling,"Transform data into compelling narratives using visualization, context, and persuasive structure. Use when presenting analytics to stakeholders, creating data r",https://github.com/wshobson/agents
 📊 Analyst,data-visualization,"Create effective data visualizations with Python (matplotlib, seaborn, plotly). Use when building charts, choosing the right chart type for a dataset, creating",https://github.com/anthropics/knowledge-work-plugins
 📊 Analyst,explore-data,"Profile and explore a dataset to understand its shape, quality, and patterns. Use when encountering a new table or file, checking null rates and column distribu",https://github.com/anthropics/knowledge-work-plugins
-📊 Analyst,ezbot-project-research,研究加密项目的网站、公开合约与参与机制，识别铸造、领取、购买、合成及退款路径，输出有来源的当前状态与参与说明。适用于项目网址、帖子或合约地址研究，不执行钱包签名和交易。,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/ezbot-project-research
 📊 Analyst,fact-checker,"Checks every factual claim in a draft against live sources and returns a claim-by-claim table: each statistic, quote, date, named study, customer result, produc",https://github.com/slatehq-repo/marketing-skills
 📊 Analyst,fetch-content,"Fetch and normalize any content source into clean text with metadata — YouTube video transcripts, TikTok captions, web articles, PDFs, tweets/X posts, local fil",https://github.com/SerhiiKorniienko/bullshit-detector
 📊 Analyst,find-the-original-image,"Reverse image search lewat Yandex, Google Lens, Bing Visual Search, TinEye, dan Baidu untuk menemukan publikasi pertama sebuah gambar — siapa yang mempublikasik",https://github.com/useosint/skills
 📊 Analyst,form-social,skill analyst dari vault sendiri,https://github.com/tonone-ai/tonone
-📊 Analyst,indonesia-context,"Konteks pasar dan regulasi Indonesia untuk produk digital, web, app, SEO, dan marketing: WhatsApp sebagai kanal jualan/CS, metode pembayaran lokal (QRIS, transf",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/indonesia-context
 📊 Analyst,jobs-to-be-done,'Discover what customers truly need by analyzing the,https://github.com/wondelai/skills
 📊 Analyst,keyword-research,"Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms.",https://github.com/every-app/open-seo
 📊 Analyst,lean-startup,"'Design MVPs, validated learning experiments, and pivot-or-persevere decisions using Build-Measure-Learn. Use when the user mentions",https://github.com/wondelai/skills
@@ -699,14 +675,12 @@ kategori,nama,kegunaan,github
 📊 Analyst,product-strategy,"Create a comprehensive product strategy using the 9-section Product Strategy Canvas — vision, segments, costs, value propositions, trade-offs, metrics, growth,",https://github.com/phuryn/pm-skills
 📊 Analyst,research (research),'This skill should be used when the user asks to,https://github.com/danjdewhurst/story-skills
 📊 Analyst,schema,"When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe,",https://github.com/coreyhaines31/marketingskills
-📊 Analyst,Scope_And_Meaning_Check,skill analyst dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/scope_and_meaning_check
 📊 Analyst,seo-ecommerce,skill analyst dari vault sendiri,https://github.com/AgriciDaniel/claude-seo
 📊 Analyst,site-architecture,"When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal l",https://github.com/coreyhaines31/marketingskills
 📊 Analyst,source-verification,"Verify sources, claims, images, video, documents, interviews, and synthetic media with SIFT and a durable evidence trail. Use before relying on uncertain materi",https://github.com/jamditis/claude-skills-journalism
 📊 Analyst,startup-financial-modeling,"Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups. Use",https://github.com/wshobson/agents
 📊 Analyst,strategy-red-team,"Red-team a PRD, roadmap, or strategy by attacking its load-bearing assumptions before reality does. Steelmans then attacks each claim, ranks failure modes by im",https://github.com/phuryn/pm-skills
 📊 Analyst,survey-design,"Writing or reviewing a survey or questionnaire: customer feedback, NPS, CSAT, CES, pricing, market research, an in-app survey. Starts from the decision, asks ab",https://github.com/phuryn/pm-skills
-📊 Analyst,team-strategy,"Menganalisa dan menyusun strategi tim, baik tim manusia maupun tim agent AI: struktur peran, RACI, kapasitas vs beban kerja, bottleneck dan handoff, ritme kerja",https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/team-strategy
 🧠 Agent Learn,debugging-and-error-recovery,"Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you en",https://github.com/addyosmani/agent-skills
 🧠 Agent Learn,engagement-handoff,"Documents the current state of an active pentest engagement so the next agent session can continue without losing context, covering findings, coverage, next ste",https://github.com/Rifteo/skills
 🧠 Agent Learn,evoskill,Turn repeated agent failure trajectories into new or improved skills via mutation plus held-out evaluation. Use after repeated task failure or mismatched result,https://github.com/sentient-agi/EvoSkill
@@ -717,7 +691,6 @@ kategori,nama,kegunaan,github
 🧠 Agent Learn,muse-self-guide,skill agent-learn dari vault sendiri,https://github.com/erick-hj010/muse-self-guide
 🧠 Agent Learn,verification-before-completion,"Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output be",https://github.com/obra/superpowers
 🧠 Agent Learn,verify-fix,Use only when the user explicitly requests verification that a security fix remediates a reported vulnerability. Do not invoke automatically while implementing,https://github.com/openai/plugins
-🧠 Agent Learn,Verify_Status_Claims,skill agent-learn dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/verify_status_claims
 🧠 Agent Learn,Write A Skill,skill agent-learn dari vault sendiri,https://github.com/mattpocock/skills
 🧠 Agent Learn,writing-for-agents,"Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",https://github.com/mattpocock/skills
 🗂️ Office,defuddle,Extract clean Markdown from HTML pages with Defuddle CLI.,https://github.com/obsidianmd/obsidian-skills
@@ -730,9 +703,3 @@ kategori,nama,kegunaan,github
 🗂️ Office,obsidian-markdown,"Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in",https://github.com/obsidianmd/obsidian-skills
 ✂️ Clipper,edit-reel,"Edit a raw talking-head video into a polished short-form reel (Instagram Reels, TikTok, YouTube Shorts) with word-by-word karaoke subtitles in any language, inc",https://github.com/artemisln/edit-reel
 ✂️ Clipper,heditor,"'Use when the user wants to edit a talking-head, class, live or podcast video into a vertical Reel/Short/TikTok (1080x1920), or a long-form video (vídeo longo,",https://github.com/pycodebr/heditor
-🧰 Tools,Instagram Collection Media,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/instagram_collection_media
-🧰 Tools,Ios Pdf Reading,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/ios_pdf_reading
-🧰 Tools,Opencode Delegation,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation
-🧰 Tools,Space Live Data,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/space_live_data
-🧰 Tools,X Post Fetch,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/x_post_fetch
-🧰 Tools,binance-agentic-wallet,skill tools dari vault sendiri,https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/trading/binance-agentic-wallet

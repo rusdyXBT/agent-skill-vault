@@ -157,33 +157,9 @@
   },
   {
     "kategori": "🛡️ Bug Bounty",
-    "nama": "bb-electron-audit",
-    "kegunaan": "Use when auditing an Electron / desktop app statically — asar extraction, shell.openExternal, preload / contextBridge, contextIsolation, custom scheme handler,",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/bb-electron-audit"
-  },
-  {
-    "kategori": "🛡️ Bug Bounty",
-    "nama": "bb-firmware-audit",
-    "kegunaan": "Use when analyzing router / IoT / camera firmware or an embedded binary — after bb-version-cve-precheck, to run the unpack → triage → grep-hunt → graded-report",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/bb-firmware-audit"
-  },
-  {
-    "kategori": "🛡️ Bug Bounty",
     "nama": "bb-methodology",
     "kegunaan": "Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-",
     "github": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/bb-methodology"
-  },
-  {
-    "kategori": "🛡️ Bug Bounty",
-    "nama": "bb-program-parser",
-    "kegunaan": "Parse halaman program bounty secara umum (Immunefi, self-hosted, HackerOne, Bugcrowd, Intigriti) untuk mengekstrak angka kunci: max reward realistis, cara bayar",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/bb-program-parser"
-  },
-  {
-    "kategori": "🛡️ Bug Bounty",
-    "nama": "bb-version-cve-precheck",
-    "kegunaan": "Use when starting analysis of software, firmware, native apps, mobile apps, SDKs, SaaS/cloud targets, downloading firmware, initializing a target, or before han",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/bb-version-cve-precheck"
   },
   {
     "kategori": "🛡️ Bug Bounty",
@@ -373,21 +349,9 @@
   },
   {
     "kategori": "🛡️ Bug Bounty",
-    "nama": "dedup-prior-art-check",
-    "kegunaan": "Use before spending real effort on a bug-bounty lead, and again immediately before submitting a finding, to prove the vulnerability and its specific composite c",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/dedup-prior-art-check"
-  },
-  {
-    "kategori": "🛡️ Bug Bounty",
     "nama": "defi-attack-patterns",
     "kegunaan": "skill bug-bounty dari vault sendiri",
     "github": "https://github.com/yaklang/hack-skills/tree/main/skills/defi-attack-patterns"
-  },
-  {
-    "kategori": "🛡️ Bug Bounty",
-    "nama": "defi-expert",
-    "kegunaan": "skill bug-bounty dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/defi-expert"
   },
   {
     "kategori": "🛡️ Bug Bounty",
@@ -1207,18 +1171,6 @@
   },
   {
     "kategori": "🛡️ Bug Bounty",
-    "nama": "On-Chain Safety Rails",
-    "kegunaan": "Use this whenever signing, broadcasting, approving, swapping, bridging, staking, or otherwise moving on-chain value — always-on safety rails for keys, user-fund",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/onchain-safety-rails"
-  },
-  {
-    "kategori": "🛡️ Bug Bounty",
-    "nama": "Onchain_Amount_Verification",
-    "kegunaan": "skill bug-bounty dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/bug-bounty/onchain_amount_verification"
-  },
-  {
-    "kategori": "🛡️ Bug Bounty",
     "nama": "oracle-flashloan-analysis",
     "kegunaan": "Detects price oracle manipulation and flash loan attack vectors in DeFi smart contracts. Classifies oracle trust models (Chainlink, TWAP, spot price, custom), i",
     "github": "https://github.com/quillai-network/quillshield_skills"
@@ -1903,12 +1855,6 @@
   },
   {
     "kategori": "✂️ Clipper",
-    "nama": "Clipper Skill",
-    "kegunaan": "skill editor motion dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/clipper-skill"
-  },
-  {
-    "kategori": "✂️ Clipper",
     "nama": "Clips",
     "kegunaan": "Turns one long video (YouTube link, podcast, webinar, livestream, or a local file) into finished vertical shorts. Use when the user says long to short, repurpos",
     "github": "https://github.com/Melvynx/video-agent-skills"
@@ -1945,12 +1891,6 @@
   },
   {
     "kategori": "🎬 Editor",
-    "nama": "Enhance Prompt",
-    "kegunaan": "skill editor motion dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/enhance-prompt"
-  },
-  {
-    "kategori": "🎬 Editor",
     "nama": "Explainer Video",
     "kegunaan": "meniru gaya visual channel explainer terkenal",
     "github": "https://github.com/doorlessai/explainer-video"
@@ -1960,12 +1900,6 @@
     "nama": "Find Animation Opportunities",
     "kegunaan": "mencari UI yang layak dianimasikan",
     "github": "https://github.com/emilkowalski/skills"
-  },
-  {
-    "kategori": "🎬 Editor",
-    "nama": "Finished_Video_Calibration",
-    "kegunaan": "skill editor motion dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/motion/finished_video_calibration"
   },
   {
     "kategori": "🎬 Editor",
@@ -2098,12 +2032,6 @@
     "nama": "Hook Writer",
     "kegunaan": "menulis hook pembuka konten sosial",
     "github": "https://github.com/social-media-skills/skills"
-  },
-  {
-    "kategori": "🎬 Editor",
-    "nama": "Humanize Audio",
-    "kegunaan": "skill editor audio dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/editor/audio/humanize-audio"
   },
   {
     "kategori": "🎬 Editor",
@@ -2785,12 +2713,6 @@
   },
   {
     "kategori": "💻 Coder",
-    "nama": "Opencode_Delegation",
-    "kegunaan": "skill coder dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/coder/opencode_delegation"
-  },
-  {
-    "kategori": "💻 Coder",
     "nama": "Pashov Solidity Auditor",
     "kegunaan": "audit keamanan Solidity saat develop",
     "github": "https://github.com/pashov/skills"
@@ -2845,12 +2767,6 @@
   },
   {
     "kategori": "💻 Coder",
-    "nama": "Roblox_Rojo_Publish_Verification",
-    "kegunaan": "skill coder dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/coder/roblox_rojo_publish_verification"
-  },
-  {
-    "kategori": "💻 Coder",
     "nama": "Rust Review",
     "kegunaan": "review keamanan Rust",
     "github": "https://github.com/trailofbits/skills"
@@ -2902,12 +2818,6 @@
     "nama": "Solidity Auditor",
     "kegunaan": "audit keamanan Solidity",
     "github": "https://github.com/pashov/skills"
-  },
-  {
-    "kategori": "💻 Coder",
-    "nama": "Space_Live_Data",
-    "kegunaan": "skill coder dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/coder/space_live_data"
   },
   {
     "kategori": "💻 Coder",
@@ -3133,12 +3043,6 @@
   },
   {
     "kategori": "📱 Social Media",
-    "nama": "Instagram_Collection_Media",
-    "kegunaan": "skill social-media dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/instagram/instagram_collection_media"
-  },
-  {
-    "kategori": "📱 Social Media",
     "nama": "launch",
     "kegunaan": "When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta",
     "github": "https://github.com/coreyhaines31/marketingskills"
@@ -3184,12 +3088,6 @@
     "nama": "prospecting",
     "kegunaan": "When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers",
     "github": "https://github.com/coreyhaines31/marketingskills"
-  },
-  {
-    "kategori": "📱 Social Media",
-    "nama": "Publish_Part_Gate",
-    "kegunaan": "skill social-media dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/facebook/publish_part_gate"
   },
   {
     "kategori": "📱 Social Media",
@@ -3313,18 +3211,6 @@
   },
   {
     "kategori": "📱 Social Media",
-    "nama": "X_Link_Summary_Routing",
-    "kegunaan": "skill social-media dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/x/x_link_summary_routing"
-  },
-  {
-    "kategori": "📱 Social Media",
-    "nama": "X_Post_Fetch",
-    "kegunaan": "skill social-media dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/social-media/x/x_post_fetch"
-  },
-  {
-    "kategori": "📱 Social Media",
     "nama": "XLSX",
     "kegunaan": "mengelola spreadsheet XLSX",
     "github": "https://github.com/anthropics/skills"
@@ -3433,12 +3319,6 @@
   },
   {
     "kategori": "🎨 Designer",
-    "nama": "design-dna",
-    "kegunaan": "Membedah",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/design-dna"
-  },
-  {
-    "kategori": "🎨 Designer",
     "nama": "Diagram Design",
     "kegunaan": "diagram arsitektur/flowchart/ER dan lainnya",
     "github": "https://github.com/cathrynlavery/diagram-design"
@@ -3502,12 +3382,6 @@
     "nama": "Unslop",
     "kegunaan": "mengubah UI ala AI jadi berkarakter",
     "github": "https://github.com/heydamir/unslop"
-  },
-  {
-    "kategori": "🎨 Designer",
-    "nama": "ux-evaluation",
-    "kegunaan": "Mengevaluasi UX/UI sebuah web atau app memakai heuristik usability, evaluasi berbasis tugas, uji pengguna 5 orang, dan pemeriksaan aksesibilitas dasar, lalu men",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/designer/ui-ux/ux-evaluation"
   },
   {
     "kategori": "🎨 Designer",
@@ -3901,12 +3775,6 @@
   },
   {
     "kategori": "✍️ Naskah",
-    "nama": "mystery-payoff-and-fairness-judge",
-    "kegunaan": "'Judge whether a mystery arc, twist, or chapter actually earns its payoff: promises, clue fairness, causal integrity, strategic intelligence, and chapter value,",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/naskah/mystery-payoff-and-fairness-judge"
-  },
-  {
-    "kategori": "✍️ Naskah",
     "nama": "narrative-fallacy-guard",
     "kegunaan": "Stops a true set of facts from being assembled into a false story. Runs the retrospective slot audit, the outcome-blind rewrite (flip test, separation test), th",
     "github": "https://github.com/lyndonkl/claude"
@@ -4105,12 +3973,6 @@
   },
   {
     "kategori": "📊 Analyst",
-    "nama": "ezbot-project-research",
-    "kegunaan": "研究加密项目的网站、公开合约与参与机制，识别铸造、领取、购买、合成及退款路径，输出有来源的当前状态与参与说明。适用于项目网址、帖子或合约地址研究，不执行钱包签名和交易。",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/ezbot-project-research"
-  },
-  {
-    "kategori": "📊 Analyst",
     "nama": "fact-checker",
     "kegunaan": "Checks every factual claim in a draft against live sources and returns a claim-by-claim table: each statistic, quote, date, named study, customer result, produc",
     "github": "https://github.com/slatehq-repo/marketing-skills"
@@ -4132,12 +3994,6 @@
     "nama": "form-social",
     "kegunaan": "skill analyst dari vault sendiri",
     "github": "https://github.com/tonone-ai/tonone"
-  },
-  {
-    "kategori": "📊 Analyst",
-    "nama": "indonesia-context",
-    "kegunaan": "Konteks pasar dan regulasi Indonesia untuk produk digital, web, app, SEO, dan marketing: WhatsApp sebagai kanal jualan/CS, metode pembayaran lokal (QRIS, transf",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/indonesia-context"
   },
   {
     "kategori": "📊 Analyst",
@@ -4201,12 +4057,6 @@
   },
   {
     "kategori": "📊 Analyst",
-    "nama": "Scope_And_Meaning_Check",
-    "kegunaan": "skill analyst dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/scope_and_meaning_check"
-  },
-  {
-    "kategori": "📊 Analyst",
     "nama": "seo-ecommerce",
     "kegunaan": "skill analyst dari vault sendiri",
     "github": "https://github.com/AgriciDaniel/claude-seo"
@@ -4240,12 +4090,6 @@
     "nama": "survey-design",
     "kegunaan": "Writing or reviewing a survey or questionnaire: customer feedback, NPS, CSAT, CES, pricing, market research, an in-app survey. Starts from the decision, asks ab",
     "github": "https://github.com/phuryn/pm-skills"
-  },
-  {
-    "kategori": "📊 Analyst",
-    "nama": "team-strategy",
-    "kegunaan": "Menganalisa dan menyusun strategi tim, baik tim manusia maupun tim agent AI: struktur peran, RACI, kapasitas vs beban kerja, bottleneck dan handoff, ritme kerja",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/analyst/team-strategy"
   },
   {
     "kategori": "🧠 Agent Learn",
@@ -4306,12 +4150,6 @@
     "nama": "verify-fix",
     "kegunaan": "Use only when the user explicitly requests verification that a security fix remediates a reported vulnerability. Do not invoke automatically while implementing",
     "github": "https://github.com/openai/plugins"
-  },
-  {
-    "kategori": "🧠 Agent Learn",
-    "nama": "Verify_Status_Claims",
-    "kegunaan": "skill agent-learn dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/skills/agent-learn/verify_status_claims"
   },
   {
     "kategori": "🧠 Agent Learn",
@@ -4384,41 +4222,5 @@
     "nama": "heditor",
     "kegunaan": "'Use when the user wants to edit a talking-head, class, live or podcast video into a vertical Reel/Short/TikTok (1080x1920), or a long-form video (vídeo longo,",
     "github": "https://github.com/pycodebr/heditor"
-  },
-  {
-    "kategori": "🧰 Tools",
-    "nama": "Instagram Collection Media",
-    "kegunaan": "skill tools dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/instagram_collection_media"
-  },
-  {
-    "kategori": "🧰 Tools",
-    "nama": "Ios Pdf Reading",
-    "kegunaan": "skill tools dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/ios_pdf_reading"
-  },
-  {
-    "kategori": "🧰 Tools",
-    "nama": "Opencode Delegation",
-    "kegunaan": "skill tools dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/opencode_delegation"
-  },
-  {
-    "kategori": "🧰 Tools",
-    "nama": "Space Live Data",
-    "kegunaan": "skill tools dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/space_live_data"
-  },
-  {
-    "kategori": "🧰 Tools",
-    "nama": "X Post Fetch",
-    "kegunaan": "skill tools dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/scraping/muse-tan/workspace/custom-skills/x_post_fetch"
-  },
-  {
-    "kategori": "🧰 Tools",
-    "nama": "binance-agentic-wallet",
-    "kegunaan": "skill tools dari vault sendiri",
-    "github": "https://github.com/rusdyXBT/agent-skill-vault/tree/main/tools/trading/binance-agentic-wallet"
   }
 ]
