@@ -45,6 +45,10 @@ Index: `skills/agent-learn/learn-from-mistakes.md`.
 | Office / documents | `skills/office/` |
 | Coder / builder | `skills/coder/` (+ `tools/agent-infra/`) |
 | Looking for more skills | `skills/collections/` |
+| Film editor, built-in AI video generation | `skills/film/` — pick ONE lead-director set, see its README |
+| Anime video (prompt/planning) | `skills/anime/` prompt skills only; the GPU tools list needs a local GPU PC |
+| Seedance / Dreamina generation | `skills/seedance/` |
+| UGC realistic-human short video | `skills/film/` UGC section + `skills/ugc/` |
 
 Tools are real programs, not skills: `tools/browser/`, `tools/bot/`,
 `tools/scraping/`, `tools/video/`, `tools/audio/`,
@@ -64,3 +68,15 @@ Each copied `SKILL.md` carries its source and license in a header
 comment when known; some say `License: unknown` (no original link
 was recorded) — check before redistributing further. Catalog
 entries keep their upstream licenses.
+
+## Video generation — do not guess the folder
+
+Decide by generation route, not by topic: Seedance/Dreamina paid
+platform -> `skills/seedance/`; anime style -> `skills/anime/`
+prompt skills; built-in AI video generation -> `skills/film/`;
+realistic UGC -> film UGC section + `skills/ugc/`. Motion/code
+video (Remotion/Three.js/GSAP) is `skills/editor/motion/`, a
+different medium from film generation. In `skills/film/` choose
+exactly one lead-director set and one prompt grammar; prompt
+skills never lock a face by themselves. Full decision guide:
+README.md, "Video generation folders".

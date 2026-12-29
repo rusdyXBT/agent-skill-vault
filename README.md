@@ -13,7 +13,9 @@ job to the exact folder to take, so you never guess.
 
 - **463 skills** copied in full (`SKILL.md` in this repo)
 - **351 catalog entries** linking upstream (tools and
-  link-only skills)
+  link-only skills), plus **72 video-generation catalog entries**
+  added 2026-12-29 in `skills/seedance/`, `skills/anime/`, and
+  `skills/film/` (see the decision guide below)
 - Sorted by job: skill vs tool never mixed, editor split by craft
   (2d / 3d / 2d-semi-3d / audio / motion), social media split per
   platform, designer split ui-ux / visual / brand.
@@ -41,6 +43,10 @@ job to the exact folder to take, so you never guess.
 | [`skills/marketing/`](skills/marketing/) | 9 | 7 |
 | [`skills/naskah/`](skills/naskah/) | 43 | 2 |
 | [`skills/office/`](skills/office/) | 8 | 14 |
+| [`skills/seedance/`](skills/seedance/) | 0 | 15 |
+| [`skills/anime/`](skills/anime/) | 0 | 24 |
+| [`skills/film/`](skills/film/) | 0 | 33 |
+| [`skills/ugc/`](skills/ugc/) | 11 | 0 |
 | [`skills/social-media/`](skills/social-media/) | 9 | 1 |
 | [`skills/social-media/facebook/`](skills/social-media/facebook/) | 1 | 0 |
 | [`skills/social-media/instagram/`](skills/social-media/instagram/) | 1 | 0 |
@@ -74,9 +80,60 @@ agent-skill-vault/
     ├── editor/            <- 2d/ 3d/ 2d-semi-3d/ audio/ motion/
     ├── designer/          <- ui-ux/ visual/ brand/
     ├── social-media/      <- x/ tiktok/ youtube/ facebook/ instagram/
-    ├── marketing/  office/  collections/
+    ├── marketing/  office/  collections/  ugc/
+    ├── seedance/          <- Seedance prompt skills (paid platform)
+    ├── anime/             <- anime prompt skills + local GPU tools list
+    ├── film/              <- film directing for built-in AI video gen
     └── coder/             <- coder / builder
 ```
+
+## Video generation folders — read this before picking (2026-12-29)
+
+Three folders were added for AI video generation. They look similar
+but serve different generation routes. Picking the wrong one wastes
+money or produces the wrong medium, so decide by route first:
+
+| Your generation route | Take | Why |
+|---|---|---|
+| Seedance / Dreamina (paid platform) | `skills/seedance/` | Prompt grammar, face-lock, and anti-plastic-skin rules tuned for Seedance specifically |
+| Anime style, any model | `skills/anime/` prompt skills | Sakuga, cel shading, impact frames, fight shot lists |
+| Built-in AI video generation (e.g. Muse Video, free) | `skills/film/` | Directing skills: storyboard, shots, character consistency, dialogue, assembly, QA |
+| Realistic human UGC / product selfie | `skills/film/` UGC section + `skills/ugc/` | UGC is part of Film, not its own route: same realistic-human generation, selfie/review format, AI label required |
+
+Hard rules learned from auditing these lists:
+
+- **One directing brain only.** `skills/film/` contains three
+  alternative lead-director sets (bang-film, the 7 universal-video
+  folders, cinematic-director). Choose ONE as the lead; stacking
+  them makes conflicting shot grammar. Supporting sets (creator-*,
+  shot-composition, editing rhythm) combine fine under any lead.
+- **One prompt grammar only.** Do not stack muse-video-prompt-skill
+  with universal video-prompt-craft / muse-video-2.
+- **Prompt skills are not shape makers.** No prompt skill locks a
+  face or fixes a defective character; a good reference sheet is
+  the character lock, text only directs motion. Two consistency
+  prompt skills are deliberately excluded from `skills/anime/`
+  (listed there as do-not-install) for exactly this reason.
+- **Anime folder has two kinds, never mixed:** 7 prompt/planning
+  skills that run inside an agent, and 17 local GPU tools/models
+  (ToonCrafter, FramePack, LatentSync, RIFE, ...) that need a PC
+  with a GPU. Installing a GPU tool repo does not make an agent
+  able to run it.
+- **Motion/code-video is not film generation.** Remotion, Three.js,
+  GSAP, Blender and friends live under `skills/editor/motion/` and
+  `editor/3d/`; they render video from code. They were removed from
+  `skills/film/` on purpose, except FFmpeg / WhisperX / librosa as
+  post-production tools.
+- **Catalog entries link upstream.** These three folders are link
+  catalogs with the original repo for every entry, not copied
+  files. When installing from a collection repo, always name the
+  exact skill folder (`--skill <folder-name>`) so the agent does
+  not install the whole collection.
+- **Counts:** seedance 15, anime 24 (7 prompt + 17 GPU tools),
+  film 33 (8 core directing + 14 extra audited + 8 UGC + 3
+  post-production tools). Four realistic-portrait entries appear in
+  both seedance and film/UGC because they serve both routes.
+
 
 ## Indexes
 
