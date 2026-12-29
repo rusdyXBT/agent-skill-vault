@@ -69,14 +69,13 @@ comment when known; some say `License: unknown` (no original link
 was recorded) — check before redistributing further. Catalog
 entries keep their upstream licenses.
 
-## Video generation — do not guess the folder
+## Video folders
 
-Decide by generation route, not by topic: Seedance/Dreamina paid
-platform -> `skills/seedance/`; anime style -> `skills/anime/`
-prompt skills; built-in AI video generation -> `skills/film/`;
-realistic UGC -> film UGC section + `skills/ugc/`. Motion/code
-video (Remotion/Three.js/GSAP) is `skills/editor/motion/`, a
-different medium from film generation. In `skills/film/` choose
-exactly one lead-director set and one prompt grammar; prompt
-skills never lock a face by themselves. Full decision guide:
-README.md, "Video generation folders".
+- Seedance / Dreamina: take `skills/seedance/`.
+- Anime style: take the prompt skills in `skills/anime/`.
+  The tools list there needs a GPU computer.
+- Built-in AI video: take `skills/film/`. Pick one lead
+  director set only, and one prompt style only.
+- UGC: take the UGC part of `skills/film/` plus `skills/ugc/`.
+- Motion and code video: `skills/editor/motion/`.
+  That is not film generation.

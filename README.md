@@ -13,9 +13,8 @@ job to the exact folder to take, so you never guess.
 
 - **463 skills** copied in full (`SKILL.md` in this repo)
 - **351 catalog entries** linking upstream (tools and
-  link-only skills), plus **72 video-generation catalog entries**
-  added 2026-12-29 in `skills/seedance/`, `skills/anime/`, and
-  `skills/film/` (see the decision guide below)
+  link-only skills), plus 72 video entries in
+  `skills/seedance/`, `skills/anime/`, and `skills/film/`
 - Sorted by job: skill vs tool never mixed, editor split by craft
   (2d / 3d / 2d-semi-3d / audio / motion), social media split per
   platform, designer split ui-ux / visual / brand.
@@ -87,53 +86,35 @@ agent-skill-vault/
     └── coder/             <- coder / builder
 ```
 
-## Video generation folders — read this before picking (2026-12-29)
+## Video folders: which one to take
 
-Three folders were added for AI video generation. They look similar
-but serve different generation routes. Picking the wrong one wastes
-money or produces the wrong medium, so decide by route first:
+Pick by how you generate the video:
 
-| Your generation route | Take | Why |
-|---|---|---|
-| Seedance / Dreamina (paid platform) | `skills/seedance/` | Prompt grammar, face-lock, and anti-plastic-skin rules tuned for Seedance specifically |
-| Anime style, any model | `skills/anime/` prompt skills | Sakuga, cel shading, impact frames, fight shot lists |
-| Built-in AI video generation (e.g. Muse Video, free) | `skills/film/` | Directing skills: storyboard, shots, character consistency, dialogue, assembly, QA |
-| Realistic human UGC / product selfie | `skills/film/` UGC section + `skills/ugc/` | UGC is part of Film, not its own route: same realistic-human generation, selfie/review format, AI label required |
+| You generate with | Take this folder |
+|---|---|
+| Seedance / Dreamina | `skills/seedance/` |
+| Anime style | `skills/anime/` |
+| Built-in AI video (for example Muse Video) | `skills/film/` |
+| UGC, realistic human, product selfie | `skills/film/` UGC part + `skills/ugc/` |
 
-Hard rules learned from auditing these lists:
+Rules:
 
-- **One directing brain only.** `skills/film/` contains three
-  alternative lead-director sets (bang-film, the 7 universal-video
-  folders, cinematic-director). Choose ONE as the lead; stacking
-  them makes conflicting shot grammar. Supporting sets (creator-*,
-  shot-composition, editing rhythm) combine fine under any lead.
-- **One prompt grammar only.** Do not stack muse-video-prompt-skill
-  with universal video-prompt-craft / muse-video-2.
-- **Prompt skills are not shape makers.** No prompt skill locks a
-  face or fixes a defective character; a good reference sheet is
-  the character lock, text only directs motion. Two consistency
-  prompt skills are deliberately excluded from `skills/anime/`
-  (listed there as do-not-install) for exactly this reason.
-- **Anime folder has two kinds, never mixed:** 7 prompt/planning
-  skills that run inside an agent, and 17 local GPU tools/models
-  (ToonCrafter, FramePack, LatentSync, RIFE, ...) that need a PC
-  with a GPU. Installing a GPU tool repo does not make an agent
-  able to run it.
-- **Motion/code-video is not film generation.** Remotion, Three.js,
-  GSAP, Blender and friends live under `skills/editor/motion/` and
-  `editor/3d/`; they render video from code. They were removed from
-  `skills/film/` on purpose, except FFmpeg / WhisperX / librosa as
-  post-production tools.
-- **Catalog entries link upstream.** These three folders are link
-  catalogs with the original repo for every entry, not copied
-  files. When installing from a collection repo, always name the
-  exact skill folder (`--skill <folder-name>`) so the agent does
-  not install the whole collection.
-- **Counts:** seedance 15, anime 24 (7 prompt + 17 GPU tools),
-  film 33 (8 core directing + 14 extra audited + 8 UGC + 3
-  post-production tools). Four realistic-portrait entries appear in
-  both seedance and film/UGC because they serve both routes.
+1. In `skills/film/`, pick one lead director set only:
+   bang-film, the 7 universal folders, or cinematic-director.
+   Do not use all three at once.
+2. Use one prompt style only. Do not mix muse-video-prompt-skill
+   with universal video-prompt-craft.
+3. A prompt skill cannot lock a face. Use a clear reference
+   image for the face, and write only the movement in text.
+4. `skills/anime/` has two parts: 7 prompt skills for agents,
+   and 17 tools that need a GPU computer. Do not mix them.
+5. Motion and code video (Remotion, Three.js, GSAP) are in
+   `skills/editor/motion/`. That is not film generation.
+6. These folders list links to the original repos. When you
+   install from a collection repo, name the exact folder:
+   `--skill <folder-name>`.
 
+Counts: seedance 15, anime 24, film 33.
 
 ## Indexes
 
