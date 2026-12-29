@@ -86,35 +86,21 @@ agent-skill-vault/
     └── coder/             <- coder / builder
 ```
 
-## Video folders: which one to take
+## Video job folders
 
-Pick by how you generate the video:
+Each folder is one job. Find your job, take that folder.
 
-| You generate with | Take this folder |
-|---|---|
-| Seedance / Dreamina | `skills/seedance/` |
-| Anime style | `skills/anime/` |
-| Built-in AI video (for example Muse Video) | `skills/film/` |
-| UGC, realistic human, product selfie | `skills/film/` UGC part + `skills/ugc/` |
-
-Rules:
-
-1. In `skills/film/`, pick one lead director set only:
-   bang-film, the 7 universal folders, or cinematic-director.
-   Do not use all three at once.
-2. Use one prompt style only. Do not mix muse-video-prompt-skill
-   with universal video-prompt-craft.
-3. A prompt skill cannot lock a face. Use a clear reference
-   image for the face, and write only the movement in text.
-4. `skills/anime/` has two parts: 7 prompt skills for agents,
-   and 17 tools that need a GPU computer. Do not mix them.
-5. Motion and code video (Remotion, Three.js, GSAP) are in
-   `skills/editor/motion/`. That is not film generation.
-6. These folders list links to the original repos. When you
-   install from a collection repo, name the exact folder:
-   `--skill <folder-name>`.
+| Job | Folder | What is inside |
+|---|---|---|
+| Seedance / Dreamina video maker | `skills/seedance/` | Seedance prompt skills, face lock, realistic portrait |
+| Anime video maker | `skills/anime/` | Anime prompt skills, and a list of GPU tools |
+| Film maker, built-in AI video | `skills/film/` | Directing, storyboard, shots, dialogue, editing, QA, UGC |
+| UGC maker | `skills/ugc/` + UGC part of `skills/film/` | UGC ad skills, selfie and product video |
+| Motion / code video maker | `skills/editor/motion/` | Remotion, Three.js, GSAP, motion design |
 
 Counts: seedance 15, anime 24, film 33.
+These folders list links to the original repos.
+Install from a collection repo with `--skill <folder-name>`.
 
 ## Indexes
 

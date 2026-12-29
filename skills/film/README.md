@@ -18,12 +18,6 @@ Dari https://github.com/svenkatreddy/universal-video-skills, ambil 7:
 
 8. muse-video-prompt-skill — https://github.com/masonmosen/muse-video-prompt-skill — prompt 6 bagian Muse bawaan, nyatakan durasi buat sampai 30 detik, sambung klip, cek frame; install `--skill muse-video-prompt-skill`
 
-Aturan paket: skip muse-google-veo-web; jangan tumpuk
-muse-video-prompt-skill dengan video-prompt-craft/muse-video-2
-universal, satu grammar prompt saja. Film anime tambah
-anime-animation-production dari kelompok ANIME di atas.
-Film manusia realistis tambah kandidat potret dari kelompok
-SEEDANCE nomor 9-12.
 
 ### Alat pasca-produksi pendukung film
 
@@ -48,11 +42,7 @@ label AI. Lane owner: Tekoplok/Deon, affiliate mulai dari situ saja.
 
 ### Buruan tambahan Film 29 Des 2026 malam (14 kandidat lolos audit)
 
-Detail audit: buruan-skill-film-tambahan-20261229.md. Semua repo +
-SKILL.md terverifikasi, belum ada yang diinstall. Susunan saran:
-sutradara utama pilih SATU (bang-film / universal 7 /
-cinematic-director), pendukung paket creator-*, kamus+ritme di
-bawah, grammar prompt tetap muse-video-prompt-skill.
+Kandidat tambahan hasil audit 29 Des 2026.
 
 1. bang-film — https://github.com/bangtutorial/bang-film — microdrama vertikal live-action, dialog Bahasa Indonesia register Jakarta, cast bible/shot list
 2. video — https://github.com/smixs/visual-skills — `--skill video` — dramaturgi Murch/blocking/montage

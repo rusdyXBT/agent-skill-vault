@@ -45,8 +45,8 @@ Index: `skills/agent-learn/learn-from-mistakes.md`.
 | Office / documents | `skills/office/` |
 | Coder / builder | `skills/coder/` (+ `tools/agent-infra/`) |
 | Looking for more skills | `skills/collections/` |
-| Film editor, built-in AI video generation | `skills/film/` — pick ONE lead-director set, see its README |
-| Anime video (prompt/planning) | `skills/anime/` prompt skills only; the GPU tools list needs a local GPU PC |
+| Film editor, built-in AI video generation | `skills/film/` |
+| Anime video (prompt/planning) | `skills/anime/` |
 | Seedance / Dreamina generation | `skills/seedance/` |
 | UGC realistic-human short video | `skills/film/` UGC section + `skills/ugc/` |
 
@@ -69,13 +69,12 @@ comment when known; some say `License: unknown` (no original link
 was recorded) — check before redistributing further. Catalog
 entries keep their upstream licenses.
 
-## Video folders
+## Video job folders
 
-- Seedance / Dreamina: take `skills/seedance/`.
-- Anime style: take the prompt skills in `skills/anime/`.
-  The tools list there needs a GPU computer.
-- Built-in AI video: take `skills/film/`. Pick one lead
-  director set only, and one prompt style only.
-- UGC: take the UGC part of `skills/film/` plus `skills/ugc/`.
-- Motion and code video: `skills/editor/motion/`.
-  That is not film generation.
+| Job | Folder |
+|---|---|
+| Seedance / Dreamina video maker | `skills/seedance/` |
+| Anime video maker | `skills/anime/` |
+| Film maker, built-in AI video | `skills/film/` |
+| UGC maker | `skills/ugc/` + UGC part of `skills/film/` |
+| Motion / code video maker | `skills/editor/motion/` |
