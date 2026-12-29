@@ -38,9 +38,9 @@ Index: `skills/agent-learn/learn-from-mistakes.md`.
 | Bug bounty hunter / dossier verifier | `skills/bug-bounty/` (+ `tools/bug-bounty/`) |
 | Script writer | `skills/naskah/` |
 | Analyst / researcher | `skills/analyst/` (+ `tools/scraping/`, `tools/browser/`) |
-| Content editor / animator | `skills/editor/` — only your craft: `2d/`, `3d/`, `2d-semi-3d/`, `audio/`, or `motion/`; do not mix them |
+| Content editor / animator | `skills/editor/` — your craft: `2d/`, `3d/`, `2d-semi-3d/`, `audio/`, or `motion/` |
 | Designer | `skills/designer/` — `ui-ux/`, `visual/`, or `brand/` |
-| Social media | `skills/social-media/` — only your platform: `x/`, `tiktok/`, `youtube/`, `facebook/`, `instagram/` |
+| Social media | `skills/social-media/` — your platform: `x/`, `tiktok/`, `youtube/`, `facebook/`, `instagram/` |
 | Marketing / copywriting | `skills/marketing/` |
 | Office / documents | `skills/office/` |
 | Coder / builder | `skills/coder/` (+ `tools/agent-infra/`) |
@@ -48,7 +48,8 @@ Index: `skills/agent-learn/learn-from-mistakes.md`.
 | Film editor, built-in AI video generation | `skills/film/` |
 | Anime video (prompt/planning) | `skills/anime/` |
 | Seedance / Dreamina generation | `skills/seedance/` |
-| UGC realistic-human short video | `skills/film/` UGC section + `skills/ugc/` |
+| UGC maker | `skills/ugc/` + UGC part of `skills/film/` |
+| Trading | `skills/trading/` (+ `tools/trading/`) |
 
 Tools are real programs, not skills: `tools/browser/`, `tools/bot/`,
 `tools/scraping/`, `tools/video/`, `tools/audio/`,

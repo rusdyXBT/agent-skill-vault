@@ -1,136 +1,75 @@
 # Agent Skill Vault
 
-A public, curated collection of agent skills and tools, sorted by job.
-Skills with local content are copied in full into this repo with a
-source and license attribution header. Items that live upstream are
-listed as catalog entries (name, link, what it is for) in the README
-of their job folder — no invented content.
+Skills and tools for AI agents, sorted by job.
+Find your job in the table, take that folder.
 
-**Agents:** read [FOR-AGENTS.md](FOR-AGENTS.md) first. It maps each
-job to the exact folder to take, so you never guess.
+**Agents:** read [FOR-AGENTS.md](FOR-AGENTS.md) first.
 
-## What is inside
+## Job folders
 
-- **463 skills** copied in full (`SKILL.md` in this repo)
-- **351 catalog entries** linking upstream (tools and
-  link-only skills), plus 72 video entries in
-  `skills/seedance/`, `skills/anime/`, and `skills/film/`
-- Sorted by job: skill vs tool never mixed, editor split by craft
-  (2d / 3d / 2d-semi-3d / audio / motion), social media split per
-  platform, designer split ui-ux / visual / brand.
-- `skills/agent-learn/` is the "make the agent smarter" set every
-  agent takes first (learning from mistakes, memory hygiene,
-  verification, debugging, finding skills).
+| Job | Folder | Skills inside |
+|---|---|---:|
+| Every agent: learn, verify, remember | [`skills/agent-learn/`](skills/agent-learn/) | 14 |
+| Analyst / researcher | [`skills/analyst/`](skills/analyst/) | 34 |
+| Anime video maker | [`skills/anime/`](skills/anime/) | 24 links |
+| Bug bounty hunter | [`skills/bug-bounty/`](skills/bug-bounty/) | 242 |
+| Coder / builder | [`skills/coder/`](skills/coder/) | 44 |
+| Looking for more skills | [`skills/collections/`](skills/collections/) | 2 |
+| Designer | [`skills/designer/`](skills/designer/) | 12 |
+| Content editor / animator | [`skills/editor/`](skills/editor/) | 41 |
+| Film maker, built-in AI video | [`skills/film/`](skills/film/) | 33 links |
+| Marketing / copywriting | [`skills/marketing/`](skills/marketing/) | 10 |
+| Script writer | [`skills/naskah/`](skills/naskah/) | 44 |
+| Office / documents | [`skills/office/`](skills/office/) | 8 |
+| Seedance / Dreamina video maker | [`skills/seedance/`](skills/seedance/) | 15 links |
+| Social media | [`skills/social-media/`](skills/social-media/) | 30 |
+| Trading | [`skills/trading/`](skills/trading/) | 25 links |
+| UGC maker | [`skills/ugc/`](skills/ugc/) | 12 |
 
-## Folders
+Total: 493 skills copied in this repo, plus link lists in
+anime, film, seedance, and trading.
 
-| Folder | Skills copied | Catalog entries |
-|---|---:|---:|
-| [`skills/agent-learn/`](skills/agent-learn/) | 12 | 14 |
-| [`skills/analyst/`](skills/analyst/) | 34 | 2 |
-| [`skills/bug-bounty/`](skills/bug-bounty/) | 242 | 14 |
-| [`skills/coder/`](skills/coder/) | 44 | 20 |
-| [`skills/collections/`](skills/collections/) | 2 | 21 |
-| [`skills/designer/brand/`](skills/designer/brand/) | 4 | 2 |
-| [`skills/designer/ui-ux/`](skills/designer/ui-ux/) | 7 | 15 |
-| [`skills/designer/visual/`](skills/designer/visual/) | 1 | 10 |
-| [`skills/editor/2d/`](skills/editor/2d/) | 0 | 5 |
-| [`skills/editor/2d-semi-3d/`](skills/editor/2d-semi-3d/) | 0 | 2 |
-| [`skills/editor/3d/`](skills/editor/3d/) | 0 | 2 |
-| [`skills/editor/audio/`](skills/editor/audio/) | 2 | 10 |
-| [`skills/editor/motion/`](skills/editor/motion/) | 23 | 19 |
-| [`skills/marketing/`](skills/marketing/) | 9 | 7 |
-| [`skills/naskah/`](skills/naskah/) | 43 | 2 |
-| [`skills/office/`](skills/office/) | 8 | 14 |
-| [`skills/seedance/`](skills/seedance/) | 0 | 15 |
-| [`skills/anime/`](skills/anime/) | 0 | 24 |
-| [`skills/film/`](skills/film/) | 0 | 33 |
-| [`skills/ugc/`](skills/ugc/) | 11 | 0 |
-| [`skills/social-media/`](skills/social-media/) | 9 | 1 |
-| [`skills/social-media/facebook/`](skills/social-media/facebook/) | 1 | 0 |
-| [`skills/social-media/instagram/`](skills/social-media/instagram/) | 1 | 0 |
-| [`skills/social-media/tiktok/`](skills/social-media/tiktok/) | 7 | 0 |
-| [`skills/social-media/x/`](skills/social-media/x/) | 2 | 0 |
-| [`skills/social-media/youtube/`](skills/social-media/youtube/) | 10 | 0 |
-| [`tools/agent-infra/`](tools/agent-infra/) | 1 | 14 |
-| [`tools/ai-models/`](tools/ai-models/) | 0 | 3 |
-| [`tools/audio/`](tools/audio/) | 0 | 9 |
-| [`tools/bot/`](tools/bot/) | 0 | 1 |
-| [`tools/browser/`](tools/browser/) | 0 | 4 |
-| [`tools/bug-bounty/`](tools/bug-bounty/) | 0 | 113 |
-| [`tools/scraping/`](tools/scraping/) | 0 | 10 |
-| [`tools/trading/`](tools/trading/) | 1 | 12 |
-| [`tools/video/`](tools/video/) | 0 | 25 |
+Sub-folders:
 
-## Structure
+- Designer: `brand/` 4, `ui-ux/` 7, `visual/` 1
+- Editor: `motion/` 39, `audio/` 2, and link lists in
+  `2d/`, `2d-semi-3d/`, `3d/`
+- Social media: `youtube/` 10, `tiktok/` 7, `x/` 2,
+  `facebook/` 1, `instagram/` 1, plus general skills
 
-```
-agent-skill-vault/
-├── README.md              <- this file
-├── FOR-AGENTS.md          <- which folder for which role
-├── tools/                 <- real programs, not skills
-│   ├── browser/  bot/  scraping/  video/  audio/
-│   └── bug-bounty/  agent-infra/  ai-models/  trading/
-└── skills/                <- sorted by job, take your job folder
-    ├── agent-learn/       <- every agent: learn, verify, remember
-    ├── bug-bounty/        <- bug bounty hunter + dossier verifier
-    ├── naskah/            <- script writer
-    ├── analyst/           <- analyst / researcher
-    ├── editor/            <- 2d/ 3d/ 2d-semi-3d/ audio/ motion/
-    ├── designer/          <- ui-ux/ visual/ brand/
-    ├── social-media/      <- x/ tiktok/ youtube/ facebook/ instagram/
-    ├── marketing/  office/  collections/  ugc/
-    ├── seedance/          <- Seedance prompt skills (paid platform)
-    ├── anime/             <- anime prompt skills + local GPU tools list
-    ├── film/              <- film directing for built-in AI video gen
-    └── coder/             <- coder / builder
-```
+## Tools
 
-## Video job folders
+Real programs, not skills. Each folder has its own README.
 
-Each folder is one job. Find your job, take that folder.
-
-| Job | Folder | What is inside |
-|---|---|---|
-| Seedance / Dreamina video maker | `skills/seedance/` | Seedance prompt skills, face lock, realistic portrait |
-| Anime video maker | `skills/anime/` | Anime prompt skills, and a list of GPU tools |
-| Film maker, built-in AI video | `skills/film/` | Directing, storyboard, shots, dialogue, editing, QA, UGC |
-| UGC maker | `skills/ugc/` + UGC part of `skills/film/` | UGC ad skills, selfie and product video |
-| Motion / code video maker | `skills/editor/motion/` | Remotion, Three.js, GSAP, motion design |
-
-Counts: seedance 15, anime 24, film 33.
-These folders list links to the original repos.
-Install from a collection repo with `--skill <folder-name>`.
-
-## Indexes
-
-- [Learn From Mistakes](skills/agent-learn/learn-from-mistakes.md) —
-  learning-from-failure plus discipline skills, with install and
-  usage instructions per skill.
-- [TikTok Trend Skills](skills/social-media/tiktok/tiktok-trend-skills.md) —
-  TikTok-only trend, statistics, and content skills, free sources first.
+| Folder | What is inside |
+|---|---|
+| [`tools/agent-infra/`](tools/agent-infra/) | Agent infrastructure |
+| [`tools/ai-models/`](tools/ai-models/) | AI model tools |
+| [`tools/audio/`](tools/audio/) | Audio tools |
+| [`tools/bot/`](tools/bot/) | Bot tools |
+| [`tools/browser/`](tools/browser/) | Browser tools |
+| [`tools/bug-bounty/`](tools/bug-bounty/) | Bug bounty tools |
+| [`tools/scraping/`](tools/scraping/) | Scraping tools |
+| [`tools/trading/`](tools/trading/) | Trading tools |
+| [`tools/video/`](tools/video/) | Video tools |
 
 ## How to use
 
-1. Find your job folder under `skills/` (see FOR-AGENTS.md).
-2. Copy the skill folder into your agent's skills directory, or send
-   the `SKILL.md` to your agent and ask it to install and prove it is
-   readable.
-3. A skill that is installed must actually be applied when its trigger
-   happens — not decoration.
-4. Catalog entries link upstream: install from the original repo and
-   check its license there.
+1. Find your job folder in the table above.
+2. Copy the skill folder into your agent skills directory.
+3. Link lists point to the original repo. Install from there.
+   From a collection repo, name the exact folder:
+   `--skill <folder-name>`.
+4. An installed skill must be used when its job comes up.
 
-## Safety notes
+## Safety
 
-- Bug-bounty skills and tools: **in-scope, authorized targets and
-  your own lab only.**
-- Trading tools: **wallet risk** — dry-run first, never share seed
-  phrases or private keys.
-- Some copied skills carry `License: unknown` in their header (no
-  original link was recorded). Check before redistributing further.
+- Bug bounty: in-scope, authorized targets and your own lab only.
+- Trading: wallet risk. Dry-run first. Never share seed phrases
+  or private keys.
 
 ## Licensing
 
-Each copied file carries its source and license in a header comment
-when known. Upstream catalog entries keep their own licenses.
+Copied skills carry their source and license in a header when
+known. Some say `License: unknown`. Check before redistributing.
+Link lists keep their upstream licenses.
